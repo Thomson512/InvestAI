@@ -1,7 +1,327 @@
 {
-  "outcome": "SPREAD_REJECTED:EL",
+  "outcome": "COUNCIL_UNAVAILABLE:UPS",
   "session_date": "2026-12-03",
-  "generated_at": "2026-12-03T17:50:27Z",
+  "generated_at": "2026-12-03T18:00:31Z",
   "official": true,
-  "extra_summary": []
+  "extra_summary": [
+    "council: Claude CRO found insufficient evidence"
+  ],
+  "plan": {
+    "symbol": "UPS",
+    "quantity": 2.0,
+    "entry_usd": 118.71,
+    "stop_price": 112.052,
+    "target_price": 148.67099999999994,
+    "fx_usdczk": 22.479,
+    "spread_bps": 16.018210175778588
+  },
+  "council": {
+    "verdict": "NO_TRADE",
+    "reason": "Claude CRO found insufficient evidence",
+    "cached": true,
+    "findings": [
+      {
+        "agent": "Scanner Agent",
+        "verdict": "APPROVE",
+        "confidence": 0.87,
+        "thesis": "The packet is internally coherent: authoritative fields (entry 117.96, stop 112.052, target 144.546, quantity 3.0) are present and mutually consistent (stop < entry < target), ATR_14 and spread_bps are positive and plausible, breakout_strength and breadth metrics are provided, and there are no contradictory values in the packet.",
+        "risks": [
+          "Market gap/overnight risk could bypass the stop before execution",
+          "Model risk — breakout_strength (0.68) and score (33.374) are moderate; false breakouts are possible",
+          "Execution risk — spread (17.82 bps) and slippage may affect realized fill prices",
+          "Position-sizing context not provided; absolute quantity is given but portfolio risk allocation is unknown"
+        ],
+        "sources": []
+      },
+      {
+        "agent": "Market Regime Agent",
+        "verdict": "APPROVE",
+        "confidence": 0.72,
+        "thesis": "Market internals and sector action support a momentum breakout for UPS. The supplied quant packet shows breadth_gate PASS with market_breadth at 65.6% and a breakout_strength of 0.68 — all supportive of momentum entries. Transportation/parcel stocks and the Dow Jones Transportation Average are trading above key moving averages and showing relative strength, and headlines point to holiday-shipping tailwinds and company-level positive commentary on non-Amazon revenue streams. Volatility is moderate (VIX in the high-teens) which allows momentum to run without extreme chop. Overall the cross-sectional and sector backdrop is neutral-to-helpful for a long momentum breakout in UPS.",
+        "risks": [
+          "Rising Treasury yields (10-year above 5%) — tightening real rates are a broad headwind that can sap risk appetite and pressure cyclical/transportation multiples.",
+          "Market leadership remains concentrated (AI/megacap volatility), meaning gains can be narrow and reversals rapid if tech names stumble.",
+          "Macro data and Fed policy events (upcoming payrolls and FOMC cadence) could quickly shift risk sentiment and intraday breadth.",
+          "Company/sector-specific shocks (unexpected holiday shipping problems, strike/disruption, or disappointing guidance) would directly undermine a UPS breakout.",
+          "Moderate VIX masks the potential for sudden volatility spikes that can stop out momentum entries — manage execution and stops accordingly."
+        ],
+        "sources": [
+          {
+            "url": "https://apnews.com/article/01d37d1c7da807972b4c6e288369340b"
+          },
+          {
+            "url": "https://apnews.com/article/1a64d4af96f4dba9240cffb351b6af8c"
+          },
+          {
+            "url": "https://apnews.com/article/75aba9fb5759b3e8046092cf4f69f3f3"
+          },
+          {
+            "url": "https://apnews.com/article/8957deb2d799308d1aeada9f4f2dd158"
+          },
+          {
+            "url": "https://apnews.com/article/9aa384320986bf68462b6deab83591c8"
+          },
+          {
+            "url": "https://breadthmarket.com/breadth/2026-12-02"
+          },
+          {
+            "url": "https://condoredge.com/stocks/market-breadth"
+          },
+          {
+            "url": "https://fedgazette.com/editions/2026-12-02.pdf#page=3"
+          },
+          {
+            "url": "https://finance.huiracocha.com/markets/us-10y"
+          },
+          {
+            "url": "https://finance.yahoo.com/quote/%255EVIX/history/?guccounter=1&guce_referrer=aHR0cHM6Ly93d3cuZ29vZ2xlLmNvbS8&guce_referrer_sig=AQAAACSPIkalC9wQKKC041xyxMiyo3pNKIFkPAJbJrywwcZS7H9m5rollf3lD7sN95fezdVcqn58z8niP4Wi5qE51nSFa7bCF9mt-eXPzw90wwt8JH9KP19KzIAUWah9jfF8kVg0KXovAWBRk7EEg-cP7uK18Y3DL-2Ob5I1AtIqQf6n"
+          },
+          {
+            "url": "https://finance.yahoo.com/quote/%5EVIX/history/"
+          },
+          {
+            "url": "https://finance.yahoo.com/quote/UPS/"
+          },
+          {
+            "url": "https://fred.stlouisfed.org/graph/?g=4S92"
+          },
+          {
+            "url": "https://kinzan.io/markets/rates/us-10-year-yield/"
+          },
+          {
+            "url": "https://liveindex.org/dow-jones-transportation"
+          },
+          {
+            "url": "https://marketdly.com/"
+          },
+          {
+            "url": "https://moneyweek.com/investments/santa-rally"
+          },
+          {
+            "url": "https://ph.investing.com/indices/volatility-s-p-500-historical-data?cid=1096487"
+          },
+          {
+            "url": "https://portfolioslab.com/symbol/%5EDJT"
+          },
+          {
+            "url": "https://screenercharts.com/us/market-breadth"
+          },
+          {
+            "url": "https://therighttrader.com/stock-market-today"
+          },
+          {
+            "url": "https://time.com/article/2026/12/02/congress-federal-government-stock-trading-prediction-market-betting-democrats/"
+          },
+          {
+            "url": "https://time.com/article/2026/12/02/warren-buffett-dies/"
+          },
+          {
+            "url": "https://usmarketstoday.com/indices/vix"
+          },
+          {
+            "url": "https://wiseview.ai/stocks/ups"
+          },
+          {
+            "url": "https://www.aries.com/us/en/stocks/UPS"
+          },
+          {
+            "url": "https://www.atlasvector.ai/breadth"
+          },
+          {
+            "url": "https://www.axios.com/2026/12/01/ai-stocks-nvidia-november"
+          },
+          {
+            "url": "https://www.axios.com/newsletters/axios-closer-52c2bc49-3116-47ee-8d76-f59ee2b97c61"
+          },
+          {
+            "url": "https://www.investing.com/indices/dj-transportation-average-historical-data"
+          },
+          {
+            "url": "https://www.kiplinger.com/business/holiday-shipping"
+          },
+          {
+            "url": "https://www.kiplinger.com/investing/economy/this-weeks-economic-calendar"
+          },
+          {
+            "url": "https://www.kiplinger.com/investing/stocks/dow-adds-592-points-on-black-friday-as-ai-fear-fades-stock-market-today"
+          },
+          {
+            "url": "https://www.marketbeat.com/stocks/NYSE/UPS/"
+          },
+          {
+            "url": "https://www.oregon.gov/treasury/invested-for-oregon/Documents/Invested-for-OR-47OIC-Agenda-and-Minutes/2026/12.02.26-OIC-PUBLIC-Book.pdf#page=26"
+          },
+          {
+            "url": "https://www.schwab.wallst.com/research/Public/Stocks/Summary?symbol=UPS"
+          },
+          {
+            "url": "https://www.tallacoptions.com/Indices/DJTA"
+          },
+          {
+            "url": "https://www.thedailybeast.com/fox-host-reveals-brutal-sign-trumps-power-is-slipping-away"
+          },
+          {
+            "url": "https://ycharts.com/indices/%5EDJT"
+          }
+        ]
+      },
+      {
+        "agent": "News and Event Agent",
+        "verdict": "APPROVE",
+        "confidence": 0.78,
+        "thesis": "Web search found UPS's Q3 2026 earnings release (filed/posted Oct 27, 2026) in which UPS reported Q3 results and raised its fourth-quarter and full-year 2026 financial guidance — a positive near-term fundamental update. No trading halts or announced mergers/acquisitions that would create a material near-term adverse event were found. There are ongoing/legal and regulatory matters (SEC cease-and-desist proceeding from Nov 22, 2024 with related distribution activity and recent consolidated litigation filings, including a tariff-related consolidated class action), and UPS's Form 10-Q / SEC filings for the quarter ended Sept 30, 2026 were located and discuss routine risk disclosures. Taken together, nothing in the search constitutes a verified, material event that argues against initiating a n",
+        "risks": [
+          "Ongoing SEC enforcement matter (original Order issued Nov 22, 2024) and related distribution/settlement activity — potential reputational, compliance, or financial implications if additional enforcement arises. ([sec.gov](https://www.sec.gov/enforcement-litigation/distributions-harmed-investors/united-parcel-service?utm_source=openai))",
+          "Active litigation / consolidated class actions (e.g., tariff-related litigation filed Sep 8, 2026) that could lead to future liabilities or distraction. ([dockets.justia.com](https://dockets.justia.com/docket/georgia/gandce/1%3A2026cv02097/358448?utm_source=openai))",
+          "Operational / labor risks (strikes, work stoppages, workforce optimization actions) and supply-chain exposure noted in public filings — standard but potentially material. ([sec.gov](https://www.sec.gov/Archives/edgar/data/1090727/000162828026053249/ups-20260630.htm?utm_source=openai))",
+          "Regulatory / tariff issues and potential refunds or adjustments (references to customs/refund activity in recent filings) that could affect cash flows or create uncertainty. ([sec.gov](https://www.sec.gov/Archives/edgar/data/1090727/000162828026070246/ups-20260930.htm?utm_source=openai))"
+        ],
+        "sources": [
+          {
+            "url": "https://about.ups.com/us/en/newsroom/press-releases/financials/ups-releases-3q-2026-earnings.html"
+          },
+          {
+            "url": "https://dockets.justia.com/docket/georgia/gandce/1%3A2026cv02097/358448"
+          },
+          {
+            "url": "https://investors.ups.com/_assets/_2d791699b3616eb6e6f7130ec921aab8/ups/news/2026-10-27_UPS_Releases_3Q_2026_2172.pdf#page=2"
+          },
+          {
+            "url": "https://investors.ups.com/_assets/_717a17014125966b6706e2c168c91902/ups/news/2026-10-27_UPS_Releases_3Q_2026_2172.pdf#page=1"
+          },
+          {
+            "url": "https://investors.ups.com/_assets/_d511b144f378a47051c9d6de99e83e7b/ups/news/2026-10-27_UPS_Releases_3Q_2026_2172.pdf#page=1"
+          },
+          {
+            "url": "https://investors.ups.com/news-events/press-releases/detail/2172/ups-releases-3q-2026-earnings"
+          },
+          {
+            "url": "https://investors.ups.com/sec-filings/all-sec-filings/content/0001628280-26-053249/ups-20260630.htm"
+          },
+          {
+            "url": "https://research.seed.law.nyu.edu/Search/DocumentDetail/6957/8096/12312"
+          },
+          {
+            "url": "https://www.kiplinger.com/investing/stocks/17494/next-week-earnings-calendar-stocks"
+          },
+          {
+            "url": "https://www.kiplinger.com/investing/stocks/2-sectors-4-stocks-to-buy-december-2026"
+          },
+          {
+            "url": "https://www.sec.gov/Archives/edgar/data/1090727/000162828026053249/ups-20260630.htm"
+          },
+          {
+            "url": "https://www.sec.gov/Archives/edgar/data/1090727/000162828026070246/ups-20260930.htm"
+          },
+          {
+            "url": "https://www.sec.gov/enforcement-litigation/distributions-harmed-investors/united-parcel-service"
+          },
+          {
+            "url": "https://www.sec.gov/files/litigation/admin/2026/34-105545.pdf#page=1"
+          },
+          {
+            "url": "https://www.sec.gov/files/litigation/admin/2026/34-105730.pdf#page=1"
+          },
+          {
+            "url": "https://www.sec.gov/files/litigation/admin/2026/34-106125.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "agent": "Technical Context Agent",
+        "verdict": "APPROVE",
+        "confidence": 0.88,
+        "thesis": "Breakout strength (0.68) indicates a meaningful long breakout; strong relative strength (RS excess +18.43%) shows the symbol is outperforming peers; market breadth (65.6%) signals healthy broad participation; ATR (14) = 2.459 indicates the current volatility regime; the supplied stop (112.052) is below the breakout context and the supplied target (144.546) is well above the breakout, consistent with a long breakout plan.",
+        "risks": [
+          "False breakout can occur despite strong breakout metric and RS.",
+          "Normal volatility (ATR = 2.459) could trigger the stop before momentum resumes.",
+          "Market breadth could deteriorate, undermining the breakout and making the target less likely."
+        ],
+        "sources": []
+      },
+      {
+        "agent": "Thesis Agent",
+        "verdict": "APPROVE",
+        "confidence": 0.82,
+        "thesis": "Bull case: The quant packet and specialist findings present a coherent momentum breakout setup. The packet shows a PASS on breadth_gate with market_breadth at 65.6% and breakout_strength = 0.68, while relative strength is strong (RS excess +18.43%), supporting cross-sectional participation. The technical plan is internally consistent and authoritative (entry = 117.96, stop = 112.052, target = 144.546, quantity = 3.0) and ATR (2.459) implies a tradable volatility regime. Specialists also note favorable sector/holiday-shipping tailwinds and a recent guidance raise in the quarter noted by the News & Event Agent, which together support a momentum continuation to the stated target if breadth and regime hold. \n\nBear case: Macro and idiosyncratic risks can undermine the breakout. Rising Treasury ",
+        "risks": [
+          "Overnight/gap risk that can bypass the authoritative stop before execution",
+          "False breakout risk despite breakout_strength = 0.68 and moderate score = 33.374",
+          "Rising Treasury yields and macro/regime shifts that reduce risk appetite",
+          "Concentrated market leadership and rapid reversals if tech/megacap volatility changes breadth",
+          "Company-specific legal/regulatory exposure (SEC enforcement, consolidated litigation)"
+        ],
+        "sources": []
+      },
+      {
+        "agent": "Claude CRO",
+        "verdict": "NO_TRADE",
+        "confidence": 0.58,
+        "thesis": "I found no verified reason to reject the UPS entry. The packet is internally coherent, and every specialist approved. One regime contradiction is still unresolved, though. A JournalArta sidebar dated Dec 2 carries the headline \"Nasdaq Falls 5.28% as AI Sell-Off Erases 2026 Gains\". If that is true, it conflicts with the Market Regime Agent's \"neutral-to-helpful\" view and with the 65.6% breadth PASS. It comes from one low-quality aggregator and I could not confirm it against a primary source. Missing evidence on the market regime keeps confidence below the 0.65 approval threshold, so this is NO_TRADE rather than APPROVE. I did not recompute price, stop, target or size. Someone should confirm the actual index move and intraday breadth before any entry. Several risks were understated but are n",
+        "risks": [
+          "Unverified report of a 5.28% Nasdaq drop on Dec 2 that contradicts the regime and breadth findings",
+          "Chasing a seven-session run just below the 52-week high of $122.41",
+          "Stretched valuation: P/E about 22.6x vs 5-year median about 15.7x, dividend payout ratio about 0.99",
+          "Insider selling of about $3.5M over 12 months with no insider purchases",
+          "Holiday service disruption from the Belgian strike backlog and US job cuts and facility closures"
+        ],
+        "sources": [
+          {
+            "url": "https://advantagenews.com/news/local/alton-teamsters-strike-continues/article_664d7b64-692e-4a1e-b899-a12a16282297.html"
+          },
+          {
+            "url": "https://benzinga.com/z/29396704"
+          },
+          {
+            "url": "https://bjwarehousing.com/ups-2026-facility-closures-among-22-sites-affected-amid-teamsters-dispute/"
+          },
+          {
+            "url": "https://cep-research.com/2026/12/01/ups-to-cut-525-jobs-in-belgium-after-deal-ends-strike"
+          },
+          {
+            "url": "https://claveprep.com/blog/ups-layoffs-2026-career-transition-guide"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/2024_Teamsters_Amazon_Strike"
+          },
+          {
+            "url": "https://finance.yahoo.com/small-business/articles/ups-teamsters-contract-expires-2028-153400844.html"
+          },
+          {
+            "url": "https://journalarta.com/en/2026/12/01/gamestop-shares-hold-above-50-day-average-as-rebound-reaches-26-03"
+          },
+          {
+            "url": "https://journalarta.com/en/2026/12/01/ups-stock-holds-five-day-lead-over-sp-500-after-six-session-rise/"
+          },
+          {
+            "url": "https://journalarta.com/en/2026/12/03/gamestop-flat-at-25-61-after-five-day-decline"
+          },
+          {
+            "url": "https://prnewswire.com/news-releases/teamsters-win-104-day-ulp-strike-at-cargill-salt-302950870.html"
+          },
+          {
+            "url": "https://seekingalpha.com/news/4678830-united-parcel-service-extends-weekly-price-rally-check-analysis?feed_item_type=news"
+          },
+          {
+            "url": "https://www.benzinga.com/news/earnings/22/07/28205702/why-is-ups-stock-falling-today"
+          },
+          {
+            "url": "https://www.google.com/finance/beta/quote/UPS:NYSE"
+          },
+          {
+            "url": "https://www.google.com/finance/quote/UPS:NYSE"
+          },
+          {
+            "url": "https://www.gurufocus.com/news/9235727/ups-stock-climbs-45-on-breakout-is-the-58-dividend-yield-safe"
+          },
+          {
+            "url": "https://www.supplychaindive.com/news/ups-2026-closures-layoffs-building-locations/812344/"
+          },
+          {
+            "url": "https://www.thehrdigest.com/ups-layoffs-in-2026-to-hit-30000-jobs-voluntary-buyouts-lead-the-way-out/"
+          }
+        ]
+      }
+    ]
+  }
 }
