@@ -1,3068 +1,3069 @@
 {
-  "asof_session": "2026-12-02",
+  "asof_session": "2026-12-03",
   "asof_index": 399,
-  "market_breadth_pct": 65.6,
+  "market_breadth_pct": 66.0,
   "breadth_gate": "PASS",
-  "candidate_count": 11,
+  "candidate_count": 7,
   "signals": [
     {
       "symbol": "A",
       "decision": "REJECT",
       "tier": null,
-      "score": 49.0054,
+      "score": 44.4935,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 185.14,
-      "stop_price": 175.1371,
-      "target_price": 230.1532,
-      "atr_14": 5.0015,
-      "rs_excess_pct": 25.7316,
-      "breakout_strength": -1.2692
+      "entry_price": 181.77,
+      "stop_price": 172.1587,
+      "target_price": 225.0208,
+      "atr_14": 4.8056,
+      "rs_excess_pct": 25.6417,
+      "breakout_strength": -3.0663
     },
     {
       "symbol": "AAPL",
       "decision": "REJECT",
       "tier": null,
-      "score": 18.1727,
+      "score": 13.6728,
       "blockers": [
-        "NO_BREAKOUT"
+        "NO_BREAKOUT",
+        "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 351.3,
-      "stop_price": 336.6904,
-      "target_price": 417.0431,
-      "atr_14": 7.3048,
-      "rs_excess_pct": 11.369,
-      "breakout_strength": -2.6371
+      "entry_price": 346.55,
+      "stop_price": 331.934,
+      "target_price": 412.3222,
+      "atr_14": 7.308,
+      "rs_excess_pct": 9.8353,
+      "breakout_strength": -3.9535
     },
     {
       "symbol": "ABT",
       "decision": "REJECT",
       "tier": null,
-      "score": 0.2131,
+      "score": -11.3361,
       "blockers": [
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 107.12,
-      "stop_price": 101.7123,
-      "target_price": 131.4546,
-      "atr_14": 2.7038,
-      "rs_excess_pct": 0.7805,
-      "breakout_strength": -8.4131
+      "entry_price": 102.12,
+      "stop_price": 96.2843,
+      "target_price": 128.3807,
+      "atr_14": 2.9179,
+      "rs_excess_pct": -1.3793,
+      "breakout_strength": -12.6881
     },
     {
       "symbol": "ACN",
       "decision": "REJECT",
       "tier": null,
-      "score": 38.1758,
+      "score": 59.5456,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 232.43,
-      "stop_price": 213.8857,
-      "target_price": 315.8794,
-      "atr_14": 9.2722,
-      "rs_excess_pct": 27.8175,
-      "breakout_strength": -14.4534
+      "entry_price": 249.49,
+      "stop_price": 229.2416,
+      "target_price": 340.608,
+      "atr_14": 10.1242,
+      "rs_excess_pct": 34.1128,
+      "breakout_strength": -8.1745
     },
     {
       "symbol": "ADBE",
       "decision": "REJECT",
       "tier": null,
-      "score": -36.0367,
+      "score": -39.594,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 221.73,
-      "stop_price": 206.0676,
-      "target_price": 292.2108,
-      "atr_14": 7.8312,
-      "rs_excess_pct": -17.5251,
-      "breakout_strength": -18.5116
+      "entry_price": 217.76,
+      "stop_price": 201.7441,
+      "target_price": 289.8315,
+      "atr_14": 8.0079,
+      "rs_excess_pct": -19.6234,
+      "breakout_strength": -19.9706
     },
     {
       "symbol": "ADI",
       "decision": "REJECT",
       "tier": null,
-      "score": -12.2489,
+      "score": -9.186,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 360.55,
-      "stop_price": 316.1569,
-      "target_price": 560.3189,
-      "atr_14": 22.1965,
-      "rs_excess_pct": 4.5927,
-      "breakout_strength": -16.8416
+      "entry_price": 365.27,
+      "stop_price": 321.4479,
+      "target_price": 562.4692,
+      "atr_14": 21.911,
+      "rs_excess_pct": 6.567,
+      "breakout_strength": -15.7529
     },
     {
       "symbol": "ADM",
       "decision": "REJECT",
       "tier": null,
-      "score": -31.6667,
+      "score": -32.0054,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 68.135,
-      "stop_price": 64.5047,
-      "target_price": 84.4715,
-      "atr_14": 1.8152,
-      "rs_excess_pct": -16.4012,
-      "breakout_strength": -15.2655
+      "entry_price": 67.19,
+      "stop_price": 63.6081,
+      "target_price": 83.3088,
+      "atr_14": 1.791,
+      "rs_excess_pct": -15.5647,
+      "breakout_strength": -16.4407
     },
     {
       "symbol": "ADP",
       "decision": "REJECT",
       "tier": null,
-      "score": 37.0312,
+      "score": 35.4594,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 316.4,
-      "stop_price": 304.6772,
-      "target_price": 369.1526,
-      "atr_14": 5.8614,
-      "rs_excess_pct": 16.4421,
-      "breakout_strength": -1.0972
+      "entry_price": 315.2,
+      "stop_price": 303.2207,
+      "target_price": 369.107,
+      "atr_14": 5.9897,
+      "rs_excess_pct": 16.0384,
+      "breakout_strength": -1.4723
     },
     {
       "symbol": "ADSK",
       "decision": "REJECT",
       "tier": null,
-      "score": 8.3604,
+      "score": -8.9547,
       "blockers": [
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 253.8,
-      "stop_price": 234.7576,
-      "target_price": 339.4909,
-      "atr_14": 9.5212,
-      "rs_excess_pct": 8.2401,
-      "breakout_strength": -8.9947
+      "entry_price": 237.145,
+      "stop_price": 217.4714,
+      "target_price": 325.6761,
+      "atr_14": 9.8368,
+      "rs_excess_pct": 4.0375,
+      "breakout_strength": -14.9667
     },
     {
       "symbol": "AFL",
       "decision": "REJECT",
       "tier": null,
-      "score": 13.2108,
+      "score": 7.9947,
       "blockers": [
-        "NO_BREAKOUT"
+        "NO_BREAKOUT",
+        "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 125.54,
-      "stop_price": 121.8082,
-      "target_price": 142.3333,
-      "atr_14": 1.8659,
-      "rs_excess_pct": 10.8061,
-      "breakout_strength": -3.5347
+      "entry_price": 123.455,
+      "stop_price": 119.464,
+      "target_price": 141.4145,
+      "atr_14": 1.9955,
+      "rs_excess_pct": 9.0151,
+      "breakout_strength": -5.1368
     },
     {
       "symbol": "AIG",
       "decision": "REJECT",
       "tier": null,
-      "score": 13.4145,
+      "score": 6.487,
       "blockers": [
-        "NO_BREAKOUT"
+        "NO_BREAKOUT",
+        "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 81.435,
-      "stop_price": 78.5231,
-      "target_price": 94.5387,
-      "atr_14": 1.456,
-      "rs_excess_pct": 10.7937,
-      "breakout_strength": -2.8048
+      "entry_price": 79.615,
+      "stop_price": 76.5761,
+      "target_price": 93.2902,
+      "atr_14": 1.5195,
+      "rs_excess_pct": 8.4465,
+      "breakout_strength": -4.977
     },
     {
       "symbol": "AIZ",
       "decision": "REJECT",
       "tier": null,
-      "score": 25.3477,
+      "score": 20.4665,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 316.415,
-      "stop_price": 306.0048,
-      "target_price": 363.2611,
-      "atr_14": 5.2051,
-      "rs_excess_pct": 14.7311,
-      "breakout_strength": -3.714
+      "entry_price": 312.415,
+      "stop_price": 301.6311,
+      "target_price": 360.9425,
+      "atr_14": 5.3919,
+      "rs_excess_pct": 12.7211,
+      "breakout_strength": -4.9312
     },
     {
       "symbol": "AKAM",
       "decision": "REJECT",
       "tier": null,
-      "score": -12.4826,
+      "score": 1.0214,
       "blockers": [
         "BELOW_SMA150",
-        "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 94.37,
-      "stop_price": 84.7649,
-      "target_price": 137.5929,
-      "atr_14": 4.8025,
-      "rs_excess_pct": -6.9802,
-      "breakout_strength": -5.5024
+      "entry_price": 101.43,
+      "stop_price": 91.1967,
+      "target_price": 147.4799,
+      "atr_14": 5.1167,
+      "rs_excess_pct": -0.5457,
+      "breakout_strength": 1.5671
     },
     {
       "symbol": "ALL",
       "decision": "REJECT",
       "tier": null,
-      "score": 9.7054,
+      "score": 6.929,
       "blockers": [
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 264.785,
-      "stop_price": 253.6236,
-      "target_price": 315.0115,
-      "atr_14": 5.5807,
-      "rs_excess_pct": 5.7777,
-      "breakout_strength": -5.3697
+      "entry_price": 262.99,
+      "stop_price": 251.3891,
+      "target_price": 315.1942,
+      "atr_14": 5.8005,
+      "rs_excess_pct": 4.5327,
+      "breakout_strength": -6.0112
     },
     {
       "symbol": "AMAT",
       "decision": "REJECT",
       "tier": null,
-      "score": -42.8704,
+      "score": -36.1915,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 332.22,
-      "stop_price": 282.6167,
-      "target_price": 555.435,
-      "atr_14": 24.8017,
-      "rs_excess_pct": -20.9021,
-      "breakout_strength": -21.9683
+      "entry_price": 343.65,
+      "stop_price": 294.7969,
+      "target_price": 563.4889,
+      "atr_14": 24.4265,
+      "rs_excess_pct": -16.9079,
+      "breakout_strength": -19.2836
     },
     {
       "symbol": "AMGN",
-      "decision": "BUY_CANDIDATE",
-      "tier": "B",
-      "score": 37.4136,
-      "blockers": [],
-      "entry_price": 484.16,
-      "stop_price": 460.126,
-      "target_price": 592.3129,
-      "atr_14": 12.017,
-      "rs_excess_pct": 13.1674,
-      "breakout_strength": 0.9234
+      "decision": "REJECT",
+      "tier": null,
+      "score": 31.7729,
+      "blockers": [
+        "NO_BREAKOUT"
+      ],
+      "entry_price": 477.185,
+      "stop_price": 453.537,
+      "target_price": 583.6009,
+      "atr_14": 11.824,
+      "rs_excess_pct": 12.2797,
+      "breakout_strength": -1.7734
     },
     {
       "symbol": "AMP",
       "decision": "REJECT",
       "tier": null,
-      "score": -8.2675,
+      "score": -14.3052,
       "blockers": [
+        "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 508.97,
-      "stop_price": 487.2512,
-      "target_price": 606.7048,
-      "atr_14": 10.8594,
-      "rs_excess_pct": -4.243,
-      "breakout_strength": -5.2956
+      "entry_price": 499.14,
+      "stop_price": 476.8674,
+      "target_price": 599.3669,
+      "atr_14": 11.1363,
+      "rs_excess_pct": -7.1806,
+      "breakout_strength": -7.1246
     },
     {
       "symbol": "AMZN",
       "decision": "REJECT",
       "tier": null,
-      "score": 4.2549,
+      "score": -0.498,
       "blockers": [
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 262.34,
-      "stop_price": 242.4971,
-      "target_price": 351.633,
-      "atr_14": 9.9214,
-      "rs_excess_pct": 6.1182,
-      "breakout_strength": -4.6834
+      "entry_price": 258.715,
+      "stop_price": 239.1642,
+      "target_price": 346.6938,
+      "atr_14": 9.7754,
+      "rs_excess_pct": 4.0871,
+      "breakout_strength": -6.0004
     },
     {
       "symbol": "AON",
       "decision": "REJECT",
       "tier": null,
-      "score": 8.8247,
+      "score": 5.0273,
       "blockers": [
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 341.57,
-      "stop_price": 327.9057,
-      "target_price": 403.0591,
-      "atr_14": 6.8321,
-      "rs_excess_pct": 6.6375,
-      "breakout_strength": -2.749
+      "entry_price": 334.985,
+      "stop_price": 321.1504,
+      "target_price": 397.2405,
+      "atr_14": 6.9173,
+      "rs_excess_pct": 6.7878,
+      "breakout_strength": -4.6238
     },
     {
       "symbol": "APA",
       "decision": "REJECT",
       "tier": null,
-      "score": 21.1117,
-      "blockers": [
-        "NO_BREAKOUT"
-      ],
-      "entry_price": 48.265,
-      "stop_price": 45.0324,
-      "target_price": 62.8115,
-      "atr_14": 1.6163,
-      "rs_excess_pct": 11.7617,
-      "breakout_strength": -8.8652
-    },
-    {
-      "symbol": "APD",
-      "decision": "REJECT",
-      "tier": null,
-      "score": 14.0536,
+      "score": 3.0833,
       "blockers": [
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 318.63,
-      "stop_price": 307.27,
-      "target_price": 369.7501,
-      "atr_14": 5.68,
-      "rs_excess_pct": 6.8803,
-      "breakout_strength": -0.9943
+      "entry_price": 45.215,
+      "stop_price": 41.8069,
+      "target_price": 60.5514,
+      "atr_14": 1.704,
+      "rs_excess_pct": 7.0484,
+      "breakout_strength": -14.6242
+    },
+    {
+      "symbol": "APD",
+      "decision": "BUY_CANDIDATE",
+      "tier": "B",
+      "score": 21.1228,
+      "blockers": [],
+      "entry_price": 323.635,
+      "stop_price": 311.9334,
+      "target_price": 376.292,
+      "atr_14": 5.8508,
+      "rs_excess_pct": 11.2419,
+      "breakout_strength": 0.0881
     },
     {
       "symbol": "APH",
       "decision": "REJECT",
       "tier": null,
-      "score": 9.6843,
+      "score": 5.6088,
       "blockers": [
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 82.79,
-      "stop_price": 74.2965,
-      "target_price": 121.0108,
-      "atr_14": 4.2468,
-      "rs_excess_pct": 6.8075,
-      "breakout_strength": -3.3392
+      "entry_price": 82.135,
+      "stop_price": 73.8771,
+      "target_price": 119.2953,
+      "atr_14": 4.1289,
+      "rs_excess_pct": 4.4081,
+      "breakout_strength": -4.1039
     },
     {
       "symbol": "AVY",
       "decision": "REJECT",
       "tier": null,
-      "score": 14.7425,
+      "score": 17.762,
       "blockers": [
-        "NO_BREAKOUT",
-        "RS_EXCESS_BELOW_MIN"
+        "NO_BREAKOUT"
       ],
-      "entry_price": 185.085,
-      "stop_price": 177.9958,
-      "target_price": 216.9862,
-      "atr_14": 3.5446,
-      "rs_excess_pct": 9.85,
-      "breakout_strength": -4.5904
+      "entry_price": 185.87,
+      "stop_price": 178.8711,
+      "target_price": 217.3649,
+      "atr_14": 3.4994,
+      "rs_excess_pct": 12.1086,
+      "breakout_strength": -4.1858
     },
     {
       "symbol": "AXP",
       "decision": "REJECT",
       "tier": null,
-      "score": -5.8031,
+      "score": -9.5404,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 321.09,
-      "stop_price": 307.8178,
-      "target_price": 380.8149,
-      "atr_14": 6.6361,
-      "rs_excess_pct": 0.8052,
-      "breakout_strength": -6.6083
+      "entry_price": 313.07,
+      "stop_price": 299.5429,
+      "target_price": 373.9421,
+      "atr_14": 6.7636,
+      "rs_excess_pct": -0.5995,
+      "breakout_strength": -8.941
     },
     {
       "symbol": "AZO",
       "decision": "REJECT",
       "tier": null,
-      "score": 8.3794,
+      "score": 4.2619,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 3195.845,
-      "stop_price": 3049.2189,
-      "target_price": 3855.6625,
-      "atr_14": 73.3131,
-      "rs_excess_pct": 12.1351,
-      "breakout_strength": -6.7214
+      "entry_price": 3154.335,
+      "stop_price": 3007.158,
+      "target_price": 3816.6315,
+      "atr_14": 73.5885,
+      "rs_excess_pct": 10.4418,
+      "breakout_strength": -7.933
     },
     {
       "symbol": "BA",
       "decision": "REJECT",
       "tier": null,
-      "score": -23.5167,
+      "score": -23.6553,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 173.92,
-      "stop_price": 163.6451,
-      "target_price": 220.157,
-      "atr_14": 5.1374,
-      "rs_excess_pct": -13.5095,
-      "breakout_strength": -10.0072
+      "entry_price": 173.49,
+      "stop_price": 163.5516,
+      "target_price": 218.2129,
+      "atr_14": 4.9692,
+      "rs_excess_pct": -13.4255,
+      "breakout_strength": -10.2297
     },
     {
       "symbol": "BAC",
       "decision": "REJECT",
       "tier": null,
-      "score": -26.0809,
+      "score": -30.5149,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 48.89,
-      "stop_price": 46.7157,
-      "target_price": 58.6746,
-      "atr_14": 1.0872,
-      "rs_excess_pct": -18.3088,
-      "breakout_strength": -7.7721
+      "entry_price": 47.5,
+      "stop_price": 45.2369,
+      "target_price": 57.684,
+      "atr_14": 1.1316,
+      "rs_excess_pct": -20.1206,
+      "breakout_strength": -10.3943
     },
     {
       "symbol": "BALL",
       "decision": "REJECT",
       "tier": null,
-      "score": 14.5092,
+      "score": 15.4015,
       "blockers": [
-        "NO_BREAKOUT",
-        "RS_EXCESS_BELOW_MIN"
+        "NO_BREAKOUT"
       ],
-      "entry_price": 66.62,
-      "stop_price": 63.7498,
-      "target_price": 79.5358,
-      "atr_14": 1.4351,
-      "rs_excess_pct": 8.7485,
-      "breakout_strength": -3.8117
+      "entry_price": 66.475,
+      "stop_price": 63.7277,
+      "target_price": 78.8379,
+      "atr_14": 1.3737,
+      "rs_excess_pct": 10.1571,
+      "breakout_strength": -4.0211
     },
     {
       "symbol": "BAX",
       "decision": "REJECT",
       "tier": null,
-      "score": 8.9505,
+      "score": 10.9734,
       "blockers": [
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 25.86,
-      "stop_price": 24.1076,
-      "target_price": 33.7458,
-      "atr_14": 0.8762,
-      "rs_excess_pct": 3.8652,
-      "breakout_strength": -6.2024
+      "entry_price": 25.925,
+      "stop_price": 24.1733,
+      "target_price": 33.8077,
+      "atr_14": 0.8759,
+      "rs_excess_pct": 5.6378,
+      "breakout_strength": -5.9666
     },
     {
       "symbol": "BBY",
       "decision": "REJECT",
       "tier": null,
-      "score": 45.9424,
+      "score": 47.8401,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 103.985,
-      "stop_price": 97.0355,
-      "target_price": 135.258,
-      "atr_14": 3.4748,
-      "rs_excess_pct": 24.0601,
-      "breakout_strength": -2.654
+      "entry_price": 104.605,
+      "stop_price": 97.744,
+      "target_price": 135.4795,
+      "atr_14": 3.4305,
+      "rs_excess_pct": 25.0868,
+      "breakout_strength": -2.0736
     },
     {
       "symbol": "BDX",
       "decision": "REJECT",
       "tier": null,
-      "score": 39.4059,
+      "score": 39.56,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 215.415,
-      "stop_price": 207.5052,
-      "target_price": 251.0091,
-      "atr_14": 3.9549,
-      "rs_excess_pct": 18.7323,
-      "breakout_strength": -3.3016
+      "entry_price": 215.07,
+      "stop_price": 207.2323,
+      "target_price": 250.3395,
+      "atr_14": 3.9188,
+      "rs_excess_pct": 19.5634,
+      "breakout_strength": -3.4565
     },
     {
       "symbol": "BEN",
       "decision": "REJECT",
       "tier": null,
-      "score": 12.1017,
+      "score": 9.7324,
       "blockers": [
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 34.915,
-      "stop_price": 32.8824,
-      "target_price": 44.0617,
-      "atr_14": 1.0163,
-      "rs_excess_pct": 9.9772,
-      "breakout_strength": -5.0707
+      "entry_price": 34.735,
+      "stop_price": 32.7357,
+      "target_price": 43.7318,
+      "atr_14": 0.9996,
+      "rs_excess_pct": 8.7621,
+      "breakout_strength": -5.5601
     },
     {
       "symbol": "BF.B",
       "decision": "REJECT",
       "tier": null,
-      "score": 11.2117,
+      "score": 15.0731,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 29.245,
-      "stop_price": 27.5261,
-      "target_price": 36.9802,
-      "atr_14": 0.8595,
-      "rs_excess_pct": 10.8802,
-      "breakout_strength": -7.3352
+      "entry_price": 29.67,
+      "stop_price": 27.7789,
+      "target_price": 38.1802,
+      "atr_14": 0.9456,
+      "rs_excess_pct": 11.9435,
+      "breakout_strength": -5.9886
     },
     {
       "symbol": "BIIB",
-      "decision": "REJECT",
-      "tier": null,
-      "score": 32.3382,
-      "blockers": [
-        "NO_BREAKOUT"
-      ],
-      "entry_price": 257.21,
-      "stop_price": 242.3068,
-      "target_price": 324.2742,
-      "atr_14": 7.4516,
-      "rs_excess_pct": 18.6712,
-      "breakout_strength": -4.6982
+      "decision": "BUY_CANDIDATE",
+      "tier": "A",
+      "score": 96.6796,
+      "blockers": [],
+      "entry_price": 307.87,
+      "stop_price": 286.9728,
+      "target_price": 401.9075,
+      "atr_14": 10.4486,
+      "rs_excess_pct": 41.4527,
+      "breakout_strength": 14.0724
     },
     {
       "symbol": "BKNG",
       "decision": "REJECT",
       "tier": null,
-      "score": -33.9582,
+      "score": -34.9081,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 151.22,
-      "stop_price": 141.0661,
-      "target_price": 196.9124,
-      "atr_14": 5.0769,
-      "rs_excess_pct": -20.8638,
-      "breakout_strength": -13.0945
+      "entry_price": 147.85,
+      "stop_price": 137.566,
+      "target_price": 194.128,
+      "atr_14": 5.142,
+      "rs_excess_pct": -19.8769,
+      "breakout_strength": -15.0312
     },
     {
       "symbol": "BLK",
       "decision": "REJECT",
       "tier": null,
-      "score": 12.4276,
+      "score": 6.8164,
       "blockers": [
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 1174.585,
-      "stop_price": 1113.9175,
-      "target_price": 1447.5886,
-      "atr_14": 30.3337,
-      "rs_excess_pct": 9.8318,
-      "breakout_strength": -5.3586
+      "entry_price": 1156.58,
+      "stop_price": 1096.7081,
+      "target_price": 1426.0037,
+      "atr_14": 29.936,
+      "rs_excess_pct": 7.3883,
+      "breakout_strength": -6.8093
     },
     {
       "symbol": "BMY",
       "decision": "REJECT",
       "tier": null,
-      "score": -0.453,
+      "score": -1.0941,
       "blockers": [
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 63.3,
-      "stop_price": 60.07,
-      "target_price": 77.835,
-      "atr_14": 1.615,
-      "rs_excess_pct": -2.2766,
-      "breakout_strength": -3.4178
+      "entry_price": 63.085,
+      "stop_price": 59.8943,
+      "target_price": 77.4432,
+      "atr_14": 1.5954,
+      "rs_excess_pct": -2.1903,
+      "breakout_strength": -3.7458
     },
     {
       "symbol": "BNY",
       "decision": "REJECT",
       "tier": null,
-      "score": -2.7764,
+      "score": -9.7638,
       "blockers": [
+        "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 151.575,
-      "stop_price": 145.0107,
-      "target_price": 181.1144,
-      "atr_14": 3.2822,
-      "rs_excess_pct": -2.8548,
-      "breakout_strength": -2.0707
+      "entry_price": 147.99,
+      "stop_price": 141.4087,
+      "target_price": 177.606,
+      "atr_14": 3.2907,
+      "rs_excess_pct": -5.377,
+      "breakout_strength": -4.3869
     },
     {
       "symbol": "BRK.B",
       "decision": "REJECT",
       "tier": null,
-      "score": 24.7971,
+      "score": 25.5919,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 573.585,
-      "stop_price": 557.1928,
-      "target_price": 647.3498,
-      "atr_14": 8.1961,
-      "rs_excess_pct": 16.7431,
-      "breakout_strength": -3.8754
+      "entry_price": 574.66,
+      "stop_price": 557.7511,
+      "target_price": 650.7501,
+      "atr_14": 8.4545,
+      "rs_excess_pct": 17.2989,
+      "breakout_strength": -3.6953
     },
     {
       "symbol": "BSX",
       "decision": "REJECT",
       "tier": null,
-      "score": -11.4416,
+      "score": -7.8239,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 44.16,
-      "stop_price": 41.2428,
-      "target_price": 57.2873,
-      "atr_14": 1.4586,
-      "rs_excess_pct": -5.5191,
-      "breakout_strength": -5.9225
+      "entry_price": 44.125,
+      "stop_price": 41.2076,
+      "target_price": 57.2532,
+      "atr_14": 1.4587,
+      "rs_excess_pct": -1.8269,
+      "breakout_strength": -5.997
     },
     {
       "symbol": "C",
       "decision": "REJECT",
       "tier": null,
-      "score": -13.734,
+      "score": -17.8832,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 119.45,
-      "stop_price": 112.8546,
-      "target_price": 149.1293,
-      "atr_14": 3.2977,
-      "rs_excess_pct": -7.3945,
-      "breakout_strength": -6.3394
+      "entry_price": 117.685,
+      "stop_price": 111.155,
+      "target_price": 147.0701,
+      "atr_14": 3.265,
+      "rs_excess_pct": -10.1598,
+      "breakout_strength": -7.7234
     },
     {
       "symbol": "CAH",
       "decision": "REJECT",
       "tier": null,
-      "score": 17.1221,
+      "score": 21.0081,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 264.26,
-      "stop_price": 251.7435,
-      "target_price": 320.5845,
-      "atr_14": 6.2583,
-      "rs_excess_pct": 11.1308,
-      "breakout_strength": -7.624
+      "entry_price": 268.09,
+      "stop_price": 255.696,
+      "target_price": 323.8632,
+      "atr_14": 6.197,
+      "rs_excess_pct": 12.2971,
+      "breakout_strength": -6.2852
     },
     {
       "symbol": "CAT",
       "decision": "REJECT",
       "tier": null,
-      "score": -41.398,
+      "score": -40.4518,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 594.11,
-      "stop_price": 541.3829,
-      "target_price": 831.3822,
-      "atr_14": 26.3636,
-      "rs_excess_pct": -21.5889,
-      "breakout_strength": -19.8091
+      "entry_price": 596.95,
+      "stop_price": 545.2954,
+      "target_price": 829.3959,
+      "atr_14": 25.8273,
+      "rs_excess_pct": -21.026,
+      "breakout_strength": -19.4258
     },
     {
       "symbol": "CB",
       "decision": "REJECT",
       "tier": null,
-      "score": 22.4696,
+      "score": 17.8994,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 376.81,
-      "stop_price": 364.9307,
-      "target_price": 430.2668,
-      "atr_14": 5.9396,
-      "rs_excess_pct": 14.5902,
-      "breakout_strength": -1.8571
+      "entry_price": 373.75,
+      "stop_price": 361.9178,
+      "target_price": 426.9949,
+      "atr_14": 5.9161,
+      "rs_excess_pct": 11.8108,
+      "breakout_strength": -2.6541
     },
     {
       "symbol": "CCL",
       "decision": "REJECT",
       "tier": null,
-      "score": 30.011,
+      "score": 34.3311,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 29.24,
-      "stop_price": 27.039,
-      "target_price": 39.1447,
-      "atr_14": 1.1005,
-      "rs_excess_pct": 26.8922,
-      "breakout_strength": -6.879
+      "entry_price": 29.41,
+      "stop_price": 27.2583,
+      "target_price": 39.0926,
+      "atr_14": 1.0758,
+      "rs_excess_pct": 30.123,
+      "breakout_strength": -6.3376
     },
     {
       "symbol": "CF",
       "decision": "REJECT",
       "tier": null,
-      "score": -8.9633,
+      "score": -11.3162,
       "blockers": [
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 121.955,
-      "stop_price": 114.7156,
-      "target_price": 154.5325,
-      "atr_14": 3.6197,
-      "rs_excess_pct": -8.8122,
-      "breakout_strength": -2.9175
+      "entry_price": 120.145,
+      "stop_price": 112.9984,
+      "target_price": 152.3048,
+      "atr_14": 3.5733,
+      "rs_excess_pct": -8.2159,
+      "breakout_strength": -4.3584
     },
     {
       "symbol": "CHRW",
       "decision": "REJECT",
       "tier": null,
-      "score": 2.6028,
+      "score": 5.6533,
       "blockers": [
         "BELOW_SMA150",
-        "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 145.42,
-      "stop_price": 136.1686,
-      "target_price": 187.0515,
-      "atr_14": 4.6257,
-      "rs_excess_pct": 3.8054,
-      "breakout_strength": -1.2025
+      "entry_price": 147.7,
+      "stop_price": 138.1544,
+      "target_price": 190.6553,
+      "atr_14": 4.7728,
+      "rs_excess_pct": 5.3068,
+      "breakout_strength": 0.3465
     },
     {
       "symbol": "CI",
       "decision": "REJECT",
       "tier": null,
-      "score": -16.1183,
+      "score": -15.3117,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 269.63,
-      "stop_price": 255.1495,
-      "target_price": 334.7922,
-      "atr_14": 7.2402,
-      "rs_excess_pct": -0.9076,
-      "breakout_strength": -15.2107
+      "entry_price": 269.58,
+      "stop_price": 255.6187,
+      "target_price": 332.406,
+      "atr_14": 6.9807,
+      "rs_excess_pct": -0.5787,
+      "breakout_strength": -14.733
     },
     {
       "symbol": "CINF",
       "decision": "REJECT",
       "tier": null,
-      "score": 21.3404,
+      "score": 14.4544,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 189.86,
-      "stop_price": 184.1542,
-      "target_price": 215.5359,
-      "atr_14": 2.8529,
-      "rs_excess_pct": 14.4474,
-      "breakout_strength": -2.9544
+      "entry_price": 186.385,
+      "stop_price": 180.4339,
+      "target_price": 213.1648,
+      "atr_14": 2.9755,
+      "rs_excess_pct": 11.4482,
+      "breakout_strength": -4.7306
     },
     {
       "symbol": "CL",
       "decision": "REJECT",
       "tier": null,
-      "score": 17.458,
+      "score": 19.2963,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 98.205,
-      "stop_price": 94.3179,
-      "target_price": 115.6971,
-      "atr_14": 1.9436,
-      "rs_excess_pct": 12.7706,
-      "breakout_strength": -3.5409
+      "entry_price": 98.475,
+      "stop_price": 94.5884,
+      "target_price": 115.9648,
+      "atr_14": 1.9433,
+      "rs_excess_pct": 14.1612,
+      "breakout_strength": -3.2757
     },
     {
       "symbol": "CLX",
       "decision": "REJECT",
       "tier": null,
-      "score": 36.3506,
+      "score": 44.3215,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 109.7,
-      "stop_price": 103.6573,
-      "target_price": 136.892,
-      "atr_14": 3.0213,
-      "rs_excess_pct": 21.2112,
-      "breakout_strength": -2.2194
+      "entry_price": 112.02,
+      "stop_price": 105.926,
+      "target_price": 139.443,
+      "atr_14": 3.047,
+      "rs_excess_pct": 24.7903,
+      "breakout_strength": -0.1515
     },
     {
       "symbol": "CMCSA",
       "decision": "REJECT",
       "tier": null,
-      "score": 3.585,
+      "score": -1.2988,
       "blockers": [
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 25.445,
-      "stop_price": 24.1705,
-      "target_price": 31.1803,
-      "atr_14": 0.6373,
-      "rs_excess_pct": -0.4139,
-      "breakout_strength": -2.826
+      "entry_price": 24.9,
+      "stop_price": 23.6244,
+      "target_price": 30.6403,
+      "atr_14": 0.6378,
+      "rs_excess_pct": -0.9727,
+      "breakout_strength": -4.9074
     },
     {
       "symbol": "CME",
-      "decision": "BUY_CANDIDATE",
-      "tier": "A",
-      "score": 38.4254,
-      "blockers": [],
-      "entry_price": 323.1,
-      "stop_price": 311.4362,
-      "target_price": 375.587,
-      "atr_14": 5.8319,
-      "rs_excess_pct": 20.1162,
-      "breakout_strength": 0.5493
+      "decision": "REJECT",
+      "tier": null,
+      "score": 30.4581,
+      "blockers": [
+        "NO_BREAKOUT"
+      ],
+      "entry_price": 317.15,
+      "stop_price": 305.3326,
+      "target_price": 370.3284,
+      "atr_14": 5.9087,
+      "rs_excess_pct": 17.1434,
+      "breakout_strength": -2.1851
     },
     {
       "symbol": "CMG",
       "decision": "REJECT",
       "tier": null,
-      "score": 17.2254,
+      "score": 21.9037,
       "blockers": [
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 38.34,
-      "stop_price": 36.1754,
-      "target_price": 48.0808,
-      "atr_14": 1.0823,
-      "rs_excess_pct": 2.7362,
-      "breakout_strength": -0.1562
+      "entry_price": 38.63,
+      "stop_price": 36.4433,
+      "target_price": 48.4703,
+      "atr_14": 1.0934,
+      "rs_excess_pct": 7.0189,
+      "breakout_strength": -0.5279
     },
     {
       "symbol": "CMI",
       "decision": "REJECT",
       "tier": null,
-      "score": -30.4026,
+      "score": -28.0184,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 454.76,
-      "stop_price": 423.9644,
-      "target_price": 593.3402,
-      "atr_14": 15.3978,
-      "rs_excess_pct": -13.8051,
-      "breakout_strength": -16.5976
+      "entry_price": 456.39,
+      "stop_price": 425.5325,
+      "target_price": 595.2488,
+      "atr_14": 15.4288,
+      "rs_excess_pct": -11.7197,
+      "breakout_strength": -16.2986
     },
     {
       "symbol": "COF",
       "decision": "REJECT",
       "tier": null,
-      "score": -24.7121,
+      "score": -30.1313,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 184.915,
-      "stop_price": 174.7122,
-      "target_price": 230.8277,
-      "atr_14": 5.1014,
-      "rs_excess_pct": -11.0766,
-      "breakout_strength": -13.6355
+      "entry_price": 179.63,
+      "stop_price": 169.3531,
+      "target_price": 225.8761,
+      "atr_14": 5.1385,
+      "rs_excess_pct": -14.0274,
+      "breakout_strength": -16.1039
     },
     {
       "symbol": "COP",
       "decision": "REJECT",
       "tier": null,
-      "score": 13.0702,
+      "score": 5.8902,
       "blockers": [
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 141.79,
-      "stop_price": 134.6872,
-      "target_price": 173.7527,
-      "atr_14": 3.5514,
-      "rs_excess_pct": 7.239,
-      "breakout_strength": -7.478
+      "entry_price": 137.58,
+      "stop_price": 130.4898,
+      "target_price": 169.4858,
+      "atr_14": 3.5451,
+      "rs_excess_pct": 6.2476,
+      "breakout_strength": -10.2251
     },
     {
       "symbol": "COR",
       "decision": "REJECT",
       "tier": null,
-      "score": 19.0222,
+      "score": 20.3846,
       "blockers": [
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 352.02,
-      "stop_price": 335.9953,
-      "target_price": 424.1311,
-      "atr_14": 8.0123,
-      "rs_excess_pct": 8.0462,
-      "breakout_strength": -2.9419
+      "entry_price": 352.8,
+      "stop_price": 336.8835,
+      "target_price": 424.4242,
+      "atr_14": 7.9582,
+      "rs_excess_pct": 9.0484,
+      "breakout_strength": -2.7268
     },
     {
       "symbol": "COST",
       "decision": "REJECT",
       "tier": null,
-      "score": 37.6542,
+      "score": 40.7505,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 1089.39,
-      "stop_price": 1055.2046,
-      "target_price": 1243.2242,
-      "atr_14": 17.0927,
-      "rs_excess_pct": 24.0642,
-      "breakout_strength": -1.0437
+      "entry_price": 1095.425,
+      "stop_price": 1060.1059,
+      "target_price": 1254.3608,
+      "atr_14": 17.6595,
+      "rs_excess_pct": 26.0696,
+      "breakout_strength": -0.4955
     },
     {
       "symbol": "CRM",
       "decision": "REJECT",
       "tier": null,
-      "score": -44.923,
+      "score": -54.5891,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 193.19,
-      "stop_price": 177.6818,
-      "target_price": 262.9771,
-      "atr_14": 7.7541,
-      "rs_excess_pct": -21.4611,
-      "breakout_strength": -23.4618
+      "entry_price": 182.24,
+      "stop_price": 164.242,
+      "target_price": 263.231,
+      "atr_14": 8.999,
+      "rs_excess_pct": -26.7891,
+      "breakout_strength": -27.8
     },
     {
       "symbol": "CSCO",
       "decision": "REJECT",
       "tier": null,
-      "score": -13.5005,
+      "score": 1.584,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 101.585,
-      "stop_price": 94.4616,
-      "target_price": 133.6403,
-      "atr_14": 3.5617,
-      "rs_excess_pct": -3.642,
-      "breakout_strength": -9.8585
+      "entry_price": 109.005,
+      "stop_price": 100.9037,
+      "target_price": 145.4609,
+      "atr_14": 4.0507,
+      "rs_excess_pct": 4.8583,
+      "breakout_strength": -3.2743
     },
     {
       "symbol": "CSX",
       "decision": "REJECT",
       "tier": null,
-      "score": 19.8273,
+      "score": 19.9138,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 52.615,
-      "stop_price": 50.4517,
-      "target_price": 62.3498,
-      "atr_14": 1.0816,
-      "rs_excess_pct": 11.621,
-      "breakout_strength": -0.2181
+      "entry_price": 52.69,
+      "stop_price": 50.537,
+      "target_price": 62.3787,
+      "atr_14": 1.0765,
+      "rs_excess_pct": 11.9868,
+      "breakout_strength": -0.538
     },
     {
       "symbol": "CTAS",
       "decision": "REJECT",
       "tier": null,
-      "score": 30.8005,
+      "score": 18.131,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 226.55,
-      "stop_price": 217.9095,
-      "target_price": 265.432,
-      "atr_14": 4.3202,
-      "rs_excess_pct": 17.8427,
-      "breakout_strength": -2.6094
+      "entry_price": 218.35,
+      "stop_price": 209.0374,
+      "target_price": 260.2565,
+      "atr_14": 4.6563,
+      "rs_excess_pct": 13.0403,
+      "breakout_strength": -6.1345
     },
     {
       "symbol": "CTSH",
       "decision": "REJECT",
       "tier": null,
-      "score": 4.1459,
+      "score": 9.2425,
       "blockers": [
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 63.35,
-      "stop_price": 58.7481,
-      "target_price": 84.0585,
-      "atr_14": 2.3009,
-      "rs_excess_pct": 3.6793,
-      "breakout_strength": -13.833
+      "entry_price": 64.685,
+      "stop_price": 59.992,
+      "target_price": 85.8034,
+      "atr_14": 2.3465,
+      "rs_excess_pct": 4.7376,
+      "breakout_strength": -12.0171
     },
     {
       "symbol": "CVS",
       "decision": "REJECT",
       "tier": null,
-      "score": -23.2279,
+      "score": -17.403,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 83.02,
-      "stop_price": 77.5953,
-      "target_price": 107.4311,
-      "atr_14": 2.7123,
-      "rs_excess_pct": -10.7832,
-      "breakout_strength": -12.4446
+      "entry_price": 85.335,
+      "stop_price": 79.9416,
+      "target_price": 109.6052,
+      "atr_14": 2.6967,
+      "rs_excess_pct": -7.3998,
+      "breakout_strength": -10.0032
     },
     {
       "symbol": "CVX",
       "decision": "REJECT",
       "tier": null,
-      "score": 9.1886,
+      "score": 3.8215,
       "blockers": [
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 216.93,
-      "stop_price": 207.8882,
-      "target_price": 257.6181,
-      "atr_14": 4.5209,
-      "rs_excess_pct": 6.4642,
-      "breakout_strength": -7.4886
+      "entry_price": 212.31,
+      "stop_price": 203.4133,
+      "target_price": 252.345,
+      "atr_14": 4.4483,
+      "rs_excess_pct": 5.4969,
+      "breakout_strength": -9.4588
     },
     {
       "symbol": "DE",
       "decision": "REJECT",
       "tier": null,
-      "score": -7.4299,
+      "score": 2.3456,
       "blockers": [
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 646.905,
-      "stop_price": 605.429,
-      "target_price": 833.547,
-      "atr_14": 20.738,
-      "rs_excess_pct": -3.9318,
-      "breakout_strength": -7.285
+      "entry_price": 665.61,
+      "stop_price": 622.5851,
+      "target_price": 859.2218,
+      "atr_14": 21.5124,
+      "rs_excess_pct": 0.2496,
+      "breakout_strength": -4.6042
     },
     {
       "symbol": "DGX",
       "decision": "REJECT",
       "tier": null,
-      "score": 33.7308,
+      "score": 30.5793,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 268.05,
-      "stop_price": 258.7316,
-      "target_price": 309.9828,
-      "atr_14": 4.6592,
-      "rs_excess_pct": 14.9515,
-      "breakout_strength": -0.0522
+      "entry_price": 265.13,
+      "stop_price": 255.2545,
+      "target_price": 309.5695,
+      "atr_14": 4.9377,
+      "rs_excess_pct": 15.5319,
+      "breakout_strength": -2.2346
     },
     {
       "symbol": "DHI",
       "decision": "REJECT",
       "tier": null,
-      "score": 1.5607,
+      "score": -1.2083,
       "blockers": [
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 148.265,
-      "stop_price": 139.0377,
-      "target_price": 189.7878,
-      "atr_14": 4.6136,
-      "rs_excess_pct": 7.8365,
-      "breakout_strength": -7.9728
+      "entry_price": 147.195,
+      "stop_price": 138.2661,
+      "target_price": 187.3751,
+      "atr_14": 4.4645,
+      "rs_excess_pct": 6.4386,
+      "breakout_strength": -8.637
     },
     {
       "symbol": "DHR",
       "decision": "REJECT",
       "tier": null,
-      "score": 22.2401,
+      "score": 20.6089,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 229.85,
-      "stop_price": 218.3505,
-      "target_price": 281.5977,
-      "atr_14": 5.7497,
-      "rs_excess_pct": 12.9119,
-      "breakout_strength": -3.4852
+      "entry_price": 228.5,
+      "stop_price": 217.5326,
+      "target_price": 277.8532,
+      "atr_14": 5.4837,
+      "rs_excess_pct": 12.6903,
+      "breakout_strength": -4.0521
     },
     {
       "symbol": "DIS",
       "decision": "REJECT",
       "tier": null,
-      "score": 45.7434,
+      "score": 46.6938,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 130.175,
-      "stop_price": 124.4111,
-      "target_price": 156.1126,
-      "atr_14": 2.882,
-      "rs_excess_pct": 23.7247,
-      "breakout_strength": -1.0528
+      "entry_price": 129.905,
+      "stop_price": 124.1922,
+      "target_price": 155.6126,
+      "atr_14": 2.8564,
+      "rs_excess_pct": 25.4124,
+      "breakout_strength": -1.318
     },
     {
       "symbol": "DLTR",
       "decision": "REJECT",
       "tier": null,
-      "score": 24.1087,
+      "score": 34.7266,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 144.39,
-      "stop_price": 133.5752,
-      "target_price": 193.0567,
-      "atr_14": 5.4074,
-      "rs_excess_pct": 12.6894,
-      "breakout_strength": -7.9556
+      "entry_price": 148.57,
+      "stop_price": 137.5302,
+      "target_price": 198.249,
+      "atr_14": 5.5199,
+      "rs_excess_pct": 17.5564,
+      "breakout_strength": -5.291
     },
     {
       "symbol": "DOV",
       "decision": "REJECT",
       "tier": null,
-      "score": 16.6339,
+      "score": 16.3341,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 211.99,
-      "stop_price": 202.5287,
-      "target_price": 254.5658,
-      "atr_14": 4.7306,
-      "rs_excess_pct": 15.7128,
-      "breakout_strength": -2.3043
+      "entry_price": 211.935,
+      "stop_price": 202.9288,
+      "target_price": 252.4629,
+      "atr_14": 4.5031,
+      "rs_excess_pct": 15.4221,
+      "breakout_strength": -2.3296
     },
     {
       "symbol": "DRI",
       "decision": "REJECT",
       "tier": null,
-      "score": 31.4219,
+      "score": 32.8792,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 243.84,
-      "stop_price": 233.3521,
-      "target_price": 291.0357,
-      "atr_14": 5.244,
-      "rs_excess_pct": 14.9286,
-      "breakout_strength": -0.274
+      "entry_price": 243.88,
+      "stop_price": 233.2283,
+      "target_price": 291.8124,
+      "atr_14": 5.3258,
+      "rs_excess_pct": 16.9053,
+      "breakout_strength": -0.6356
     },
     {
       "symbol": "DVA",
       "decision": "REJECT",
       "tier": null,
-      "score": -24.5027,
+      "score": -23.7186,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 161.72,
-      "stop_price": 149.9904,
-      "target_price": 214.5032,
-      "atr_14": 5.8648,
-      "rs_excess_pct": -6.6566,
-      "breakout_strength": -17.8461
+      "entry_price": 162.7,
+      "stop_price": 151.3812,
+      "target_price": 213.6347,
+      "atr_14": 5.6594,
+      "rs_excess_pct": -6.3704,
+      "breakout_strength": -17.3482
     },
     {
       "symbol": "DVN",
       "decision": "REJECT",
       "tier": null,
-      "score": -17.2309,
+      "score": -23.119,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 45.275,
-      "stop_price": 42.3237,
-      "target_price": 58.556,
-      "atr_14": 1.4757,
-      "rs_excess_pct": -3.8484,
-      "breakout_strength": -13.3824
+      "entry_price": 43.44,
+      "stop_price": 40.508,
+      "target_price": 56.6338,
+      "atr_14": 1.466,
+      "rs_excess_pct": -6.2259,
+      "breakout_strength": -16.8931
     },
     {
       "symbol": "EBAY",
       "decision": "REJECT",
       "tier": null,
-      "score": -6.0551,
+      "score": -10.336,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 110.84,
-      "stop_price": 103.2864,
-      "target_price": 144.8311,
-      "atr_14": 3.7768,
-      "rs_excess_pct": 7.0933,
-      "breakout_strength": -13.1484
+      "entry_price": 107.36,
+      "stop_price": 99.6124,
+      "target_price": 142.2242,
+      "atr_14": 3.8738,
+      "rs_excess_pct": 5.5392,
+      "breakout_strength": -15.8753
     },
     {
       "symbol": "ECL",
       "decision": "REJECT",
       "tier": null,
-      "score": 23.9932,
+      "score": 27.05,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 310.82,
-      "stop_price": 298.952,
-      "target_price": 364.226,
-      "atr_14": 5.934,
-      "rs_excess_pct": 14.4928,
-      "breakout_strength": -2.4174
+      "entry_price": 312.535,
+      "stop_price": 300.9443,
+      "target_price": 364.6933,
+      "atr_14": 5.7954,
+      "rs_excess_pct": 16.5362,
+      "breakout_strength": -1.879
     },
     {
       "symbol": "EFX",
       "decision": "REJECT",
       "tier": null,
-      "score": -1.5451,
+      "score": -7.8413,
       "blockers": [
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 180.28,
-      "stop_price": 169.7261,
-      "target_price": 227.7725,
-      "atr_14": 5.2769,
-      "rs_excess_pct": 0.5154,
-      "breakout_strength": -7.9688
+      "entry_price": 176.87,
+      "stop_price": 165.9625,
+      "target_price": 225.9537,
+      "atr_14": 5.4537,
+      "rs_excess_pct": -2.0146,
+      "breakout_strength": -9.7095
     },
     {
       "symbol": "EL",
-      "decision": "BUY_CANDIDATE",
-      "tier": "B",
-      "score": 47.2107,
-      "blockers": [],
-      "entry_price": 117.75,
-      "stop_price": 110.107,
-      "target_price": 152.1433,
-      "atr_14": 3.8215,
-      "rs_excess_pct": 19.9495,
-      "breakout_strength": 0.3409
+      "decision": "REJECT",
+      "tier": null,
+      "score": 42.8572,
+      "blockers": [
+        "NO_BREAKOUT"
+      ],
+      "entry_price": 116.26,
+      "stop_price": 108.7841,
+      "target_price": 149.9014,
+      "atr_14": 3.7379,
+      "rs_excess_pct": 19.8402,
+      "breakout_strength": -1.9358
     },
     {
       "symbol": "ELV",
       "decision": "REJECT",
       "tier": null,
-      "score": -18.25,
+      "score": -15.7899,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 380.25,
-      "stop_price": 353.0642,
-      "target_price": 502.5863,
-      "atr_14": 13.5929,
-      "rs_excess_pct": -2.7125,
-      "breakout_strength": -15.5375
+      "entry_price": 387.79,
+      "stop_price": 360.9682,
+      "target_price": 508.4879,
+      "atr_14": 13.4109,
+      "rs_excess_pct": -1.9272,
+      "breakout_strength": -13.8627
     },
     {
       "symbol": "EMR",
       "decision": "REJECT",
       "tier": null,
-      "score": 28.6846,
+      "score": 28.7109,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 169.34,
-      "stop_price": 159.0167,
-      "target_price": 215.795,
-      "atr_14": 5.1617,
-      "rs_excess_pct": 17.4063,
-      "breakout_strength": -1.15
+      "entry_price": 169.47,
+      "stop_price": 159.074,
+      "target_price": 216.252,
+      "atr_14": 5.198,
+      "rs_excess_pct": 17.4144,
+      "breakout_strength": -1.0741
     },
     {
       "symbol": "EOG",
       "decision": "REJECT",
       "tier": null,
-      "score": 10.5812,
+      "score": 2.6675,
       "blockers": [
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 155.29,
-      "stop_price": 147.3364,
-      "target_price": 191.0813,
-      "atr_14": 3.9768,
-      "rs_excess_pct": 8.1717,
-      "breakout_strength": -6.3841
+      "entry_price": 149.775,
+      "stop_price": 141.8688,
+      "target_price": 185.353,
+      "atr_14": 3.9531,
+      "rs_excess_pct": 7.4917,
+      "breakout_strength": -9.7088
     },
     {
       "symbol": "ETN",
       "decision": "REJECT",
       "tier": null,
-      "score": -18.1205,
+      "score": -16.2273,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 351.59,
-      "stop_price": 318.1257,
-      "target_price": 502.1793,
-      "atr_14": 16.7321,
-      "rs_excess_pct": -6.6198,
-      "breakout_strength": -11.5007
+      "entry_price": 356.25,
+      "stop_price": 323.6274,
+      "target_price": 503.0515,
+      "atr_14": 16.3113,
+      "rs_excess_pct": -5.8995,
+      "breakout_strength": -10.3277
     },
     {
       "symbol": "EW",
       "decision": "REJECT",
       "tier": null,
-      "score": 33.3832,
+      "score": 34.7413,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 105.155,
-      "stop_price": 100.4217,
-      "target_price": 126.4549,
-      "atr_14": 2.3667,
-      "rs_excess_pct": 18.9875,
-      "breakout_strength": -2.5756
+      "entry_price": 104.92,
+      "stop_price": 100.2551,
+      "target_price": 125.9121,
+      "atr_14": 2.3325,
+      "rs_excess_pct": 21.0075,
+      "breakout_strength": -2.7933
     },
     {
       "symbol": "EXPD",
-      "decision": "BUY_CANDIDATE",
-      "tier": "B",
-      "score": 30.7163,
-      "blockers": [],
-      "entry_price": 206.85,
-      "stop_price": 196.8121,
-      "target_price": 252.0205,
-      "atr_14": 5.0189,
-      "rs_excess_pct": 14.7189,
-      "breakout_strength": 0.1016
+      "decision": "REJECT",
+      "tier": null,
+      "score": 32.4195,
+      "blockers": [
+        "NO_BREAKOUT"
+      ],
+      "entry_price": 208.445,
+      "stop_price": 198.3137,
+      "target_price": 254.0359,
+      "atr_14": 5.0657,
+      "rs_excess_pct": 16.0148,
+      "breakout_strength": -0.1126
     },
     {
       "symbol": "EXPE",
       "decision": "REJECT",
       "tier": null,
-      "score": -35.5019,
+      "score": -34.4566,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 255.04,
-      "stop_price": 232.7303,
-      "target_price": 355.4337,
-      "atr_14": 11.1549,
-      "rs_excess_pct": -13.8432,
-      "breakout_strength": -21.6587
+      "entry_price": 253.035,
+      "stop_price": 230.9644,
+      "target_price": 352.3527,
+      "atr_14": 11.0353,
+      "rs_excess_pct": -12.1819,
+      "breakout_strength": -22.2746
     },
     {
       "symbol": "F",
       "decision": "REJECT",
       "tier": null,
-      "score": -19.625,
+      "score": -27.5883,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 11.795,
-      "stop_price": 11.082,
-      "target_price": 15.0036,
-      "atr_14": 0.3565,
-      "rs_excess_pct": -12.426,
-      "breakout_strength": -7.1991
+      "entry_price": 11.295,
+      "stop_price": 10.539,
+      "target_price": 14.6971,
+      "atr_14": 0.378,
+      "rs_excess_pct": -16.4553,
+      "breakout_strength": -11.133
     },
     {
       "symbol": "FAST",
       "decision": "REJECT",
       "tier": null,
-      "score": 19.7994,
+      "score": 19.0277,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 53.39,
-      "stop_price": 50.9447,
-      "target_price": 64.3937,
-      "atr_14": 1.2226,
-      "rs_excess_pct": 15.1088,
-      "breakout_strength": -5.0844
+      "entry_price": 53.615,
+      "stop_price": 51.2094,
+      "target_price": 64.4402,
+      "atr_14": 1.2028,
+      "rs_excess_pct": 13.6108,
+      "breakout_strength": -4.6844
     },
     {
       "symbol": "FCX",
       "decision": "REJECT",
       "tier": null,
-      "score": -49.6546,
+      "score": -43.1673,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 52.835,
-      "stop_price": 47.1472,
-      "target_price": 78.4302,
-      "atr_14": 2.8439,
-      "rs_excess_pct": -25.117,
-      "breakout_strength": -24.5376
+      "entry_price": 53.865,
+      "stop_price": 48.3849,
+      "target_price": 78.5255,
+      "atr_14": 2.7401,
+      "rs_excess_pct": -21.3175,
+      "breakout_strength": -21.8498
     },
     {
       "symbol": "FDX",
       "decision": "REJECT",
       "tier": null,
-      "score": 8.033,
+      "score": 7.1315,
       "blockers": [
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 324.67,
-      "stop_price": 309.3472,
-      "target_price": 393.6224,
-      "atr_14": 7.6614,
-      "rs_excess_pct": 6.1753,
-      "breakout_strength": -2.1253
+      "entry_price": 325.31,
+      "stop_price": 310.2503,
+      "target_price": 393.0787,
+      "atr_14": 7.5299,
+      "rs_excess_pct": 4.8822,
+      "breakout_strength": -1.9324
     },
     {
       "symbol": "FFIV",
       "decision": "REJECT",
       "tier": null,
-      "score": -41.666,
+      "score": -12.919,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 331.675,
-      "stop_price": 305.6695,
-      "target_price": 448.6999,
-      "atr_14": 13.0028,
-      "rs_excess_pct": -11.954,
-      "breakout_strength": -29.712
+      "entry_price": 391.505,
+      "stop_price": 357.6522,
+      "target_price": 543.8426,
+      "atr_14": 16.9264,
+      "rs_excess_pct": 4.114,
+      "breakout_strength": -17.0329
     },
     {
       "symbol": "FIS",
       "decision": "REJECT",
       "tier": null,
-      "score": -65.4193,
+      "score": -69.1973,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 26.97,
-      "stop_price": 24.4884,
-      "target_price": 38.1371,
-      "atr_14": 1.2408,
-      "rs_excess_pct": -31.6358,
-      "breakout_strength": -33.7835
+      "entry_price": 26.12,
+      "stop_price": 23.65,
+      "target_price": 37.2352,
+      "atr_14": 1.235,
+      "rs_excess_pct": -33.3269,
+      "breakout_strength": -35.8704
     },
     {
       "symbol": "FISV",
       "decision": "REJECT",
       "tier": null,
-      "score": 11.8614,
+      "score": -1.7421,
       "blockers": [
-        "NO_BREAKOUT"
+        "NO_BREAKOUT",
+        "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 57.64,
-      "stop_price": 53.3968,
-      "target_price": 76.7345,
-      "atr_14": 2.1216,
-      "rs_excess_pct": 14.167,
-      "breakout_strength": -11.6628
+      "entry_price": 55.18,
+      "stop_price": 50.6794,
+      "target_price": 75.4325,
+      "atr_14": 2.2503,
+      "rs_excess_pct": 8.8959,
+      "breakout_strength": -15.433
     },
     {
       "symbol": "FITB",
       "decision": "REJECT",
       "tier": null,
-      "score": -11.8254,
+      "score": -16.2306,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 50.975,
-      "stop_price": 48.5881,
-      "target_price": 61.716,
-      "atr_14": 1.1934,
-      "rs_excess_pct": -2.3109,
-      "breakout_strength": -9.5145
+      "entry_price": 49.765,
+      "stop_price": 47.2836,
+      "target_price": 60.9313,
+      "atr_14": 1.2407,
+      "rs_excess_pct": -4.5682,
+      "breakout_strength": -11.6624
     },
     {
       "symbol": "GD",
       "decision": "REJECT",
       "tier": null,
-      "score": 6.4878,
+      "score": 8.8912,
       "blockers": [
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 371.81,
-      "stop_price": 358.0266,
-      "target_price": 433.8352,
-      "atr_14": 6.8917,
-      "rs_excess_pct": 5.8426,
-      "breakout_strength": -3.5862
+      "entry_price": 374.28,
+      "stop_price": 360.8781,
+      "target_price": 434.5884,
+      "atr_14": 6.7009,
+      "rs_excess_pct": 6.9774,
+      "breakout_strength": -2.9458
     },
     {
       "symbol": "GE",
       "decision": "REJECT",
       "tier": null,
-      "score": 6.4874,
+      "score": 7.9731,
       "blockers": [
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 337.5,
-      "stop_price": 318.2189,
-      "target_price": 424.2647,
-      "atr_14": 9.6405,
-      "rs_excess_pct": 5.7653,
-      "breakout_strength": -1.6307
+      "entry_price": 339.52,
+      "stop_price": 320.9576,
+      "target_price": 423.0508,
+      "atr_14": 9.2812,
+      "rs_excess_pct": 6.1556,
+      "breakout_strength": -1.042
     },
     {
       "symbol": "GEN",
       "decision": "REJECT",
       "tier": null,
-      "score": 22.642,
+      "score": 22.2316,
       "blockers": [
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 31.05,
-      "stop_price": 28.9933,
-      "target_price": 40.3052,
-      "atr_14": 1.0284,
-      "rs_excess_pct": 4.9401,
-      "breakout_strength": -0.353
+      "entry_price": 31.305,
+      "stop_price": 29.1789,
+      "target_price": 40.8723,
+      "atr_14": 1.063,
+      "rs_excess_pct": 4.5067,
+      "breakout_strength": -0.9179
     },
     {
       "symbol": "GILD",
       "decision": "REJECT",
       "tier": null,
-      "score": 41.3024,
+      "score": 33.8773,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 175.365,
-      "stop_price": 167.1829,
-      "target_price": 212.1847,
-      "atr_14": 4.0911,
-      "rs_excess_pct": 21.1118,
-      "breakout_strength": -2.3689
+      "entry_price": 171.75,
+      "stop_price": 163.6485,
+      "target_price": 208.2067,
+      "atr_14": 4.0507,
+      "rs_excess_pct": 18.4568,
+      "breakout_strength": -4.3815
     },
     {
       "symbol": "GIS",
       "decision": "REJECT",
       "tier": null,
-      "score": -18.1808,
+      "score": -19.1856,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 34.27,
-      "stop_price": 31.968,
-      "target_price": 44.6289,
-      "atr_14": 1.151,
-      "rs_excess_pct": -10.7774,
-      "breakout_strength": -7.4034
+      "entry_price": 33.35,
+      "stop_price": 31.0539,
+      "target_price": 43.6826,
+      "atr_14": 1.1481,
+      "rs_excess_pct": -9.2964,
+      "breakout_strength": -9.8892
     },
     {
       "symbol": "GL",
       "decision": "REJECT",
       "tier": null,
-      "score": -19.099,
+      "score": -18.5098,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 152.815,
-      "stop_price": 146.9581,
-      "target_price": 179.1712,
-      "atr_14": 2.9285,
-      "rs_excess_pct": -8.4488,
-      "breakout_strength": -10.6502
+      "entry_price": 153.85,
+      "stop_price": 147.6896,
+      "target_price": 181.5718,
+      "atr_14": 3.0802,
+      "rs_excess_pct": -8.4647,
+      "breakout_strength": -10.045
     },
     {
       "symbol": "GLW",
       "decision": "REJECT",
       "tier": null,
-      "score": -30.6411,
+      "score": -25.8619,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 116.27,
-      "stop_price": 100.0014,
-      "target_price": 189.4788,
-      "atr_14": 8.1343,
-      "rs_excess_pct": -15.9018,
-      "breakout_strength": -14.7393
+      "entry_price": 119.73,
+      "stop_price": 103.7063,
+      "target_price": 191.8368,
+      "atr_14": 8.0119,
+      "rs_excess_pct": -13.6598,
+      "breakout_strength": -12.2021
     },
     {
       "symbol": "GOOGL",
       "decision": "REJECT",
       "tier": null,
-      "score": -24.5739,
+      "score": -24.1937,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 293.45,
-      "stop_price": 270.0448,
-      "target_price": 398.7736,
-      "atr_14": 11.7026,
-      "rs_excess_pct": -9.6935,
-      "breakout_strength": -14.8803
+      "entry_price": 291.5,
+      "stop_price": 269.2901,
+      "target_price": 391.4444,
+      "atr_14": 11.1049,
+      "rs_excess_pct": -10.6383,
+      "breakout_strength": -13.5554
     },
     {
       "symbol": "GPC",
       "decision": "REJECT",
       "tier": null,
-      "score": -9.1106,
+      "score": -8.1199,
       "blockers": [
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 122.945,
-      "stop_price": 117.014,
-      "target_price": 149.6347,
-      "atr_14": 2.9655,
-      "rs_excess_pct": -6.4688,
-      "breakout_strength": -4.9957
+      "entry_price": 123.02,
+      "stop_price": 116.4268,
+      "target_price": 152.6895,
+      "atr_14": 3.2966,
+      "rs_excess_pct": -5.7449,
+      "breakout_strength": -4.6948
     },
     {
       "symbol": "GS",
       "decision": "REJECT",
       "tier": null,
-      "score": -20.7655,
+      "score": -23.6878,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 849.29,
-      "stop_price": 793.4179,
-      "target_price": 1100.7144,
-      "atr_14": 27.936,
-      "rs_excess_pct": -11.7544,
-      "breakout_strength": -9.0111
+      "entry_price": 843.4,
+      "stop_price": 789.1502,
+      "target_price": 1087.5241,
+      "atr_14": 27.1249,
+      "rs_excess_pct": -14.0456,
+      "breakout_strength": -9.6422
     },
     {
       "symbol": "GWW",
       "decision": "REJECT",
       "tier": null,
-      "score": 21.5213,
+      "score": 19.6785,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 1449.63,
-      "stop_price": 1387.2041,
-      "target_price": 1730.5464,
-      "atr_14": 31.2129,
-      "rs_excess_pct": 16.2677,
-      "breakout_strength": -4.48
+      "entry_price": 1448.17,
+      "stop_price": 1389.0303,
+      "target_price": 1714.2988,
+      "atr_14": 29.5699,
+      "rs_excess_pct": 14.7918,
+      "breakout_strength": -4.5762
     },
     {
       "symbol": "HAL",
       "decision": "REJECT",
       "tier": null,
-      "score": -20.5036,
+      "score": -23.8028,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 32.51,
-      "stop_price": 30.4743,
-      "target_price": 41.6705,
-      "atr_14": 1.0178,
-      "rs_excess_pct": -9.9642,
-      "breakout_strength": -10.5394
+      "entry_price": 31.585,
+      "stop_price": 29.5519,
+      "target_price": 40.734,
+      "atr_14": 1.0166,
+      "rs_excess_pct": -10.718,
+      "breakout_strength": -13.0848
     },
     {
       "symbol": "HAS",
       "decision": "REJECT",
       "tier": null,
-      "score": 36.2072,
+      "score": 33.9515,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 113.095,
-      "stop_price": 106.8766,
-      "target_price": 141.0778,
-      "atr_14": 3.1092,
-      "rs_excess_pct": 24.8764,
-      "breakout_strength": -8.6618
+      "entry_price": 111.835,
+      "stop_price": 105.7493,
+      "target_price": 139.2205,
+      "atr_14": 3.0428,
+      "rs_excess_pct": 25.1251,
+      "breakout_strength": -9.6794
     },
     {
       "symbol": "HBAN",
       "decision": "REJECT",
       "tier": null,
-      "score": -19.4515,
+      "score": -23.8699,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 14.71,
-      "stop_price": 13.9897,
-      "target_price": 17.9512,
-      "atr_14": 0.3601,
-      "rs_excess_pct": -8.7654,
-      "breakout_strength": -10.6861
+      "entry_price": 14.335,
+      "stop_price": 13.5998,
+      "target_price": 17.6434,
+      "atr_14": 0.3676,
+      "rs_excess_pct": -10.9069,
+      "breakout_strength": -12.963
     },
     {
       "symbol": "HD",
       "decision": "REJECT",
       "tier": null,
-      "score": 24.4993,
+      "score": 24.877,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 356.935,
-      "stop_price": 340.5691,
-      "target_price": 430.5817,
-      "atr_14": 8.183,
-      "rs_excess_pct": 16.0969,
-      "breakout_strength": -1.8196
+      "entry_price": 354.78,
+      "stop_price": 339.068,
+      "target_price": 425.484,
+      "atr_14": 7.856,
+      "rs_excess_pct": 16.4423,
+      "breakout_strength": -1.7692
     },
     {
       "symbol": "HIG",
       "decision": "REJECT",
       "tier": null,
-      "score": 2.6584,
+      "score": -3.7503,
       "blockers": [
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 136.655,
-      "stop_price": 131.9593,
-      "target_price": 157.7858,
-      "atr_14": 2.3479,
-      "rs_excess_pct": 3.295,
-      "breakout_strength": -2.792
+      "entry_price": 134.205,
+      "stop_price": 129.2957,
+      "target_price": 156.2967,
+      "atr_14": 2.4546,
+      "rs_excess_pct": 0.4573,
+      "breakout_strength": -4.5348
     },
     {
       "symbol": "HON",
       "decision": "REJECT",
       "tier": null,
-      "score": 20.1908,
+      "score": 24.7798,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 233.3,
-      "stop_price": 221.2008,
-      "target_price": 287.7466,
-      "atr_14": 6.0496,
-      "rs_excess_pct": 16.7812,
-      "breakout_strength": -1.0602
+      "entry_price": 237.105,
+      "stop_price": 224.7773,
+      "target_price": 292.5797,
+      "atr_14": 6.1639,
+      "rs_excess_pct": 18.8188,
+      "breakout_strength": -0.1558
     },
     {
       "symbol": "HPQ",
       "decision": "REJECT",
       "tier": null,
-      "score": 2.639,
+      "score": 10.7185,
       "blockers": [
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 30.87,
-      "stop_price": 27.9803,
-      "target_price": 43.8738,
-      "atr_14": 1.4449,
-      "rs_excess_pct": 0.6159,
-      "breakout_strength": -9.8949
+      "entry_price": 31.615,
+      "stop_price": 28.6777,
+      "target_price": 44.8327,
+      "atr_14": 1.4686,
+      "rs_excess_pct": 4.1543,
+      "breakout_strength": -7.7204
     },
     {
       "symbol": "HRL",
       "decision": "REJECT",
       "tier": null,
-      "score": -3.0512,
+      "score": -22.9172,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 22.07,
-      "stop_price": 20.857,
-      "target_price": 27.5284,
-      "atr_14": 0.6065,
-      "rs_excess_pct": 4.7214,
-      "breakout_strength": -7.7727
+      "entry_price": 19.515,
+      "stop_price": 17.9072,
+      "target_price": 26.7499,
+      "atr_14": 0.8039,
+      "rs_excess_pct": -4.4675,
+      "breakout_strength": -18.4496
     },
     {
       "symbol": "HSY",
       "decision": "REJECT",
       "tier": null,
-      "score": 5.0532,
+      "score": 3.8595,
       "blockers": [
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 179.11,
-      "stop_price": 169.6438,
-      "target_price": 221.7077,
-      "atr_14": 4.7331,
-      "rs_excess_pct": 5.1269,
-      "breakout_strength": -2.61
+      "entry_price": 177.04,
+      "stop_price": 167.2445,
+      "target_price": 221.1198,
+      "atr_14": 4.8978,
+      "rs_excess_pct": 6.2222,
+      "breakout_strength": -3.7355
     },
     {
       "symbol": "IBM",
-      "decision": "REJECT",
-      "tier": null,
-      "score": 12.0562,
-      "blockers": [
-        "NO_BREAKOUT"
-      ],
-      "entry_price": 249.68,
-      "stop_price": 236.767,
-      "target_price": 307.7887,
-      "atr_14": 6.4565,
-      "rs_excess_pct": 11.7695,
-      "breakout_strength": -3.2173
+      "decision": "BUY_CANDIDATE",
+      "tier": "A",
+      "score": 42.6309,
+      "blockers": [],
+      "entry_price": 274.98,
+      "stop_price": 259.052,
+      "target_price": 346.6561,
+      "atr_14": 7.964,
+      "rs_excess_pct": 22.2126,
+      "breakout_strength": 6.5897
     },
     {
       "symbol": "ICE",
       "decision": "REJECT",
       "tier": null,
-      "score": 35.7373,
+      "score": 24.282,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 180.79,
-      "stop_price": 174.2118,
-      "target_price": 210.392,
-      "atr_14": 3.2891,
-      "rs_excess_pct": 18.1221,
-      "breakout_strength": -0.2813
+      "entry_price": 176.66,
+      "stop_price": 169.9502,
+      "target_price": 206.854,
+      "atr_14": 3.3549,
+      "rs_excess_pct": 11.8502,
+      "breakout_strength": -2.6774
     },
     {
       "symbol": "IFF",
       "decision": "REJECT",
       "tier": null,
-      "score": -5.4598,
+      "score": -3.8133,
       "blockers": [
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 84.81,
-      "stop_price": 80.549,
-      "target_price": 103.9845,
-      "atr_14": 2.1305,
-      "rs_excess_pct": 1.2497,
-      "breakout_strength": -10.9513
+      "entry_price": 84.875,
+      "stop_price": 80.7862,
+      "target_price": 103.2745,
+      "atr_14": 2.0444,
+      "rs_excess_pct": 2.8735,
+      "breakout_strength": -10.883
     },
     {
       "symbol": "INTC",
       "decision": "REJECT",
       "tier": null,
-      "score": -67.5386,
+      "score": -61.2004,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 59.95,
-      "stop_price": 50.0333,
-      "target_price": 104.5751,
-      "atr_14": 4.9583,
-      "rs_excess_pct": -30.215,
-      "breakout_strength": -37.3236
+      "entry_price": 63.015,
+      "stop_price": 53.3202,
+      "target_price": 106.6415,
+      "atr_14": 4.8474,
+      "rs_excess_pct": -27.0812,
+      "breakout_strength": -34.1192
     },
     {
       "symbol": "INTU",
       "decision": "REJECT",
       "tier": null,
-      "score": -42.0655,
+      "score": -41.8198,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 273.14,
-      "stop_price": 247.2015,
-      "target_price": 389.8631,
-      "atr_14": 12.9692,
-      "rs_excess_pct": -16.7367,
-      "breakout_strength": -25.3287
+      "entry_price": 272.505,
+      "stop_price": 246.5164,
+      "target_price": 389.4536,
+      "atr_14": 12.9943,
+      "rs_excess_pct": -16.3174,
+      "breakout_strength": -25.5023
     },
     {
       "symbol": "IP",
       "decision": "REJECT",
       "tier": null,
-      "score": -22.5211,
+      "score": -18.1092,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 31.57,
-      "stop_price": 28.7127,
-      "target_price": 44.4278,
-      "atr_14": 1.4286,
-      "rs_excess_pct": -8.6368,
-      "breakout_strength": -13.8843
+      "entry_price": 32.235,
+      "stop_price": 29.3787,
+      "target_price": 45.0884,
+      "atr_14": 1.4282,
+      "rs_excess_pct": -6.0388,
+      "breakout_strength": -12.0704
     },
     {
       "symbol": "ISRG",
       "decision": "REJECT",
       "tier": null,
-      "score": 3.3524,
+      "score": 6.1856,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 417.01,
-      "stop_price": 390.0375,
-      "target_price": 538.3861,
-      "atr_14": 13.4862,
-      "rs_excess_pct": 15.3814,
-      "breakout_strength": -14.1654
+      "entry_price": 418.75,
+      "stop_price": 391.2051,
+      "target_price": 542.7022,
+      "atr_14": 13.7725,
+      "rs_excess_pct": 17.3703,
+      "breakout_strength": -13.8073
     },
     {
       "symbol": "ITW",
       "decision": "REJECT",
       "tier": null,
-      "score": 13.2046,
+      "score": 12.0254,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 286.74,
-      "stop_price": 275.491,
-      "target_price": 337.3603,
-      "atr_14": 5.6245,
-      "rs_excess_pct": 10.4361,
-      "breakout_strength": -3.4968
+      "entry_price": 285.7,
+      "stop_price": 274.4543,
+      "target_price": 336.3057,
+      "atr_14": 5.6229,
+      "rs_excess_pct": 10.0673,
+      "breakout_strength": -3.8468
     },
     {
       "symbol": "IVZ",
       "decision": "REJECT",
       "tier": null,
-      "score": -3.727,
+      "score": -6.2527,
       "blockers": [
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 29.43,
-      "stop_price": 27.3235,
-      "target_price": 38.9093,
-      "atr_14": 1.0533,
-      "rs_excess_pct": -3.2491,
-      "breakout_strength": -2.1446
+      "entry_price": 29.385,
+      "stop_price": 27.3266,
+      "target_price": 38.6477,
+      "atr_14": 1.0292,
+      "rs_excess_pct": -5.3031,
+      "breakout_strength": -2.3754
     },
     {
       "symbol": "J",
       "decision": "REJECT",
       "tier": null,
-      "score": 11.3614,
+      "score": 16.5195,
       "blockers": [
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 151.89,
-      "stop_price": 142.8134,
-      "target_price": 192.7347,
-      "atr_14": 4.5383,
-      "rs_excess_pct": 6.3966,
-      "breakout_strength": -5.9883
+      "entry_price": 153.77,
+      "stop_price": 144.754,
+      "target_price": 194.342,
+      "atr_14": 4.508,
+      "rs_excess_pct": 8.6618,
+      "breakout_strength": -4.5973
     },
     {
       "symbol": "JCI",
       "decision": "REJECT",
       "tier": null,
-      "score": -4.7239,
+      "score": 2.8318,
       "blockers": [
-        "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 142.91,
-      "stop_price": 133.013,
-      "target_price": 187.4465,
-      "atr_14": 4.9485,
-      "rs_excess_pct": 5.9573,
-      "breakout_strength": -10.6812
+      "entry_price": 147.595,
+      "stop_price": 137.4685,
+      "target_price": 193.1643,
+      "atr_14": 5.0633,
+      "rs_excess_pct": 8.1396,
+      "breakout_strength": -7.7531
     },
     {
       "symbol": "JNJ",
       "decision": "REJECT",
       "tier": null,
-      "score": 1.5493,
+      "score": -5.0778,
       "blockers": [
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 270.045,
-      "stop_price": 257.6832,
-      "target_price": 325.673,
-      "atr_14": 6.1809,
-      "rs_excess_pct": 1.7421,
-      "breakout_strength": -6.4488
+      "entry_price": 264.21,
+      "stop_price": 252.0305,
+      "target_price": 319.0177,
+      "atr_14": 6.0897,
+      "rs_excess_pct": -0.4713,
+      "breakout_strength": -8.4702
     },
     {
       "symbol": "JPM",
       "decision": "REJECT",
       "tier": null,
-      "score": -14.0599,
+      "score": -17.297,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 326.06,
-      "stop_price": 311.7256,
-      "target_price": 390.5646,
-      "atr_14": 7.1672,
-      "rs_excess_pct": -4.8061,
-      "breakout_strength": -9.2538
+      "entry_price": 321.18,
+      "stop_price": 306.7502,
+      "target_price": 386.114,
+      "atr_14": 7.2149,
+      "rs_excess_pct": -6.685,
+      "breakout_strength": -10.612
     },
     {
       "symbol": "KEY",
       "decision": "REJECT",
       "tier": null,
-      "score": -12.6099,
+      "score": -17.8947,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 20.02,
-      "stop_price": 19.1074,
-      "target_price": 24.1269,
-      "atr_14": 0.4563,
-      "rs_excess_pct": -4.0254,
-      "breakout_strength": -8.5845
+      "entry_price": 19.475,
+      "stop_price": 18.5404,
+      "target_price": 23.6807,
+      "atr_14": 0.4673,
+      "rs_excess_pct": -6.8216,
+      "breakout_strength": -11.0731
     },
     {
       "symbol": "KLAC",
       "decision": "REJECT",
       "tier": null,
-      "score": -23.824,
+      "score": -16.2816,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 148.34,
-      "stop_price": 128.2233,
-      "target_price": 238.8651,
-      "atr_14": 10.0583,
-      "rs_excess_pct": -10.5573,
-      "breakout_strength": -13.2667
+      "entry_price": 154.26,
+      "stop_price": 134.1895,
+      "target_price": 244.5773,
+      "atr_14": 10.0353,
+      "rs_excess_pct": -6.4763,
+      "breakout_strength": -9.8053
     },
     {
       "symbol": "KMB",
       "decision": "REJECT",
       "tier": null,
-      "score": 3.3059,
+      "score": 9.6492,
       "blockers": [
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 108.07,
-      "stop_price": 103.2352,
-      "target_price": 129.8267,
-      "atr_14": 2.4174,
-      "rs_excess_pct": 3.2961,
-      "breakout_strength": -4.2824
+      "entry_price": 109.59,
+      "stop_price": 104.5446,
+      "target_price": 132.2943,
+      "atr_14": 2.5227,
+      "rs_excess_pct": 6.9268,
+      "breakout_strength": -2.9361
     },
     {
       "symbol": "KMI",
       "decision": "REJECT",
       "tier": null,
-      "score": 12.3293,
+      "score": 10.8188,
       "blockers": [
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 33.545,
-      "stop_price": 31.9356,
-      "target_price": 40.7874,
-      "atr_14": 0.8047,
-      "rs_excess_pct": 8.9903,
-      "breakout_strength": -2.5987
+      "entry_price": 33.145,
+      "stop_price": 31.5451,
+      "target_price": 40.3444,
+      "atr_14": 0.7999,
+      "rs_excess_pct": 9.9295,
+      "breakout_strength": -3.7602
     },
     {
       "symbol": "KO",
       "decision": "REJECT",
       "tier": null,
-      "score": 18.7241,
+      "score": 17.2729,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 95.445,
-      "stop_price": 92.0412,
-      "target_price": 110.7623,
-      "atr_14": 1.7019,
-      "rs_excess_pct": 12.3833,
-      "breakout_strength": -4.555
+      "entry_price": 94.91,
+      "stop_price": 91.5579,
+      "target_price": 109.9946,
+      "atr_14": 1.6761,
+      "rs_excess_pct": 12.2312,
+      "breakout_strength": -5.09
     },
     {
       "symbol": "KR",
       "decision": "REJECT",
       "tier": null,
-      "score": 20.2439,
+      "score": 26.5114,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 66.76,
-      "stop_price": 63.2312,
-      "target_price": 82.6395,
-      "atr_14": 1.7644,
-      "rs_excess_pct": 18.5057,
-      "breakout_strength": -7.0195
+      "entry_price": 67.99,
+      "stop_price": 64.1724,
+      "target_price": 85.1691,
+      "atr_14": 1.9088,
+      "rs_excess_pct": 21.0718,
+      "breakout_strength": -5.3064
     },
     {
       "symbol": "L",
       "decision": "REJECT",
       "tier": null,
-      "score": -0.9357,
+      "score": -2.8375,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 109.21,
-      "stop_price": 106.4397,
-      "target_price": 121.6761,
-      "atr_14": 1.3851,
-      "rs_excess_pct": 3.5342,
-      "breakout_strength": -4.4699
+      "entry_price": 108.19,
+      "stop_price": 105.2842,
+      "target_price": 121.2663,
+      "atr_14": 1.4529,
+      "rs_excess_pct": 2.5247,
+      "breakout_strength": -5.3621
     },
     {
       "symbol": "LEN",
       "decision": "REJECT",
       "tier": null,
-      "score": -16.4792,
+      "score": -18.4962,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 79.96,
-      "stop_price": 73.7463,
-      "target_price": 107.9217,
-      "atr_14": 3.1069,
-      "rs_excess_pct": -0.4708,
-      "breakout_strength": -16.0084
+      "entry_price": 79.055,
+      "stop_price": 72.9269,
+      "target_price": 106.6314,
+      "atr_14": 3.064,
+      "rs_excess_pct": -1.5372,
+      "breakout_strength": -16.959
     },
     {
       "symbol": "LH",
       "decision": "REJECT",
       "tier": null,
-      "score": 40.1782,
+      "score": 40.0415,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 377.52,
-      "stop_price": 363.7703,
-      "target_price": 439.3934,
-      "atr_14": 6.8748,
-      "rs_excess_pct": 17.1615,
-      "breakout_strength": -0.3563
+      "entry_price": 377.61,
+      "stop_price": 363.4191,
+      "target_price": 441.4688,
+      "atr_14": 7.0954,
+      "rs_excess_pct": 18.3276,
+      "breakout_strength": -1.3506
     },
     {
       "symbol": "LHX",
       "decision": "REJECT",
       "tier": null,
-      "score": 0.3347,
+      "score": 2.8305,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 267.34,
-      "stop_price": 254.9923,
-      "target_price": 322.9047,
-      "atr_14": 6.1739,
-      "rs_excess_pct": 6.0266,
-      "breakout_strength": -5.6919
+      "entry_price": 269.77,
+      "stop_price": 257.561,
+      "target_price": 324.7105,
+      "atr_14": 6.1045,
+      "rs_excess_pct": 7.6651,
+      "breakout_strength": -4.8346
     },
     {
       "symbol": "LIN",
       "decision": "REJECT",
       "tier": null,
-      "score": 13.4092,
+      "score": 19.1709,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 522.92,
-      "stop_price": 505.069,
-      "target_price": 603.2493,
-      "atr_14": 8.9255,
-      "rs_excess_pct": 10.8511,
-      "breakout_strength": -2.0492
+      "entry_price": 528.115,
+      "stop_price": 509.7717,
+      "target_price": 610.66,
+      "atr_14": 9.1717,
+      "rs_excess_pct": 14.0179,
+      "breakout_strength": -0.7732
     },
     {
       "symbol": "LLY",
       "decision": "REJECT",
       "tier": null,
-      "score": 40.7039,
+      "score": 35.4092,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 1416.34,
-      "stop_price": 1336.7315,
-      "target_price": 1774.5784,
-      "atr_14": 39.8043,
-      "rs_excess_pct": 25.4799,
-      "breakout_strength": -3.9581
+      "entry_price": 1391.24,
+      "stop_price": 1311.5592,
+      "target_price": 1749.8035,
+      "atr_14": 39.8404,
+      "rs_excess_pct": 24.2983,
+      "breakout_strength": -5.6601
     },
     {
       "symbol": "LMT",
       "decision": "REJECT",
       "tier": null,
-      "score": 21.9372,
+      "score": 29.8327,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 605.08,
-      "stop_price": 574.197,
-      "target_price": 744.0533,
-      "atr_14": 15.4415,
-      "rs_excess_pct": 17.7564,
-      "breakout_strength": -7.2646
+      "entry_price": 619.18,
+      "stop_price": 587.873,
+      "target_price": 760.0616,
+      "atr_14": 15.6535,
+      "rs_excess_pct": 21.0517,
+      "breakout_strength": -5.1036
     },
     {
       "symbol": "LOW",
       "decision": "REJECT",
       "tier": null,
-      "score": 34.9288,
+      "score": 35.4584,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 237.23,
-      "stop_price": 225.8892,
-      "target_price": 288.2636,
-      "atr_14": 5.6704,
-      "rs_excess_pct": 22.7028,
-      "breakout_strength": -0.6408
+      "entry_price": 238.0,
+      "stop_price": 226.8735,
+      "target_price": 288.0691,
+      "atr_14": 5.5632,
+      "rs_excess_pct": 22.8024,
+      "breakout_strength": -0.5723
     },
     {
       "symbol": "LUV",
       "decision": "REJECT",
       "tier": null,
-      "score": 25.592,
+      "score": 33.5951,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 46.0,
-      "stop_price": 42.9477,
-      "target_price": 59.7355,
-      "atr_14": 1.5262,
-      "rs_excess_pct": 22.9016,
-      "breakout_strength": -3.2699
+      "entry_price": 47.145,
+      "stop_price": 44.1607,
+      "target_price": 60.5743,
+      "atr_14": 1.4921,
+      "rs_excess_pct": 26.0233,
+      "breakout_strength": -0.8622
     },
     {
       "symbol": "MA",
       "decision": "REJECT",
       "tier": null,
-      "score": 37.2723,
+      "score": 34.5349,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 674.735,
-      "stop_price": 648.6994,
-      "target_price": 791.8951,
-      "atr_14": 13.0178,
-      "rs_excess_pct": 18.0931,
-      "breakout_strength": -0.9789
+      "entry_price": 666.75,
+      "stop_price": 640.2139,
+      "target_price": 786.1625,
+      "atr_14": 13.2681,
+      "rs_excess_pct": 18.1796,
+      "breakout_strength": -2.1507
     },
     {
       "symbol": "MAR",
       "decision": "REJECT",
       "tier": null,
-      "score": 43.6167,
+      "score": 42.0646,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 425.29,
-      "stop_price": 408.3169,
-      "target_price": 501.6689,
-      "atr_14": 8.4865,
-      "rs_excess_pct": 31.0795,
-      "breakout_strength": -1.4369
+      "entry_price": 423.7,
+      "stop_price": 407.2878,
+      "target_price": 497.5547,
+      "atr_14": 8.2061,
+      "rs_excess_pct": 30.4555,
+      "breakout_strength": -1.8054
     },
     {
       "symbol": "MAS",
       "decision": "REJECT",
       "tier": null,
-      "score": 42.6795,
+      "score": 43.4823,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 86.94,
-      "stop_price": 82.5188,
-      "target_price": 106.8355,
-      "atr_14": 2.2106,
-      "rs_excess_pct": 26.1912,
-      "breakout_strength": -0.7364
+      "entry_price": 87.14,
+      "stop_price": 82.8013,
+      "target_price": 106.6641,
+      "atr_14": 2.1693,
+      "rs_excess_pct": 26.661,
+      "breakout_strength": -0.5081
     },
     {
       "symbol": "MCD",
       "decision": "REJECT",
       "tier": null,
-      "score": 11.5133,
+      "score": 18.6343,
       "blockers": [
-        "NO_BREAKOUT",
-        "RS_EXCESS_BELOW_MIN"
+        "NO_BREAKOUT"
       ],
-      "entry_price": 275.9,
-      "stop_price": 264.7907,
-      "target_price": 325.892,
-      "atr_14": 5.5547,
-      "rs_excess_pct": 9.7286,
-      "breakout_strength": -3.0467
+      "entry_price": 280.95,
+      "stop_price": 269.4697,
+      "target_price": 332.6115,
+      "atr_14": 5.7402,
+      "rs_excess_pct": 13.1457,
+      "breakout_strength": -1.2721
     },
     {
       "symbol": "MCHP",
       "decision": "REJECT",
       "tier": null,
-      "score": -33.6595,
+      "score": -20.6962,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 62.08,
-      "stop_price": 54.4152,
-      "target_price": 96.5715,
-      "atr_14": 3.8324,
-      "rs_excess_pct": -10.7297,
-      "breakout_strength": -22.9299
+      "entry_price": 66.83,
+      "stop_price": 58.992,
+      "target_price": 102.101,
+      "atr_14": 3.919,
+      "rs_excess_pct": -3.6633,
+      "breakout_strength": -17.0329
     },
     {
       "symbol": "MCK",
       "decision": "REJECT",
       "tier": null,
-      "score": 30.6934,
+      "score": 33.0377,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 1051.12,
-      "stop_price": 1005.7802,
-      "target_price": 1255.1493,
-      "atr_14": 22.6699,
-      "rs_excess_pct": 16.8541,
-      "breakout_strength": -5.8828
+      "entry_price": 1054.35,
+      "stop_price": 1010.0144,
+      "target_price": 1253.8601,
+      "atr_14": 22.1678,
+      "rs_excess_pct": 18.7647,
+      "breakout_strength": -5.5936
     },
     {
       "symbol": "MCO",
       "decision": "REJECT",
       "tier": null,
-      "score": -2.7178,
+      "score": -5.8985,
       "blockers": [
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 486.73,
-      "stop_price": 464.3523,
-      "target_price": 587.4296,
-      "atr_14": 11.1888,
-      "rs_excess_pct": 2.721,
-      "breakout_strength": -8.3181
+      "entry_price": 484.46,
+      "stop_price": 461.9964,
+      "target_price": 585.5461,
+      "atr_14": 11.2318,
+      "rs_excess_pct": 0.4862,
+      "breakout_strength": -8.7457
     },
     {
       "symbol": "MDT",
       "decision": "REJECT",
       "tier": null,
-      "score": 2.1203,
+      "score": -1.2175,
       "blockers": [
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 94.01,
-      "stop_price": 89.142,
-      "target_price": 115.9159,
-      "atr_14": 2.434,
-      "rs_excess_pct": 5.8009,
-      "breakout_strength": -11.42
+      "entry_price": 93.005,
+      "stop_price": 88.1204,
+      "target_price": 114.9855,
+      "atr_14": 2.4423,
+      "rs_excess_pct": 4.6726,
+      "breakout_strength": -12.3669
     },
     {
       "symbol": "MET",
       "decision": "REJECT",
       "tier": null,
-      "score": 13.3218,
+      "score": 6.3092,
       "blockers": [
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 101.17,
-      "stop_price": 96.6437,
-      "target_price": 121.5383,
-      "atr_14": 2.2631,
-      "rs_excess_pct": 8.7648,
-      "breakout_strength": -4.7901
+      "entry_price": 99.585,
+      "stop_price": 94.986,
+      "target_price": 120.2807,
+      "atr_14": 2.2995,
+      "rs_excess_pct": 5.1179,
+      "breakout_strength": -6.2818
     },
     {
       "symbol": "MKC",
       "decision": "REJECT",
       "tier": null,
-      "score": -10.6843,
+      "score": -8.49,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 48.635,
-      "stop_price": 45.5725,
-      "target_price": 62.4161,
-      "atr_14": 1.5312,
-      "rs_excess_pct": -5.3601,
-      "breakout_strength": -5.3241
+      "entry_price": 48.43,
+      "stop_price": 45.2599,
+      "target_price": 62.6955,
+      "atr_14": 1.5851,
+      "rs_excess_pct": -2.7668,
+      "breakout_strength": -5.7232
     },
     {
       "symbol": "MMM",
       "decision": "REJECT",
       "tier": null,
-      "score": 29.3453,
+      "score": 29.9574,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 191.05,
-      "stop_price": 182.5023,
-      "target_price": 229.5146,
-      "atr_14": 4.2738,
-      "rs_excess_pct": 16.8223,
-      "breakout_strength": -2.3162
+      "entry_price": 190.735,
+      "stop_price": 182.405,
+      "target_price": 228.22,
+      "atr_14": 4.165,
+      "rs_excess_pct": 18.001,
+      "breakout_strength": -2.4772
     },
     {
       "symbol": "MO",
       "decision": "REJECT",
       "tier": null,
-      "score": 21.2253,
+      "score": 22.4626,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 77.04,
-      "stop_price": 73.7066,
-      "target_price": 92.0404,
-      "atr_14": 1.6667,
-      "rs_excess_pct": 15.7199,
-      "breakout_strength": -3.5674
+      "entry_price": 77.095,
+      "stop_price": 73.814,
+      "target_price": 91.8594,
+      "atr_14": 1.6405,
+      "rs_excess_pct": 16.8821,
+      "breakout_strength": -3.4986
     },
     {
       "symbol": "MOS",
       "decision": "REJECT",
       "tier": null,
-      "score": -19.7475,
+      "score": -17.1503,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 21.795,
-      "stop_price": 19.9153,
-      "target_price": 30.2536,
-      "atr_14": 0.9398,
-      "rs_excess_pct": -11.5932,
-      "breakout_strength": -8.1542
+      "entry_price": 21.875,
+      "stop_price": 20.0317,
+      "target_price": 30.1698,
+      "atr_14": 0.9216,
+      "rs_excess_pct": -9.3332,
+      "breakout_strength": -7.8171
     },
     {
       "symbol": "MPC",
       "decision": "REJECT",
       "tier": null,
-      "score": -6.6632,
+      "score": -9.811,
       "blockers": [
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 380.63,
-      "stop_price": 348.54,
-      "target_price": 525.0351,
-      "atr_14": 16.045,
-      "rs_excess_pct": 1.7714,
-      "breakout_strength": -20.2602
+      "entry_price": 375.68,
+      "stop_price": 344.9578,
+      "target_price": 513.9297,
+      "atr_14": 15.3611,
+      "rs_excess_pct": 1.3908,
+      "breakout_strength": -21.2972
     },
     {
       "symbol": "MRK",
       "decision": "REJECT",
       "tier": null,
-      "score": 2.5195,
+      "score": -1.7994,
       "blockers": [
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 145.095,
-      "stop_price": 136.6878,
-      "target_price": 182.9272,
-      "atr_14": 4.2036,
-      "rs_excess_pct": -0.535,
-      "breakout_strength": -5.7763
+      "entry_price": 142.83,
+      "stop_price": 134.6091,
+      "target_price": 179.8242,
+      "atr_14": 4.1105,
+      "rs_excess_pct": -1.5091,
+      "breakout_strength": -7.2472
     },
     {
       "symbol": "MRSH",
       "decision": "REJECT",
       "tier": null,
-      "score": 33.8068,
+      "score": 33.5234,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 213.81,
-      "stop_price": 205.3338,
-      "target_price": 251.9529,
-      "atr_14": 4.2381,
-      "rs_excess_pct": 17.7241,
-      "breakout_strength": -2.3275
+      "entry_price": 213.39,
+      "stop_price": 204.8814,
+      "target_price": 251.6785,
+      "atr_14": 4.2543,
+      "rs_excess_pct": 18.0753,
+      "breakout_strength": -2.5194
     },
     {
       "symbol": "MS",
       "decision": "REJECT",
       "tier": null,
-      "score": -23.5539,
+      "score": -26.872,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 176.17,
-      "stop_price": 165.1038,
-      "target_price": 225.968,
-      "atr_14": 5.5331,
-      "rs_excess_pct": -13.1212,
-      "breakout_strength": -10.4327
+      "entry_price": 173.875,
+      "stop_price": 163.1232,
+      "target_price": 222.2583,
+      "atr_14": 5.3759,
+      "rs_excess_pct": -15.2725,
+      "breakout_strength": -11.5995
     },
     {
       "symbol": "MSFT",
       "decision": "REJECT",
       "tier": null,
-      "score": -15.2505,
+      "score": -19.4568,
       "blockers": [
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 471.37,
-      "stop_price": 441.176,
-      "target_price": 607.2431,
-      "atr_14": 15.097,
-      "rs_excess_pct": -1.7201,
-      "breakout_strength": -15.5311
+      "entry_price": 467.02,
+      "stop_price": 437.1181,
+      "target_price": 601.5786,
+      "atr_14": 14.951,
+      "rs_excess_pct": -4.1081,
+      "breakout_strength": -16.3107
     },
     {
       "symbol": "MSI",
       "decision": "BUY_CANDIDATE",
-      "tier": "B",
-      "score": 41.7728,
+      "tier": "A",
+      "score": 50.3826,
       "blockers": [],
-      "entry_price": 552.79,
-      "stop_price": 532.4233,
-      "target_price": 644.4403,
-      "atr_14": 10.1834,
-      "rs_excess_pct": 18.8887,
-      "breakout_strength": 0.2203
+      "entry_price": 565.625,
+      "stop_price": 544.5761,
+      "target_price": 660.3451,
+      "atr_14": 10.5245,
+      "rs_excess_pct": 24.2731,
+      "breakout_strength": 0.8496
     },
     {
       "symbol": "MTB",
       "decision": "REJECT",
       "tier": null,
-      "score": -12.154,
+      "score": -16.6279,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 212.6,
-      "stop_price": 204.6511,
-      "target_price": 248.3702,
-      "atr_14": 3.9745,
-      "rs_excess_pct": -5.7239,
-      "breakout_strength": -6.4302
+      "entry_price": 208.27,
+      "stop_price": 200.0067,
+      "target_price": 245.4548,
+      "atr_14": 4.1316,
+      "rs_excess_pct": -8.292,
+      "breakout_strength": -8.3359
     },
     {
       "symbol": "MU",
       "decision": "REJECT",
       "tier": null,
-      "score": -46.6808,
+      "score": -38.95,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 729.76,
-      "stop_price": 601.3729,
-      "target_price": 1307.5019,
-      "atr_14": 64.1935,
-      "rs_excess_pct": -20.3955,
-      "breakout_strength": -26.2854
+      "entry_price": 763.86,
+      "stop_price": 636.742,
+      "target_price": 1335.8911,
+      "atr_14": 63.559,
+      "rs_excess_pct": -16.1092,
+      "breakout_strength": -22.8409
     },
     {
       "symbol": "NDAQ",
-      "decision": "BUY_CANDIDATE",
-      "tier": "A",
-      "score": 42.3716,
-      "blockers": [],
-      "entry_price": 112.87,
-      "stop_price": 108.2412,
-      "target_price": 133.6994,
-      "atr_14": 2.3144,
-      "rs_excess_pct": 21.5407,
-      "breakout_strength": 0.9977
+      "decision": "REJECT",
+      "tier": null,
+      "score": 34.117,
+      "blockers": [
+        "NO_BREAKOUT"
+      ],
+      "entry_price": 111.575,
+      "stop_price": 106.9405,
+      "target_price": 132.4301,
+      "atr_14": 2.3172,
+      "rs_excess_pct": 17.6285,
+      "breakout_strength": -1.7999
     },
     {
       "symbol": "NEM",
       "decision": "REJECT",
       "tier": null,
-      "score": -25.7706,
+      "score": -22.184,
       "blockers": [
-        "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 107.51,
-      "stop_price": 98.4373,
-      "target_price": 148.337,
-      "atr_14": 4.5363,
-      "rs_excess_pct": -10.4708,
-      "breakout_strength": -15.2998
+      "entry_price": 110.95,
+      "stop_price": 101.7311,
+      "target_price": 152.4351,
+      "atr_14": 4.6095,
+      "rs_excess_pct": -10.5165,
+      "breakout_strength": -12.5896
     },
     {
       "symbol": "NFLX",
       "decision": "REJECT",
       "tier": null,
-      "score": -39.0379,
+      "score": -35.4503,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 60.11,
-      "stop_price": 56.3323,
-      "target_price": 77.1095,
-      "atr_14": 1.8888,
-      "rs_excess_pct": -24.1253,
-      "breakout_strength": -14.9126
+      "entry_price": 59.74,
+      "stop_price": 56.0186,
+      "target_price": 76.4863,
+      "atr_14": 1.8607,
+      "rs_excess_pct": -23.5754,
+      "breakout_strength": -11.8749
     },
     {
       "symbol": "NKE",
       "decision": "REJECT",
       "tier": null,
-      "score": -14.9927,
+      "score": -12.9481,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 35.605,
-      "stop_price": 32.8273,
-      "target_price": 48.1046,
-      "atr_14": 1.3888,
-      "rs_excess_pct": -2.6034,
-      "breakout_strength": -12.3893
+      "entry_price": 36.06,
+      "stop_price": 33.2657,
+      "target_price": 48.6343,
+      "atr_14": 1.3971,
+      "rs_excess_pct": -1.6784,
+      "breakout_strength": -11.2697
     },
     {
       "symbol": "NOC",
-      "decision": "REJECT",
-      "tier": null,
-      "score": 15.4133,
-      "blockers": [
-        "NO_BREAKOUT"
-      ],
-      "entry_price": 563.72,
-      "stop_price": 539.2821,
-      "target_price": 673.6907,
-      "atr_14": 12.219,
-      "rs_excess_pct": 11.2704,
-      "breakout_strength": -1.5646
+      "decision": "BUY_CANDIDATE",
+      "tier": "B",
+      "score": 27.3171,
+      "blockers": [],
+      "entry_price": 585.205,
+      "stop_price": 559.3069,
+      "target_price": 701.7463,
+      "atr_14": 12.949,
+      "rs_excess_pct": 15.4153,
+      "breakout_strength": 2.1871
     },
     {
       "symbol": "NSC",
       "decision": "REJECT",
       "tier": null,
-      "score": 5.648,
+      "score": 10.4903,
       "blockers": [
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 334.86,
-      "stop_price": 321.5261,
-      "target_price": 394.8623,
-      "atr_14": 6.6669,
-      "rs_excess_pct": 5.0589,
-      "breakout_strength": -3.2113
+      "entry_price": 338.49,
+      "stop_price": 325.314,
+      "target_price": 397.7821,
+      "atr_14": 6.588,
+      "rs_excess_pct": 7.7916,
+      "breakout_strength": -2.162
     },
     {
       "symbol": "NTAP",
       "decision": "REJECT",
       "tier": null,
-      "score": -31.0426,
+      "score": -25.197,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 167.88,
-      "stop_price": 146.7724,
-      "target_price": 262.8643,
-      "atr_14": 10.5538,
-      "rs_excess_pct": -3.6127,
-      "breakout_strength": -27.4299
+      "entry_price": 175.375,
+      "stop_price": 154.0551,
+      "target_price": 271.3147,
+      "atr_14": 10.66,
+      "rs_excess_pct": -1.007,
+      "breakout_strength": -24.19
     },
     {
       "symbol": "NTRS",
       "decision": "REJECT",
       "tier": null,
-      "score": -6.8719,
+      "score": -10.0783,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 172.675,
-      "stop_price": 165.3747,
-      "target_price": 205.5262,
-      "atr_14": 3.6501,
-      "rs_excess_pct": -2.5262,
-      "breakout_strength": -4.3458
+      "entry_price": 170.445,
+      "stop_price": 163.199,
+      "target_price": 203.0518,
+      "atr_14": 3.623,
+      "rs_excess_pct": -4.4972,
+      "breakout_strength": -5.5811
     },
     {
       "symbol": "NUE",
       "decision": "REJECT",
       "tier": null,
-      "score": -7.451,
+      "score": 1.6973,
       "blockers": [
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 256.14,
-      "stop_price": 237.8132,
-      "target_price": 338.6105,
-      "atr_14": 9.1634,
-      "rs_excess_pct": 0.4546,
-      "breakout_strength": -10.9233
+      "entry_price": 262.97,
+      "stop_price": 245.238,
+      "target_price": 342.764,
+      "atr_14": 8.866,
+      "rs_excess_pct": 4.5979,
+      "breakout_strength": -8.5481
     },
     {
       "symbol": "NVDA",
       "decision": "REJECT",
       "tier": null,
-      "score": -60.9054,
+      "score": -61.9487,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 151.4,
-      "stop_price": 128.0179,
-      "target_price": 256.6196,
-      "atr_14": 11.6911,
-      "rs_excess_pct": -29.1559,
-      "breakout_strength": -31.7495
+      "entry_price": 150.505,
+      "stop_price": 127.9123,
+      "target_price": 252.1721,
+      "atr_14": 11.2963,
+      "rs_excess_pct": -29.7957,
+      "breakout_strength": -32.153
     },
     {
       "symbol": "OKE",
       "decision": "REJECT",
       "tier": null,
-      "score": -2.9682,
+      "score": -4.7854,
       "blockers": [
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 91.54,
-      "stop_price": 87.3007,
-      "target_price": 110.6167,
-      "atr_14": 2.1196,
-      "rs_excess_pct": -0.3676,
-      "breakout_strength": -5.2087
+      "entry_price": 90.6,
+      "stop_price": 86.478,
+      "target_price": 109.1488,
+      "atr_14": 2.061,
+      "rs_excess_pct": -0.1492,
+      "breakout_strength": -6.182
     },
     {
       "symbol": "OMC",
-      "decision": "BUY_CANDIDATE",
-      "tier": "B",
-      "score": 33.253,
-      "blockers": [],
-      "entry_price": 92.26,
-      "stop_price": 87.7762,
-      "target_price": 112.4371,
-      "atr_14": 2.2419,
-      "rs_excess_pct": 17.1892,
-      "breakout_strength": 0.0434
+      "decision": "REJECT",
+      "tier": null,
+      "score": 29.166,
+      "blockers": [
+        "NO_BREAKOUT"
+      ],
+      "entry_price": 92.32,
+      "stop_price": 87.7919,
+      "target_price": 112.6965,
+      "atr_14": 2.2641,
+      "rs_excess_pct": 14.2846,
+      "breakout_strength": -1.0398
     },
     {
       "symbol": "ORCL",
       "decision": "REJECT",
       "tier": null,
-      "score": -51.3017,
+      "score": -53.1183,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 106.78,
-      "stop_price": 92.0062,
-      "target_price": 173.2622,
-      "atr_14": 7.3869,
-      "rs_excess_pct": -23.2414,
-      "breakout_strength": -28.0604
+      "entry_price": 107.685,
+      "stop_price": 93.1815,
+      "target_price": 172.9509,
+      "atr_14": 7.2518,
+      "rs_excess_pct": -25.6676,
+      "breakout_strength": -27.4507
     },
     {
       "symbol": "ORLY",
       "decision": "REJECT",
       "tier": null,
-      "score": 10.2076,
+      "score": 3.1218,
       "blockers": [
-        "NO_BREAKOUT"
+        "NO_BREAKOUT",
+        "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 93.13,
-      "stop_price": 89.2089,
-      "target_price": 110.7751,
-      "atr_14": 1.9606,
-      "rs_excess_pct": 10.2618,
-      "breakout_strength": -4.3398
+      "entry_price": 90.805,
+      "stop_price": 86.8175,
+      "target_price": 108.7486,
+      "atr_14": 1.9937,
+      "rs_excess_pct": 8.1017,
+      "breakout_strength": -6.728
     },
     {
       "symbol": "OXY",
       "decision": "REJECT",
       "tier": null,
-      "score": -16.3699,
+      "score": -19.9427,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 56.58,
-      "stop_price": 53.5107,
-      "target_price": 70.3916,
-      "atr_14": 1.5346,
-      "rs_excess_pct": -3.4764,
-      "breakout_strength": -12.8935
+      "entry_price": 55.015,
+      "stop_price": 51.9864,
+      "target_price": 68.6437,
+      "atr_14": 1.5143,
+      "rs_excess_pct": -4.6398,
+      "breakout_strength": -15.3029
     },
     {
       "symbol": "PAYX",
       "decision": "REJECT",
       "tier": null,
-      "score": -0.5783,
+      "score": -2.0255,
       "blockers": [
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 115.835,
-      "stop_price": 110.309,
-      "target_price": 140.7019,
-      "atr_14": 2.763,
-      "rs_excess_pct": -2.4299,
-      "breakout_strength": -5.6065
+      "entry_price": 115.29,
+      "stop_price": 109.5829,
+      "target_price": 140.9721,
+      "atr_14": 2.8536,
+      "rs_excess_pct": -2.7565,
+      "breakout_strength": -6.0506
     },
     {
       "symbol": "PCAR",
       "decision": "REJECT",
       "tier": null,
-      "score": -4.7176,
+      "score": -4.3121,
       "blockers": [
         "BELOW_SMA150",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 111.67,
-      "stop_price": 105.7506,
-      "target_price": 138.3073,
-      "atr_14": 2.9597,
-      "rs_excess_pct": -5.023,
-      "breakout_strength": 0.3054
+      "entry_price": 113.095,
+      "stop_price": 106.5817,
+      "target_price": 142.4047,
+      "atr_14": 3.2566,
+      "rs_excess_pct": -4.6536,
+      "breakout_strength": 0.3416
     },
     {
       "symbol": "PEP",
       "decision": "REJECT",
       "tier": null,
-      "score": 5.7391,
+      "score": -0.3462,
       "blockers": [
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 143.045,
-      "stop_price": 137.1428,
-      "target_price": 169.605,
-      "atr_14": 2.9511,
-      "rs_excess_pct": 6.0988,
-      "breakout_strength": -3.511
+      "entry_price": 139.5,
+      "stop_price": 133.6085,
+      "target_price": 166.0118,
+      "atr_14": 2.9458,
+      "rs_excess_pct": 4.8776,
+      "breakout_strength": -5.9022
     },
     {
       "symbol": "PFE",
       "decision": "REJECT",
       "tier": null,
-      "score": 5.2446,
+      "score": 1.8854,
       "blockers": [
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 28.78,
-      "stop_price": 27.5561,
-      "target_price": 34.2875,
-      "atr_14": 0.6119,
-      "rs_excess_pct": 3.7977,
-      "breakout_strength": -7.1313
+      "entry_price": 28.305,
+      "stop_price": 27.0885,
+      "target_price": 33.7791,
+      "atr_14": 0.6082,
+      "rs_excess_pct": 3.8356,
+      "breakout_strength": -8.6641
     },
     {
       "symbol": "PFG",
       "decision": "REJECT",
       "tier": null,
-      "score": -2.1794,
+      "score": -9.2943,
       "blockers": [
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 109.955,
-      "stop_price": 105.1597,
-      "target_price": 131.5337,
-      "atr_14": 2.3976,
-      "rs_excess_pct": 3.4816,
-      "breakout_strength": -6.8967
+      "entry_price": 109.49,
+      "stop_price": 104.5798,
+      "target_price": 131.5859,
+      "atr_14": 2.4551,
+      "rs_excess_pct": -2.7499,
+      "breakout_strength": -7.2904
     },
     {
       "symbol": "PG",
-      "decision": "REJECT",
-      "tier": null,
-      "score": 37.0391,
-      "blockers": [
-        "NO_BREAKOUT"
-      ],
-      "entry_price": 173.63,
-      "stop_price": 168.2101,
-      "target_price": 198.0194,
-      "atr_14": 2.7099,
-      "rs_excess_pct": 21.6333,
-      "breakout_strength": -0.5271
+      "decision": "BUY_CANDIDATE",
+      "tier": "A",
+      "score": 41.4785,
+      "blockers": [],
+      "entry_price": 175.2,
+      "stop_price": 169.8045,
+      "target_price": 199.4799,
+      "atr_14": 2.6978,
+      "rs_excess_pct": 24.2853,
+      "breakout_strength": 0.3724
     },
     {
       "symbol": "PGR",
       "decision": "REJECT",
       "tier": null,
-      "score": 9.4362,
+      "score": 7.0453,
       "blockers": [
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 229.85,
-      "stop_price": 219.7907,
-      "target_price": 275.1169,
-      "atr_14": 5.0297,
-      "rs_excess_pct": 7.0764,
-      "breakout_strength": -4.5077
+      "entry_price": 228.24,
+      "stop_price": 218.3474,
+      "target_price": 272.7566,
+      "atr_14": 4.9463,
+      "rs_excess_pct": 6.1905,
+      "breakout_strength": -5.1766
     },
     {
       "symbol": "PH",
       "decision": "REJECT",
       "tier": null,
-      "score": 2.5902,
+      "score": 4.7763,
       "blockers": [
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 953.015,
-      "stop_price": 898.8358,
-      "target_price": 1196.8214,
-      "atr_14": 27.0896,
-      "rs_excess_pct": 3.7134,
-      "breakout_strength": -2.422
+      "entry_price": 961.89,
+      "stop_price": 909.3844,
+      "target_price": 1198.1653,
+      "atr_14": 26.2528,
+      "rs_excess_pct": 4.0912,
+      "breakout_strength": -1.5133
     },
     {
       "symbol": "PHM",
       "decision": "REJECT",
       "tier": null,
-      "score": 1.0803,
+      "score": 0.8356,
       "blockers": [
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 127.365,
-      "stop_price": 119.7089,
-      "target_price": 161.8173,
-      "atr_14": 3.828,
-      "rs_excess_pct": 6.4083,
-      "breakout_strength": -8.7316
+      "entry_price": 127.05,
+      "stop_price": 119.6144,
+      "target_price": 160.5103,
+      "atr_14": 3.7178,
+      "rs_excess_pct": 6.6711,
+      "breakout_strength": -8.9574
     },
     {
       "symbol": "PM",
       "decision": "REJECT",
       "tier": null,
-      "score": -10.9148,
+      "score": -5.5457,
       "blockers": [
-        "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 185.18,
-      "stop_price": 175.5613,
-      "target_price": 228.4643,
-      "atr_14": 4.8094,
-      "rs_excess_pct": 2.597,
-      "breakout_strength": -13.5117
+      "entry_price": 188.11,
+      "stop_price": 178.3502,
+      "target_price": 232.0291,
+      "atr_14": 4.8799,
+      "rs_excess_pct": 6.0881,
+      "breakout_strength": -12.1433
     },
     {
       "symbol": "PNC",
       "decision": "REJECT",
       "tier": null,
-      "score": -12.8173,
+      "score": -17.8114,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 220.35,
-      "stop_price": 210.9873,
-      "target_price": 262.4823,
-      "atr_14": 4.6814,
-      "rs_excess_pct": -5.0757,
-      "breakout_strength": -7.7416
+      "entry_price": 214.32,
+      "stop_price": 204.5253,
+      "target_price": 258.3961,
+      "atr_14": 4.8973,
+      "rs_excess_pct": -7.5451,
+      "breakout_strength": -10.2663
     },
     {
       "symbol": "PPG",
       "decision": "REJECT",
       "tier": null,
-      "score": 21.8245,
+      "score": 25.1818,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 123.88,
-      "stop_price": 117.9534,
-      "target_price": 150.5497,
-      "atr_14": 2.9633,
-      "rs_excess_pct": 15.231,
-      "breakout_strength": -3.3018
+      "entry_price": 124.64,
+      "stop_price": 118.8674,
+      "target_price": 150.6166,
+      "atr_14": 2.8863,
+      "rs_excess_pct": 17.438,
+      "breakout_strength": -2.7086
     },
     {
       "symbol": "PRU",
       "decision": "REJECT",
       "tier": null,
-      "score": 9.6366,
+      "score": 2.7312,
       "blockers": [
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 121.5,
-      "stop_price": 116.5042,
-      "target_price": 143.9811,
-      "atr_14": 2.4979,
-      "rs_excess_pct": 5.8391,
-      "breakout_strength": -4.293
+      "entry_price": 119.545,
+      "stop_price": 114.3503,
+      "target_price": 142.921,
+      "atr_14": 2.5973,
+      "rs_excess_pct": 2.3671,
+      "breakout_strength": -5.833
     },
     {
       "symbol": "PSKY",
       "decision": "REJECT",
       "tier": null,
-      "score": -12.7512,
+      "score": -11.7846,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
@@ -3072,913 +3073,919 @@
       "stop_price": 8.6601,
       "target_price": 14.7921,
       "atr_14": 0.5575,
-      "rs_excess_pct": 2.1007,
+      "rs_excess_pct": 3.0673,
       "breakout_strength": -14.8519
     },
     {
       "symbol": "PSX",
       "decision": "REJECT",
       "tier": null,
-      "score": 2.5067,
+      "score": 1.5759,
       "blockers": [
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 253.145,
-      "stop_price": 236.6361,
-      "target_price": 327.435,
-      "atr_14": 8.2544,
-      "rs_excess_pct": 2.593,
-      "breakout_strength": -13.5463
+      "entry_price": 251.195,
+      "stop_price": 235.3217,
+      "target_price": 322.6246,
+      "atr_14": 7.9366,
+      "rs_excess_pct": 3.4528,
+      "breakout_strength": -14.2123
     },
     {
       "symbol": "PWR",
-      "decision": "BUY_CANDIDATE",
-      "tier": "B",
-      "score": 21.0337,
-      "blockers": [],
-      "entry_price": 680.15,
-      "stop_price": 608.7853,
-      "target_price": 1001.2911,
-      "atr_14": 35.6823,
-      "rs_excess_pct": 14.5502,
-      "breakout_strength": 3.327
+      "decision": "REJECT",
+      "tier": null,
+      "score": 15.7884,
+      "blockers": [
+        "NO_BREAKOUT"
+      ],
+      "entry_price": 680.19,
+      "stop_price": 610.8856,
+      "target_price": 992.0596,
+      "atr_14": 34.6522,
+      "rs_excess_pct": 13.8534,
+      "breakout_strength": -1.2772
     },
     {
       "symbol": "QCOM",
       "decision": "REJECT",
       "tier": null,
-      "score": -6.41,
+      "score": -3.1672,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 168.44,
-      "stop_price": 150.2647,
-      "target_price": 250.2289,
-      "atr_14": 9.0877,
-      "rs_excess_pct": 2.8014,
-      "breakout_strength": -9.2114
+      "entry_price": 169.205,
+      "stop_price": 151.6807,
+      "target_price": 248.0642,
+      "atr_14": 8.7621,
+      "rs_excess_pct": 5.1278,
+      "breakout_strength": -8.2949
     },
     {
       "symbol": "RF",
       "decision": "REJECT",
       "tier": null,
-      "score": -12.2029,
+      "score": -17.902,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 27.255,
-      "stop_price": 26.0406,
-      "target_price": 32.7199,
-      "atr_14": 0.6072,
-      "rs_excess_pct": -4.781,
-      "breakout_strength": -7.4219
+      "entry_price": 26.49,
+      "stop_price": 25.238,
+      "target_price": 32.1238,
+      "atr_14": 0.626,
+      "rs_excess_pct": -7.8817,
+      "breakout_strength": -10.0204
     },
     {
       "symbol": "RL",
       "decision": "REJECT",
       "tier": null,
-      "score": 30.938,
+      "score": 28.5965,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 405.85,
-      "stop_price": 383.5199,
-      "target_price": 506.3356,
-      "atr_14": 11.1651,
-      "rs_excess_pct": 24.1542,
-      "breakout_strength": -1.8263
+      "entry_price": 405.15,
+      "stop_price": 382.8529,
+      "target_price": 505.4868,
+      "atr_14": 11.1485,
+      "rs_excess_pct": 22.269,
+      "breakout_strength": -1.9956
     },
     {
       "symbol": "ROK",
       "decision": "REJECT",
       "tier": null,
-      "score": -12.6847,
+      "score": -10.3396,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 402.61,
-      "stop_price": 374.3934,
-      "target_price": 529.5846,
-      "atr_14": 14.1083,
-      "rs_excess_pct": -1.7202,
-      "breakout_strength": -10.9644
+      "entry_price": 407.28,
+      "stop_price": 379.7296,
+      "target_price": 531.257,
+      "atr_14": 13.7752,
+      "rs_excess_pct": -0.4079,
+      "breakout_strength": -9.9317
     },
     {
       "symbol": "ROP",
       "decision": "REJECT",
       "tier": null,
-      "score": 46.65,
+      "score": 41.3037,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 491.43,
-      "stop_price": 469.9305,
-      "target_price": 588.1778,
-      "atr_14": 10.7498,
-      "rs_excess_pct": 21.7117,
-      "breakout_strength": -3.0672
+      "entry_price": 485.4,
+      "stop_price": 463.455,
+      "target_price": 584.1523,
+      "atr_14": 10.9725,
+      "rs_excess_pct": 19.4096,
+      "breakout_strength": -4.2566
     },
     {
       "symbol": "ROST",
       "decision": "REJECT",
       "tier": null,
-      "score": -21.1581,
+      "score": -23.3528,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 210.16,
-      "stop_price": 196.5307,
-      "target_price": 271.4917,
-      "atr_14": 6.8146,
-      "rs_excess_pct": -5.5614,
-      "breakout_strength": -15.5967
+      "entry_price": 206.8,
+      "stop_price": 193.1968,
+      "target_price": 268.0144,
+      "atr_14": 6.8016,
+      "rs_excess_pct": -6.4067,
+      "breakout_strength": -16.9461
     },
     {
       "symbol": "RSG",
       "decision": "REJECT",
       "tier": null,
-      "score": 27.0114,
+      "score": 23.0272,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 250.085,
-      "stop_price": 241.5607,
-      "target_price": 288.4443,
-      "atr_14": 4.2621,
-      "rs_excess_pct": 15.9306,
-      "breakout_strength": -2.5599
+      "entry_price": 247.325,
+      "stop_price": 238.8789,
+      "target_price": 285.3325,
+      "atr_14": 4.2231,
+      "rs_excess_pct": 14.4059,
+      "breakout_strength": -3.6352
     },
     {
       "symbol": "RTX",
       "decision": "REJECT",
       "tier": null,
-      "score": 7.619,
+      "score": 12.7253,
       "blockers": [
-        "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 202.18,
-      "stop_price": 193.4517,
-      "target_price": 241.4572,
-      "atr_14": 4.3641,
-      "rs_excess_pct": 4.2884,
-      "breakout_strength": -1.2552
+      "entry_price": 205.46,
+      "stop_price": 197.0123,
+      "target_price": 243.4746,
+      "atr_14": 4.2238,
+      "rs_excess_pct": 6.2164,
+      "breakout_strength": 0.3468
     },
     {
       "symbol": "RVTY",
       "decision": "REJECT",
       "tier": null,
-      "score": 40.3144,
+      "score": 38.3903,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 157.27,
-      "stop_price": 145.313,
-      "target_price": 211.0763,
-      "atr_14": 5.9785,
-      "rs_excess_pct": 23.3578,
-      "breakout_strength": -8.1528
+      "entry_price": 156.0,
+      "stop_price": 144.5242,
+      "target_price": 207.6409,
+      "atr_14": 5.7379,
+      "rs_excess_pct": 23.6371,
+      "breakout_strength": -8.8945
     },
     {
       "symbol": "SBUX",
       "decision": "REJECT",
       "tier": null,
-      "score": 18.8324,
+      "score": 12.866,
       "blockers": [
+        "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 111.65,
-      "stop_price": 106.2788,
-      "target_price": 135.8202,
-      "atr_14": 2.6856,
-      "rs_excess_pct": 8.4344,
-      "breakout_strength": 0.7853
+      "entry_price": 109.295,
+      "stop_price": 104.0689,
+      "target_price": 132.8123,
+      "atr_14": 2.613,
+      "rs_excess_pct": 8.0923,
+      "breakout_strength": -2.4979
     },
     {
       "symbol": "SCHW",
       "decision": "REJECT",
       "tier": null,
-      "score": -10.8281,
+      "score": -18.0801,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 93.92,
-      "stop_price": 89.9684,
-      "target_price": 111.7021,
-      "atr_14": 1.9758,
-      "rs_excess_pct": -9.6964,
-      "breakout_strength": -1.1316
+      "entry_price": 90.595,
+      "stop_price": 86.378,
+      "target_price": 109.5716,
+      "atr_14": 2.1085,
+      "rs_excess_pct": -13.4483,
+      "breakout_strength": -4.6318
     },
     {
       "symbol": "SHW",
       "decision": "REJECT",
       "tier": null,
-      "score": 17.7402,
+      "score": 19.111,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 359.38,
-      "stop_price": 342.1334,
-      "target_price": 436.9897,
-      "atr_14": 8.6233,
-      "rs_excess_pct": 11.9319,
-      "breakout_strength": -2.907
+      "entry_price": 360.28,
+      "stop_price": 343.5743,
+      "target_price": 435.4557,
+      "atr_14": 8.3529,
+      "rs_excess_pct": 12.8748,
+      "breakout_strength": -2.6639
     },
     {
       "symbol": "SJM",
       "decision": "REJECT",
       "tier": null,
-      "score": 13.1674,
+      "score": 18.5395,
       "blockers": [
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 131.46,
-      "stop_price": 124.2461,
-      "target_price": 163.9226,
-      "atr_14": 3.607,
-      "rs_excess_pct": 4.1712,
-      "breakout_strength": -3.5298
+      "entry_price": 132.49,
+      "stop_price": 125.1393,
+      "target_price": 165.5682,
+      "atr_14": 3.6754,
+      "rs_excess_pct": 8.1491,
+      "breakout_strength": -2.7739
     },
     {
       "symbol": "SLB",
       "decision": "REJECT",
       "tier": null,
-      "score": -20.7581,
+      "score": -18.6373,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 49.17,
-      "stop_price": 46.134,
-      "target_price": 62.8321,
-      "atr_14": 1.518,
-      "rs_excess_pct": -11.7126,
-      "breakout_strength": -9.0455
+      "entry_price": 49.205,
+      "stop_price": 46.1725,
+      "target_price": 62.8512,
+      "atr_14": 1.5162,
+      "rs_excess_pct": -9.6565,
+      "breakout_strength": -8.9808
     },
     {
       "symbol": "SNA",
       "decision": "REJECT",
       "tier": null,
-      "score": -6.1571,
+      "score": -6.2285,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 358.49,
-      "stop_price": 345.4909,
-      "target_price": 416.9861,
-      "atr_14": 6.4996,
-      "rs_excess_pct": -1.9077,
-      "breakout_strength": -4.2495
+      "entry_price": 358.1,
+      "stop_price": 344.9793,
+      "target_price": 417.1433,
+      "atr_14": 6.5604,
+      "rs_excess_pct": -1.8749,
+      "breakout_strength": -4.3536
     },
     {
       "symbol": "SPGI",
       "decision": "REJECT",
       "tier": null,
-      "score": 20.3672,
+      "score": 12.0602,
       "blockers": [
-        "NO_BREAKOUT"
+        "NO_BREAKOUT",
+        "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 468.16,
-      "stop_price": 448.4021,
-      "target_price": 557.0706,
-      "atr_14": 9.879,
-      "rs_excess_pct": 11.8707,
-      "breakout_strength": -3.0464
+      "entry_price": 461.23,
+      "stop_price": 441.2062,
+      "target_price": 551.337,
+      "atr_14": 10.0119,
+      "rs_excess_pct": 6.7477,
+      "breakout_strength": -4.4815
     },
     {
       "symbol": "STT",
       "decision": "REJECT",
       "tier": null,
-      "score": -13.4205,
+      "score": -16.8929,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 166.835,
-      "stop_price": 158.5213,
-      "target_price": 204.2466,
-      "atr_14": 4.1568,
-      "rs_excess_pct": -8.4913,
-      "breakout_strength": -4.9292
+      "entry_price": 164.43,
+      "stop_price": 156.3016,
+      "target_price": 201.0079,
+      "atr_14": 4.0642,
+      "rs_excess_pct": -10.5932,
+      "breakout_strength": -6.2997
     },
     {
       "symbol": "STZ",
       "decision": "REJECT",
       "tier": null,
-      "score": 22.3549,
+      "score": 21.9201,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 145.27,
-      "stop_price": 138.0067,
-      "target_price": 177.9547,
-      "atr_14": 3.6316,
-      "rs_excess_pct": 16.3686,
-      "breakout_strength": -2.7546
+      "entry_price": 144.485,
+      "stop_price": 137.2791,
+      "target_price": 176.9115,
+      "atr_14": 3.6029,
+      "rs_excess_pct": 16.9873,
+      "breakout_strength": -3.2801
     },
     {
       "symbol": "SWK",
       "decision": "REJECT",
       "tier": null,
-      "score": 36.5648,
+      "score": 29.0297,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 112.51,
-      "stop_price": 105.7002,
-      "target_price": 143.1542,
-      "atr_14": 3.4049,
-      "rs_excess_pct": 21.2499,
-      "breakout_strength": -7.5134
+      "entry_price": 109.59,
+      "stop_price": 102.6527,
+      "target_price": 140.8078,
+      "atr_14": 3.4686,
+      "rs_excess_pct": 19.5888,
+      "breakout_strength": -9.9137
     },
     {
       "symbol": "SYK",
       "decision": "REJECT",
       "tier": null,
-      "score": -1.2976,
+      "score": -2.0697,
       "blockers": [
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 316.93,
-      "stop_price": 297.4052,
-      "target_price": 404.7914,
-      "atr_14": 9.7624,
-      "rs_excess_pct": 5.0677,
-      "breakout_strength": -8.9622
+      "entry_price": 313.635,
+      "stop_price": 293.8941,
+      "target_price": 402.4692,
+      "atr_14": 9.8705,
+      "rs_excess_pct": 6.3081,
+      "breakout_strength": -9.9087
     },
     {
       "symbol": "SYY",
       "decision": "REJECT",
       "tier": null,
-      "score": 4.4894,
+      "score": 7.9751,
       "blockers": [
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 81.755,
-      "stop_price": 78.2812,
-      "target_price": 97.3869,
-      "atr_14": 1.7369,
-      "rs_excess_pct": 3.9118,
-      "breakout_strength": -2.6263
+      "entry_price": 82.23,
+      "stop_price": 78.782,
+      "target_price": 97.7462,
+      "atr_14": 1.724,
+      "rs_excess_pct": 6.3065,
+      "breakout_strength": -2.0605
     },
     {
       "symbol": "T",
       "decision": "REJECT",
       "tier": null,
-      "score": -9.4199,
+      "score": -9.3269,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 23.08,
-      "stop_price": 22.0599,
-      "target_price": 27.6704,
-      "atr_14": 0.51,
-      "rs_excess_pct": -6.8861,
-      "breakout_strength": -2.5338
+      "entry_price": 22.9,
+      "stop_price": 21.8723,
+      "target_price": 27.5246,
+      "atr_14": 0.5138,
+      "rs_excess_pct": -7.3787,
+      "breakout_strength": -1.9482
     },
     {
       "symbol": "TAP",
       "decision": "REJECT",
       "tier": null,
-      "score": -11.0792,
+      "score": -8.8592,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 39.295,
-      "stop_price": 36.9204,
-      "target_price": 49.9805,
-      "atr_14": 1.1873,
-      "rs_excess_pct": 0.1085,
-      "breakout_strength": -11.1877
+      "entry_price": 39.55,
+      "stop_price": 37.1528,
+      "target_price": 50.3376,
+      "atr_14": 1.1986,
+      "rs_excess_pct": 1.7522,
+      "breakout_strength": -10.6114
     },
     {
       "symbol": "TEL",
       "decision": "REJECT",
       "tier": null,
-      "score": 14.564,
+      "score": 7.4997,
       "blockers": [
-        "NO_BREAKOUT"
+        "NO_BREAKOUT",
+        "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 219.785,
-      "stop_price": 204.8358,
-      "target_price": 287.0563,
-      "atr_14": 7.4746,
-      "rs_excess_pct": 12.1914,
-      "breakout_strength": -2.9647
+      "entry_price": 216.735,
+      "stop_price": 201.0657,
+      "target_price": 287.247,
+      "atr_14": 7.8347,
+      "rs_excess_pct": 7.9356,
+      "breakout_strength": -4.3113
     },
     {
       "symbol": "TFC",
       "decision": "REJECT",
       "tier": null,
-      "score": -10.1784,
+      "score": -15.3043,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 47.56,
-      "stop_price": 45.4303,
-      "target_price": 57.1438,
-      "atr_14": 1.0649,
-      "rs_excess_pct": -2.2062,
-      "breakout_strength": -7.9721
+      "entry_price": 46.38,
+      "stop_price": 44.1583,
+      "target_price": 56.3778,
+      "atr_14": 1.1109,
+      "rs_excess_pct": -5.0489,
+      "breakout_strength": -10.2554
     },
     {
       "symbol": "TGT",
       "decision": "REJECT",
       "tier": null,
-      "score": 25.5322,
+      "score": 33.1968,
       "blockers": [
-        "NO_BREAKOUT",
-        "RS_EXCESS_BELOW_MIN"
+        "NO_BREAKOUT"
       ],
-      "entry_price": 172.27,
-      "stop_price": 162.305,
-      "target_price": 217.1124,
-      "atr_14": 4.9825,
-      "rs_excess_pct": 9.4119,
-      "breakout_strength": -2.5126
+      "entry_price": 176.23,
+      "stop_price": 165.8293,
+      "target_price": 223.0333,
+      "atr_14": 5.2004,
+      "rs_excess_pct": 12.4062,
+      "breakout_strength": -0.2716
     },
     {
       "symbol": "TJX",
       "decision": "REJECT",
       "tier": null,
-      "score": -0.9703,
+      "score": 2.1881,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 135.975,
-      "stop_price": 128.2937,
-      "target_price": 170.541,
-      "atr_14": 3.8407,
-      "rs_excess_pct": 7.1361,
-      "breakout_strength": -8.1064
+      "entry_price": 137.71,
+      "stop_price": 130.018,
+      "target_price": 172.324,
+      "atr_14": 3.846,
+      "rs_excess_pct": 8.7018,
+      "breakout_strength": -6.5137
     },
     {
       "symbol": "TMO",
       "decision": "REJECT",
       "tier": null,
-      "score": 32.6975,
+      "score": 30.7652,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 696.99,
-      "stop_price": 660.3777,
-      "target_price": 861.7453,
-      "atr_14": 18.3061,
-      "rs_excess_pct": 17.8721,
-      "breakout_strength": -4.1055
+      "entry_price": 695.53,
+      "stop_price": 659.3193,
+      "target_price": 858.4781,
+      "atr_14": 18.1053,
+      "rs_excess_pct": 16.6899,
+      "breakout_strength": -4.3064
     },
     {
       "symbol": "TPR",
       "decision": "REJECT",
       "tier": null,
-      "score": 2.7005,
+      "score": 3.9898,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 132.17,
-      "stop_price": 123.6181,
-      "target_price": 170.6535,
-      "atr_14": 4.2759,
-      "rs_excess_pct": 10.9478,
-      "breakout_strength": -8.3044
+      "entry_price": 132.09,
+      "stop_price": 123.6704,
+      "target_price": 169.9783,
+      "atr_14": 4.2098,
+      "rs_excess_pct": 12.29,
+      "breakout_strength": -8.3599
     },
     {
       "symbol": "TRV",
       "decision": "REJECT",
       "tier": null,
-      "score": 25.9785,
+      "score": 21.2734,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 405.92,
-      "stop_price": 391.9212,
-      "target_price": 468.9146,
-      "atr_14": 6.9994,
-      "rs_excess_pct": 14.4754,
-      "breakout_strength": -2.762
+      "entry_price": 402.075,
+      "stop_price": 387.6616,
+      "target_price": 466.9354,
+      "atr_14": 7.2067,
+      "rs_excess_pct": 11.9882,
+      "breakout_strength": -3.6831
     },
     {
       "symbol": "TSN",
       "decision": "REJECT",
       "tier": null,
-      "score": 19.7816,
+      "score": 31.4358,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 62.25,
-      "stop_price": 59.242,
-      "target_price": 75.7862,
-      "atr_14": 1.504,
-      "rs_excess_pct": 15.6899,
-      "breakout_strength": -4.5245
+      "entry_price": 62.62,
+      "stop_price": 59.53,
+      "target_price": 76.5251,
+      "atr_14": 1.545,
+      "rs_excess_pct": 26.1413,
+      "breakout_strength": -3.9571
     },
     {
       "symbol": "TT",
       "decision": "REJECT",
       "tier": null,
-      "score": -10.6994,
+      "score": -6.3943,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 422.79,
-      "stop_price": 396.3222,
-      "target_price": 541.8953,
-      "atr_14": 13.2339,
-      "rs_excess_pct": -0.3154,
-      "breakout_strength": -10.3841
+      "entry_price": 433.45,
+      "stop_price": 407.4217,
+      "target_price": 550.5773,
+      "atr_14": 13.0141,
+      "rs_excess_pct": 1.7303,
+      "breakout_strength": -8.1245
     },
     {
       "symbol": "TXN",
       "decision": "REJECT",
       "tier": null,
-      "score": 7.6325,
+      "score": 16.9714,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 287.065,
-      "stop_price": 256.0354,
-      "target_price": 426.6982,
-      "atr_14": 15.5148,
-      "rs_excess_pct": 16.5022,
-      "breakout_strength": -9.5003
+      "entry_price": 294.665,
+      "stop_price": 264.0297,
+      "target_price": 432.524,
+      "atr_14": 15.3177,
+      "rs_excess_pct": 20.8183,
+      "breakout_strength": -7.1044
     },
     {
       "symbol": "TXT",
       "decision": "REJECT",
       "tier": null,
-      "score": 1.6681,
+      "score": 2.9941,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 83.57,
-      "stop_price": 79.2604,
-      "target_price": 102.9632,
-      "atr_14": 2.1548,
-      "rs_excess_pct": 8.6679,
-      "breakout_strength": -6.9998
+      "entry_price": 83.755,
+      "stop_price": 79.5,
+      "target_price": 102.9026,
+      "atr_14": 2.1275,
+      "rs_excess_pct": 9.788,
+      "breakout_strength": -6.7939
     },
     {
       "symbol": "UNH",
       "decision": "REJECT",
       "tier": null,
-      "score": -22.768,
+      "score": -19.5111,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 357.87,
-      "stop_price": 331.3869,
-      "target_price": 477.044,
-      "atr_14": 13.2416,
-      "rs_excess_pct": -6.6824,
-      "breakout_strength": -16.0855
+      "entry_price": 363.245,
+      "stop_price": 337.2729,
+      "target_price": 480.1194,
+      "atr_14": 12.986,
+      "rs_excess_pct": -4.686,
+      "breakout_strength": -14.8252
     },
     {
       "symbol": "UNP",
       "decision": "REJECT",
       "tier": null,
-      "score": 13.637,
+      "score": 12.3734,
       "blockers": [
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 304.245,
-      "stop_price": 292.3567,
-      "target_price": 357.7424,
-      "atr_14": 5.9442,
-      "rs_excess_pct": 8.2278,
-      "breakout_strength": -1.7994
+      "entry_price": 301.91,
+      "stop_price": 290.0627,
+      "target_price": 355.2229,
+      "atr_14": 5.9237,
+      "rs_excess_pct": 8.6264,
+      "breakout_strength": -2.5531
     },
     {
       "symbol": "UPS",
       "decision": "BUY_CANDIDATE",
-      "tier": "B",
-      "score": 33.374,
+      "tier": "A",
+      "score": 38.0268,
       "blockers": [],
-      "entry_price": 116.97,
-      "stop_price": 112.052,
-      "target_price": 139.101,
-      "atr_14": 2.459,
-      "rs_excess_pct": 18.4335,
-      "breakout_strength": 0.68
+      "entry_price": 119.165,
+      "stop_price": 114.1566,
+      "target_price": 141.703,
+      "atr_14": 2.5042,
+      "rs_excess_pct": 21.0215,
+      "breakout_strength": 0.7227
     },
     {
       "symbol": "USB",
       "decision": "REJECT",
       "tier": null,
-      "score": -8.4822,
+      "score": -14.3764,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 58.73,
-      "stop_price": 56.1701,
-      "target_price": 70.2496,
-      "atr_14": 1.28,
-      "rs_excess_pct": -2.3601,
-      "breakout_strength": -6.1221
+      "entry_price": 56.935,
+      "stop_price": 54.2308,
+      "target_price": 69.104,
+      "atr_14": 1.3521,
+      "rs_excess_pct": -5.3851,
+      "breakout_strength": -8.9914
     },
     {
       "symbol": "V",
       "decision": "REJECT",
       "tier": null,
-      "score": 33.8527,
+      "score": 32.6563,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 432.41,
-      "stop_price": 415.6788,
-      "target_price": 507.7006,
-      "atr_14": 8.3656,
-      "rs_excess_pct": 17.6764,
-      "breakout_strength": -2.0145
+      "entry_price": 429.97,
+      "stop_price": 412.9796,
+      "target_price": 506.4268,
+      "atr_14": 8.4952,
+      "rs_excess_pct": 17.9188,
+      "breakout_strength": -2.5674
     },
     {
       "symbol": "VLO",
       "decision": "REJECT",
       "tier": null,
-      "score": -11.0798,
+      "score": -8.765,
       "blockers": [
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 353.28,
-      "stop_price": 325.2297,
-      "target_price": 479.5063,
-      "atr_14": 14.0251,
-      "rs_excess_pct": 0.0934,
-      "breakout_strength": -19.4601
+      "entry_price": 356.77,
+      "stop_price": 329.2526,
+      "target_price": 480.5983,
+      "atr_14": 13.7587,
+      "rs_excess_pct": 0.7903,
+      "breakout_strength": -18.6645
     },
     {
       "symbol": "VMC",
       "decision": "REJECT",
       "tier": null,
-      "score": 11.048,
+      "score": 18.2077,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 285.87,
-      "stop_price": 271.8127,
-      "target_price": 349.1278,
-      "atr_14": 7.0286,
-      "rs_excess_pct": 11.7054,
-      "breakout_strength": -4.8844
+      "entry_price": 290.17,
+      "stop_price": 276.3389,
+      "target_price": 352.4098,
+      "atr_14": 6.9155,
+      "rs_excess_pct": 15.8427,
+      "breakout_strength": -3.4537
     },
     {
       "symbol": "VRSN",
-      "decision": "BUY_CANDIDATE",
-      "tier": "B",
-      "score": 38.0334,
-      "blockers": [],
-      "entry_price": 335.995,
-      "stop_price": 320.66,
-      "target_price": 405.0025,
-      "atr_14": 7.6675,
-      "rs_excess_pct": 19.2559,
-      "breakout_strength": 2.5281
+      "decision": "REJECT",
+      "tier": null,
+      "score": 25.2417,
+      "blockers": [
+        "NO_BREAKOUT"
+      ],
+      "entry_price": 326.56,
+      "stop_price": 310.9072,
+      "target_price": 396.9974,
+      "atr_14": 7.8264,
+      "rs_excess_pct": 15.8528,
+      "breakout_strength": -3.4446
     },
     {
       "symbol": "VTRS",
       "decision": "REJECT",
       "tier": null,
-      "score": 33.1228,
+      "score": 32.1082,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 20.035,
-      "stop_price": 18.8901,
-      "target_price": 25.1868,
-      "atr_14": 0.5724,
-      "rs_excess_pct": 21.1258,
-      "breakout_strength": -4.9122
+      "entry_price": 19.865,
+      "stop_price": 18.7641,
+      "target_price": 24.8192,
+      "atr_14": 0.5505,
+      "rs_excess_pct": 22.1333,
+      "breakout_strength": -5.719
     },
     {
       "symbol": "VZ",
       "decision": "REJECT",
       "tier": null,
-      "score": 2.2114,
+      "score": 2.2128,
       "blockers": [
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 47.53,
-      "stop_price": 45.5365,
-      "target_price": 56.5006,
-      "atr_14": 0.9967,
-      "rs_excess_pct": -0.6792,
-      "breakout_strength": -1.0204
+      "entry_price": 47.49,
+      "stop_price": 45.526,
+      "target_price": 56.328,
+      "atr_14": 0.982,
+      "rs_excess_pct": -0.4876,
+      "breakout_strength": -1.1037
     },
     {
       "symbol": "WAT",
-      "decision": "BUY_CANDIDATE",
-      "tier": "A",
-      "score": 40.4563,
-      "blockers": [],
-      "entry_price": 482.92,
-      "stop_price": 454.9387,
-      "target_price": 608.8358,
-      "atr_14": 13.9906,
-      "rs_excess_pct": 20.3744,
-      "breakout_strength": 0.2013
+      "decision": "REJECT",
+      "tier": null,
+      "score": 40.4099,
+      "blockers": [
+        "NO_BREAKOUT"
+      ],
+      "entry_price": 483.6,
+      "stop_price": 456.6888,
+      "target_price": 604.7004,
+      "atr_14": 13.4556,
+      "rs_excess_pct": 21.089,
+      "breakout_strength": -0.3872
     },
     {
       "symbol": "WDC",
       "decision": "REJECT",
       "tier": null,
-      "score": -39.8869,
+      "score": -39.0145,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 332.79,
-      "stop_price": 280.5373,
-      "target_price": 567.9272,
-      "atr_14": 26.1264,
-      "rs_excess_pct": -22.6355,
-      "breakout_strength": -17.2514
+      "entry_price": 330.05,
+      "stop_price": 278.3017,
+      "target_price": 562.9173,
+      "atr_14": 25.8741,
+      "rs_excess_pct": -21.0818,
+      "breakout_strength": -17.9327
     },
     {
       "symbol": "WFC",
       "decision": "REJECT",
       "tier": null,
-      "score": -10.3697,
+      "score": -13.1482,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 82.82,
-      "stop_price": 78.8896,
-      "target_price": 100.5068,
-      "atr_14": 1.9652,
-      "rs_excess_pct": -3.4782,
-      "breakout_strength": -6.8915
+      "entry_price": 81.115,
+      "stop_price": 77.1011,
+      "target_price": 99.1777,
+      "atr_14": 2.007,
+      "rs_excess_pct": -4.3399,
+      "breakout_strength": -8.8083
     },
     {
       "symbol": "WM",
       "decision": "REJECT",
       "tier": null,
-      "score": 22.9309,
+      "score": 18.5719,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 244.995,
-      "stop_price": 236.575,
-      "target_price": 282.8852,
-      "atr_14": 4.21,
-      "rs_excess_pct": 15.5659,
-      "breakout_strength": -1.9549
+      "entry_price": 242.0,
+      "stop_price": 233.7271,
+      "target_price": 279.228,
+      "atr_14": 4.1364,
+      "rs_excess_pct": 13.7765,
+      "breakout_strength": -3.1535
     },
     {
       "symbol": "WMB",
       "decision": "REJECT",
       "tier": null,
-      "score": -3.6379,
+      "score": 4.9303,
       "blockers": [
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 72.43,
-      "stop_price": 68.2216,
-      "target_price": 91.3676,
-      "atr_14": 2.1042,
-      "rs_excess_pct": 0.2946,
-      "breakout_strength": -4.6158
+      "entry_price": 73.945,
+      "stop_price": 69.6029,
+      "target_price": 93.4844,
+      "atr_14": 2.171,
+      "rs_excess_pct": 4.7482,
+      "breakout_strength": -2.6207
     },
     {
       "symbol": "WMT",
       "decision": "REJECT",
       "tier": null,
-      "score": 29.9463,
+      "score": 23.1119,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 128.09,
-      "stop_price": 122.4649,
-      "target_price": 153.4029,
-      "atr_14": 2.8125,
-      "rs_excess_pct": 23.9748,
-      "breakout_strength": -3.8147
+      "entry_price": 126.04,
+      "stop_price": 120.5318,
+      "target_price": 150.8267,
+      "atr_14": 2.7541,
+      "rs_excess_pct": 20.3949,
+      "breakout_strength": -5.3541
     },
     {
       "symbol": "WYNN",
       "decision": "REJECT",
       "tier": null,
-      "score": -12.9459,
+      "score": -14.6228,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 83.11,
-      "stop_price": 77.2263,
-      "target_price": 109.5869,
-      "atr_14": 2.9419,
-      "rs_excess_pct": -5.6871,
-      "breakout_strength": -7.2588
+      "entry_price": 81.915,
+      "stop_price": 76.1637,
+      "target_price": 107.796,
+      "atr_14": 2.8757,
+      "rs_excess_pct": -6.0305,
+      "breakout_strength": -8.5923
     },
     {
       "symbol": "XOM",
       "decision": "REJECT",
       "tier": null,
-      "score": -3.6244,
+      "score": -6.4703,
       "blockers": [
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 164.18,
-      "stop_price": 156.8278,
-      "target_price": 197.2647,
-      "atr_14": 3.6761,
-      "rs_excess_pct": 3.8533,
-      "breakout_strength": -12.3392
+      "entry_price": 161.41,
+      "stop_price": 154.3259,
+      "target_price": 193.2887,
+      "atr_14": 3.5421,
+      "rs_excess_pct": 4.2942,
+      "breakout_strength": -13.8181
     },
     {
       "symbol": "XYL",
       "decision": "REJECT",
       "tier": null,
-      "score": -15.2118,
+      "score": -11.1771,
       "blockers": [
         "BELOW_SMA150",
         "NO_BREAKOUT",
         "RS_EXCESS_BELOW_MIN"
       ],
-      "entry_price": 98.025,
-      "stop_price": 93.1759,
-      "target_price": 119.846,
-      "atr_14": 2.4246,
-      "rs_excess_pct": -4.5203,
-      "breakout_strength": -10.6915
+      "entry_price": 100.255,
+      "stop_price": 95.3153,
+      "target_price": 122.4836,
+      "atr_14": 2.4698,
+      "rs_excess_pct": -2.5173,
+      "breakout_strength": -8.6598
     },
     {
       "symbol": "YUM",
       "decision": "REJECT",
       "tier": null,
-      "score": 22.4551,
+      "score": 24.9129,
       "blockers": [
         "NO_BREAKOUT"
       ],
-      "entry_price": 165.7,
-      "stop_price": 159.3214,
-      "target_price": 194.4037,
-      "atr_14": 3.1893,
-      "rs_excess_pct": 13.7586,
-      "breakout_strength": -1.1985
+      "entry_price": 166.96,
+      "stop_price": 160.5256,
+      "target_price": 195.9149,
+      "atr_14": 3.2172,
+      "rs_excess_pct": 14.6738,
+      "breakout_strength": -0.4472
     },
     {
       "symbol": "ZBH",
       "decision": "REJECT",
       "tier": null,
-      "score": 17.0384,
+      "score": 19.4505,
       "blockers": [
-        "NO_BREAKOUT",
-        "RS_EXCESS_BELOW_MIN"
+        "NO_BREAKOUT"
       ],
-      "entry_price": 105.72,
-      "stop_price": 99.6774,
-      "target_price": 132.9115,
-      "atr_14": 3.0213,
-      "rs_excess_pct": 9.7439,
-      "breakout_strength": -6.0183
+      "entry_price": 106.05,
+      "stop_price": 100.1483,
+      "target_price": 132.6075,
+      "atr_14": 2.9508,
+      "rs_excess_pct": 11.7041,
+      "breakout_strength": -5.725
     }
   ],
   "generated_from": {
     "universe_hash": "7ad575355432378826473b256fd72f995bb9a9b959176be86fa2d1aa1cf63ef5",
-    "source_dataset_sha256": "5c14f3e9ac66bb53c2804eda01d97bf066439b638c4c873a12255bdeb8fb4f4a",
+    "source_dataset_sha256": "c066bcd65b231fd5686932bb5330be64fa964b125af40aa2add1f7227dce9112",
     "param_hash": "673ad8b9e4541815f6d8141f4b89136ba864d5cb82aa2ad4b7c43650484a79c7",
-    "latest_session": "2026-12-02"
+    "latest_session": "2026-12-03"
   }
 }
