@@ -1,0 +1,333 @@
+{
+  "outcome": "COUNCIL_REJECT:CME",
+  "session_date": "2026-12-03",
+  "generated_at": "2026-12-03T17:00:28Z",
+  "official": true,
+  "extra_summary": [
+    "council: At least one specialist rejected the proposal"
+  ],
+  "plan": {
+    "symbol": "CME",
+    "quantity": 1.0,
+    "entry_usd": 319.12,
+    "stop_price": 311.4362,
+    "target_price": 353.6971000000001,
+    "fx_usdczk": 22.479,
+    "spread_bps": 10.659978052987361
+  },
+  "council": {
+    "verdict": "REJECT",
+    "reason": "At least one specialist rejected the proposal",
+    "cached": true,
+    "findings": [
+      {
+        "agent": "Scanner Agent",
+        "verdict": "APPROVE",
+        "confidence": 0.85,
+        "thesis": "The packet is internally coherent: the authoritative entry (318.83), stop (311.4362) and target (352.1021) are directionally consistent (stop is below entry and target is above entry), quantity is positive (1.0), ATR and relative-strength fields are present, and breadth/breakout metrics support a breakout setup. No field contradicts another and the authority note is respected.",
+        "risks": [
+          "False breakout or rapid reversal that triggers the stop before trend continuation.",
+          "Slippage or execution risk (spread and market conditions) could widen realized entry/exit versus authoritative prices.",
+          "Elevated intraday volatility could lead to larger-than-expected loss relative to the stop.",
+          "Model/parameter risk: score and breakout metrics may degrade quickly if market regime shifts."
+        ],
+        "sources": []
+      },
+      {
+        "agent": "Market Regime Agent",
+        "verdict": "APPROVE",
+        "confidence": 0.78,
+        "thesis": "Recent market internals and volatility are consistent with a momentum breakout trade for CME. The supplied packet shows constructive breadth (market_breadth_pct 65.6, breadth_gate PASS) and a non‑extreme volatility backdrop, while CME itself displays strong relative strength (rs_excess_pct 20.12) and a positive breakout_strength (0.5493). Given modest sector-level support for financials and the security’s own breakout metrics, the regime is supportive of attempting the momentum entry at the supplied entry (318.83) with the provided stop and target parameters.",
+        "risks": [
+          "Macro shock or risk‑off reversal (sharp S&P selloff or VIX spike) that quickly invalidates breadth and lifts correlations.",
+          "Financial‑sector specific reversal (banks/exchanges underperforming) which could undercut CME even if broad market is mixed.",
+          "Event risk (FOMC, major economic prints, unexpected geopolitics) around the trade window that could widen spreads and trigger stop.",
+          "Liquidity / execution risk: supply/demand dynamics or intraday spread widening (spread_bps in packet) could increase slippage versus modeled entry/stop."
+        ],
+        "sources": [
+          {
+            "url": "https://apnews.com/article/17c2269d42045d58402e51f85057f3de"
+          },
+          {
+            "url": "https://apnews.com/article/75aba9fb5759b3e8046092cf4f69f3f3"
+          },
+          {
+            "url": "https://apnews.com/article/c1173ba9d2de1ad739902e9b68c62b5e"
+          },
+          {
+            "url": "https://apnews.com/article/c7ef10c1dbc5fa09668bd4fe0729c613"
+          },
+          {
+            "url": "https://cdn.cboe.com/resources/indices/governance/Volatility_Index_Methodology_Cboe_Volatility_Index.pdf#page=14"
+          },
+          {
+            "url": "https://cdn.cboe.com/resources/vix/VIX_Methodology.pdf#page=1"
+          },
+          {
+            "url": "https://digital.fidelity.com/prgw/digital/research/sector/"
+          },
+          {
+            "url": "https://faircurve.io/insights/global-pulse/global-market-pulse-2026-12-03"
+          },
+          {
+            "url": "https://finance.yahoo.com/quote/%5ESPX/history/"
+          },
+          {
+            "url": "https://finance.yahoo.com/quote/%5EVIX/history/"
+          },
+          {
+            "url": "https://finance.yahoo.com/quote/CME/"
+          },
+          {
+            "url": "https://metacap.si/indices/vix/"
+          },
+          {
+            "url": "https://moneyweek.com/investments/bank-stocks/should-you-invest-in-finance-and-banking-stocks"
+          },
+          {
+            "url": "https://res-certification.cboe.com/resources/vix/VIX_Methodology.pdf#page=8"
+          },
+          {
+            "url": "https://screenercharts.com/us/market-breadth"
+          },
+          {
+            "url": "https://tradealmanac.com/en/markets/us/indices/vix"
+          },
+          {
+            "url": "https://www.axios.com/2026/12/03/stocks-treasury-yield-inflation"
+          },
+          {
+            "url": "https://www.axios.com/newsletters/axios-closer-d0a5bf1c-ca34-42fa-a1c0-17204ec93dda"
+          },
+          {
+            "url": "https://www.cboe.com/data/quotes/_vix/dashboard"
+          },
+          {
+            "url": "https://www.cboe.com/data/quotes/vix/dashboard/"
+          },
+          {
+            "url": "https://www.cboe.com/data/quotes/vix/metrics/"
+          },
+          {
+            "url": "https://www.cboe.com/tradable-products/vix"
+          },
+          {
+            "url": "https://www.cepremap.fr/depot/2026/11/Macroeconomic-outlook-27-november-2026.pdf#page=38"
+          },
+          {
+            "url": "https://www.condoredge.com/stocks/market-breadth?country=US"
+          },
+          {
+            "url": "https://www.fxempire.com/indices/vix"
+          },
+          {
+            "url": "https://www.investing.com/indices/us-spx-500-historical-data"
+          },
+          {
+            "url": "https://www.investing.com/indices/volatility-s-p-500-scoreboard"
+          },
+          {
+            "url": "https://www.kiplinger.com/investing/stocks/2-sectors-4-stocks-to-buy-december-2026"
+          },
+          {
+            "url": "https://www.kiplinger.com/investing/stocks/dow-adds-592-points-on-black-friday-as-ai-fear-fades-stock-market-today"
+          },
+          {
+            "url": "https://www.kiplinger.com/investing/stocks/stocks-close-out-volatile-november-with-a-win-stock-market-today"
+          },
+          {
+            "url": "https://www.kiplinger.com/investing/stocks/stocks-rally-nvidia-rises-as-markets-feel-for-a-bottom-stock-market-today"
+          },
+          {
+            "url": "https://www.mcoscillator.com/market_breadth_data"
+          },
+          {
+            "url": "https://www.persistfolio.com/market-conditions"
+          },
+          {
+            "url": "https://www.reddit.com/r/DayTradeFutures/comments/1ybr1f7/premarket_prep_thu_dec_3_es_05_nq_04_ym_06_cl_16/"
+          },
+          {
+            "url": "https://www.reddit.com/r/algotrading/comments/11dg7jd"
+          },
+          {
+            "url": "https://www.reddit.com/r/fidelityinvestments/comments/qm1gch"
+          },
+          {
+            "url": "https://www.spglobal.com/spdji/en/documents/performance-reports/dashboard-risk-volatility-2026-08.pdf#page=1"
+          },
+          {
+            "url": "https://www.spglobal.com/spdji/en/documents/performance-reports/dashboard-risk-volatility.pdf#page=1"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=jOY5e2wv5nY"
+          },
+          {
+            "url": "https://ycharts.com/indices/%5EVIX/level"
+          }
+        ]
+      },
+      {
+        "agent": "News and Event Agent",
+        "verdict": "REJECT",
+        "confidence": 0.82,
+        "thesis": "Multiple verified, material regulatory and litigation events create meaningful adverse risk to CME’s near- to medium‑term outlook. Key items found: CME Group filed suit against the CFTC over approval of cryptocurrency perpetual futures (filed June 18, 2026); the CFTC moved to dismiss the suit (Sept 2, 2026); the U.S. Solicitor General filed a brief supporting the CFTC (filed Oct 9, 2026). These developments, together with disclosures in CME’s 2026 10‑Q and ongoing regulatory review petitions, constitute material legal and regulatory uncertainty that argues against initiating a new long.",
+        "risks": [
+          "Ongoing litigation vs. the CFTC over crypto perpetual futures (suit filed June 18, 2026) — an adverse ruling could limit CME’s product offerings, revenue from crypto derivatives, or impose remediation costs.",
+          "CFTC sought dismissal (Sept 2, 2026) and the U.S. Solicitor General backed the CFTC (Oct 9, 2026) — signals a credible path to an adverse legal outcome for CME.",
+          "Regulatory risk and potential rule changes from SEC/CFTC reviews and petitions (reported in filings and commission documents) could increase compliance costs or restrict certain product lines.",
+          "Existing disclosures in CME’s 2026 filings note class actions and regulatory matters — potential for additional liabilities, injunctions, or reputational harm that could affect trading volumes and market data revenue.",
+          "Unclear timing and outcome of litigation/regulatory processes — creates execution and guidance risk for management and may materially affect forward earnings or growth initiatives."
+        ],
+        "sources": [
+          {
+            "url": "https://apnews.com/article/41df241a65648a3757b325502ce51dba"
+          },
+          {
+            "url": "https://files.brokercheck.finra.org/firm/firm_2525.pdf#page=35"
+          },
+          {
+            "url": "https://finance.yahoo.com/quote/CME/analysis/"
+          },
+          {
+            "url": "https://investor.cmegroup.com/node/56001/xbrl-viewer"
+          },
+          {
+            "url": "https://investor.cmegroup.com/static-files/35375dbd-e97d-49ce-a28a-90d6e3f208b3#page=16"
+          },
+          {
+            "url": "https://investor.cmegroup.com/static-files/49c4ff81-cb24-4efc-842b-e32cfa8b1888#page=10"
+          },
+          {
+            "url": "https://news.bloomberglaw.com/business-and-practice/cme-sues-cftc-as-battle-over-perpetual-futures-heats-up-1"
+          },
+          {
+            "url": "https://news.bloomberglaw.com/white-collar-and-criminal-law/bidens-solicitor-general-backs-cftc-in-cmes-perpetuals-suit"
+          },
+          {
+            "url": "https://pitchbook.com/profiles/company/41498-92"
+          },
+          {
+            "url": "https://www.cmegroup.com/media-room/press-releases/2026/10/21/cme-group-inc-reportshighestq3revenueonrecordforq32026"
+          },
+          {
+            "url": "https://www.coindesk.com/policy/2026/10/19/u-s-cftc-rebuffs-cme-legal-stance-in-consequential-fight-over-perpetual-futures"
+          },
+          {
+            "url": "https://www.kiplinger.com/investing/economy/this-weeks-economic-calendar"
+          },
+          {
+            "url": "https://www.kiplinger.com/investing/stocks/17494/next-week-earnings-calendar-stocks"
+          },
+          {
+            "url": "https://www.kiplinger.com/investing/stocks/2-sectors-4-stocks-to-buy-december-2026"
+          },
+          {
+            "url": "https://www.kiplinger.com/investing/stocks/stocks-rally-nvidia-rises-as-markets-feel-for-a-bottom-stock-market-today"
+          },
+          {
+            "url": "https://www.sec.gov/comments/SR-Phlx-2025-50/srphlx202550-1014579-3260831.pdf#page=11"
+          },
+          {
+            "url": "https://www.theblock.co/news/regulation/2026-09-02-cftc-dismiss-cme-413416"
+          }
+        ]
+      },
+      {
+        "agent": "Technical Context Agent",
+        "verdict": "APPROVE",
+        "confidence": 0.82,
+        "thesis": "Breakout strength is moderate (0.5493) and is accompanied by strong relative strength (rs_excess_pct 20.1162) and healthy market breadth (market_breadth_pct 65.6, breadth_gate PASS). ATR (14) of 5.8319 indicates moderate intraday volatility. The provided stop (311.4362) sits below the entry, and the provided target (352.1021) implies a materially larger upside than the defined stop, supporting a long trade under the supplied parameters.",
+        "risks": [
+          "Breakout strength is moderate, not extreme — the move could fail or stall and require monitoring for confirmation.",
+          "ATR indicates sufficient volatility that the stop could be hit by normal price noise; ensure the stop aligns with your timeframe and tolerance.",
+          "Market breadth can reverse; a deterioration in breadth or relative strength would weaken the setup and invalidate the bullish context."
+        ],
+        "sources": []
+      },
+      {
+        "agent": "Thesis Agent",
+        "verdict": "APPROVE",
+        "confidence": 0.82,
+        "thesis": "Bull case: The supplied packet shows a momentum breakout setup with constructive market internals (market_breadth_pct 65.6 and breadth_gate PASS), meaningful relative strength (rs_excess_pct 20.1162), and positive breakout_strength (0.5493). The authoritative parameters are directionally consistent (entry 318.83, stop 311.4362, target 352.1021, quantity 1.0) and ATR (5.8319) implies moderate intraday volatility that the stop accounts for. Given these factors, initiating the long at the supplied entry with the provided stop/target aligns with a breakout/momentum trade.",
+        "risks": [
+          "False breakout / rapid reversal that triggers the stop before trend continuation.",
+          "Material regulatory or litigation outcomes (noted in specialist findings) that could materially impair fundamentals or volumes and reverse the security despite technicals.",
+          "Macro shock or risk‑off event (sharp index selloff or volatility spike) that collapses breadth and correlations and invalidates momentum.",
+          "Liquidity, execution and slippage risk (spread_bps noted) that can widen realized entry/exit versus authoritative prices and worsen performance.",
+          "Breakout strength is moderate (not extreme); the move can stall and ATR-level noise could hit the stop within normal price action."
+        ],
+        "sources": []
+      },
+      {
+        "agent": "Claude CRO",
+        "verdict": "APPROVE",
+        "confidence": 0.66,
+        "thesis": "Marginal approval, just above the 0.65 threshold. The News and Event Agent issued a REJECT, but its framing does not hold up against verified research. CME is the plaintiff in the CFTC perpetual-futures suit, filed June 18, 2026. The CFTC's motion to dismiss argues CME lacks standing. An adverse ruling would be a competitive and strategic setback. It would not create a verified liability, remediation cost or injunction against CME. The CFTC also says the order lets any registered contract market, CME included, list similar products. The Oct 9 Solicitor General brief could not be verified, and its source URL refers to \"Biden's solicitor general\", which does not fit an October 2026 filing. I treat it as unverified. The remaining concerns are cautions rather than verified reasons to reject. T",
+        "risks": [
+          "CFTC perpetual-futures litigation could end in a loss for CME. That is a competitive and strategic risk, not a verified liability.",
+          "The Oct 9 Solicitor General brief is unverified, so the News Agent's REJECT rests partly on unconfirmed evidence.",
+          "Insider selling by the CEO, about $29.7M reported by a low-reliability source, could signal peak valuation.",
+          "The price is extended near the one-year high of $323.63, and the packet entry of 318.83 sits just below it. Valuation is reported as stretched, and the consensus target is stale and close to the entry.",
+          "A Goldman Sell rating is reported but unconfirmed."
+        ],
+        "sources": [
+          {
+            "url": "https://api.finexus.net/api/news/earnings/131726/html"
+          },
+          {
+            "url": "https://api.finexus.net/api/news/earnings/132193/html"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Chicago_Mercantile_Exchange"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/NEX_Group"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Perpetual_futures"
+          },
+          {
+            "url": "https://finance.biggo.com/news/7607fb93-611c-4711-8146-8080206c8a5e"
+          },
+          {
+            "url": "https://finance.biggo.com/news/decceb2f-2e81-4c2b-b6ab-b35d9f2fb6e5"
+          },
+          {
+            "url": "https://finance.yahoo.com/markets/crypto/articles/cme-group-sue-cftc-over-122800667.html"
+          },
+          {
+            "url": "https://finance.yahoo.com/quote/CME/"
+          },
+          {
+            "url": "https://marketscreener.com/news/cme-adp-payrolls-miss-as-nvidia-faces-chip-scrutiny-ce7851dcde8ff324"
+          },
+          {
+            "url": "https://piqmarkets.com/story/cme-sues-cftc-over-crypto-perpetual-futures-approval-as-exchanges-warn-of-risk"
+          },
+          {
+            "url": "https://robinhood.com/us/en/stocks/CME/"
+          },
+          {
+            "url": "https://www.cnn.com/markets/stocks/CME"
+          },
+          {
+            "url": "https://www.coindesk.com/policy/2026/09/03/cftc-asks-judge-to-dismiss-cme-lawsuit-over-crypto-perpetual-futures"
+          },
+          {
+            "url": "https://www.dechert.com/knowledge/onpoint/2026/6/addendum-to-perpetual-contracts.html"
+          },
+          {
+            "url": "https://www.mexc.com/news/1157159"
+          },
+          {
+            "url": "https://www.tradingview.com/news/newsbtc:c7abb51ba094b:0-cme-group-sues-cftc-over-competitor-crypto-perpetual-futures-approval/"
+          },
+          {
+            "url": "https://www.webull.com/newslist/nasdaq-cme"
+          }
+        ]
+      }
+    ]
+  }
+}
