@@ -27055,6 +27055,277 @@
           ]
         }
       ]
+    },
+    "2026-12-02:VRSN:673ad8b9e4541815f6d8141f4b89136ba864d5cb82aa2ad4b7c43650484a79c7": {
+      "verdict": "REJECT",
+      "reason": "Claude CRO rejected the proposal",
+      "symbol": "VRSN",
+      "asof_session": "2026-12-02",
+      "param_hash": "673ad8b9e4541815f6d8141f4b89136ba864d5cb82aa2ad4b7c43650484a79c7",
+      "generated_at": "2026-12-03T17:32:34Z",
+      "findings": [
+        {
+          "agent": "Scanner Agent",
+          "verdict": "APPROVE",
+          "confidence": 0.82,
+          "thesis": "The packet is internally coherent: the authoritative entry, stop, and target are directionally consistent (stop_price is below entry_usd and target_price is above entry_usd), breadth_gate passed, breakout_strength is positive, a score and tier are provided, quantity is specified, and spread_bps is present. No contradictory fields or missing mandatory authoritative values were found.",
+          "risks": [
+            "Stop is relatively close to entry which can increase chance of being stopped out in volatile conditions (ATR is provided but not modified).",
+            "Tier is B (not top-tier); trade may carry higher idiosyncratic risk than top-tier picks.",
+            "Quantity is 1.0 (single-share position) which may indicate a sizing constraint or testing allocation; position-level risk-management considerations remain.",
+            "Market-wide risk remains (breadth_gate passed but market regime can change); plan should account for macro volatility and news events."
+          ],
+          "sources": []
+        },
+        {
+          "agent": "Market Regime Agent",
+          "verdict": "APPROVE",
+          "confidence": 0.78,
+          "thesis": "As of the evidence packet (as-of session 2026-12-02) and market data checked on 2026-12-03, the US equity backdrop is constructive for momentum breakouts: market breadth is positive with advances materially outnumbering declines (breadth_gate: PASS; market_breadth_pct 65.6 in the packet), the S&P 500 is trading around recent highs/flat (limited distribution), and VIX is in the high-teens (~19), indicating moderate volatility rather than panic. Long-term Treasury yields are elevated (~5.0–5.1% on the 10-year) which is a caution, but current breadth and volatility conditions together with the supplied security-level metrics (breakout_strength 2.5281, RS excess +19.3%) support an intraday/near-term momentum breakout attempt for VRSN at the supplied entry, stop, and target.",
+          "risks": [
+            "Rising US Treasury yields or a sudden risk-off surge that pushes VIX sharply higher and kills momentum.",
+            "Idiosyncratic negative news for VRSN or its sector that could reverse relative strength quickly.",
+            "Macro headlines or geopolitical events between 2026-12-02 and the planned entry that materially change market breadth or investor risk appetite.",
+            "Low-volume / holiday-season liquidity that can make breakouts less reliable and increase slippage."
+          ],
+          "sources": [
+            {
+              "url": "https://apnews.com/article/0a19b524e52b152ce46de920812a9f56"
+            },
+            {
+              "url": "https://apnews.com/article/17c2269d42045d58402e51f85057f3de"
+            },
+            {
+              "url": "https://apnews.com/article/4e5adec8ab992437070eb32e063e3367"
+            },
+            {
+              "url": "https://apnews.com/article/c1173ba9d2de1ad739902e9b68c62b5e"
+            },
+            {
+              "url": "https://apnews.com/article/da122cf25a7d0532bc2c5c2cf8b04634"
+            },
+            {
+              "url": "https://moneyweek.com/investments/santa-rally"
+            },
+            {
+              "url": "https://screenercharts.com/us/market-breadth"
+            },
+            {
+              "url": "https://syzyg.com/"
+            },
+            {
+              "url": "https://time.com/article/2026/12/02/congress-federal-government-stock-trading-prediction-market-betting-democrats/"
+            },
+            {
+              "url": "https://www.axios.com/2026/12/02/lutnick-senate-testimony-nvidia"
+            },
+            {
+              "url": "https://www.axios.com/2026/12/03/jobless-claims-unemployment-benefits-ism"
+            },
+            {
+              "url": "https://www.axios.com/2026/12/03/stocks-treasury-yield-inflation"
+            },
+            {
+              "url": "https://www.axios.com/newsletters/axios-ai-plus-6c7746e9-1235-4d76-9822-0426b40529c3"
+            },
+            {
+              "url": "https://www.axios.com/newsletters/axios-closer-52c2bc49-3116-47ee-8d76-f59ee2b97c61"
+            },
+            {
+              "url": "https://www.axios.com/newsletters/axios-closer-d0a5bf1c-ca34-42fa-a1c0-17204ec93dda"
+            },
+            {
+              "url": "https://www.cboe.com/data/quotes/vix/metrics/"
+            },
+            {
+              "url": "https://www.cboe.com/tradable-products/vix"
+            },
+            {
+              "url": "https://www.condoredge.com/stocks/market-breadth?country=US"
+            },
+            {
+              "url": "https://www.investech.com/daily-data/"
+            },
+            {
+              "url": "https://www.kiplinger.com/investing/stocks/dow-adds-592-points-on-black-friday-as-ai-fear-fades-stock-market-today"
+            },
+            {
+              "url": "https://www.thedailybeast.com/ex-trump-spox-torches-house-gop-over-stupid-rules-fight"
+            }
+          ]
+        },
+        {
+          "agent": "News and Event Agent",
+          "verdict": "REJECT",
+          "confidence": 0.8,
+          "thesis": "Web search found a verified putative antitrust class action (filed Sept 4, 2026) accusing Verisign (VRSN) and ICANN of maintaining an illegal monopoly and keeping .com prices elevated; Verisign’s SEC filings acknowledge the litigation. Although Verisign reported Q3 2026 results and provided modestly raised FY‑2026 guidance, the antitrust litigation targets the company’s core .com pricing/contracting and is a material event that argues against initiating a new long position at this time.",
+          "risks": [
+            "Potential damages, statutory treble damages or large settlement exposure from a class action",
+            "Risk of injunctive relief or contract/price changes to the .com registry agreement that could materially reduce future revenue",
+            "Increased regulatory and government scrutiny (domestic or international) that could impose remedies or constraints on pricing/contract terms",
+            "Legal defense costs and operational distraction; litigation outcomes are unpredictable and could take years to resolve",
+            "Uncertainty on timing and magnitude of any adverse ruling or settlement — could cause sustained downside or volatility"
+          ],
+          "sources": [
+            {
+              "url": "https://diginews.johandenoyer.fr/redirect.php?url=https%3A%2F%2Fwww.hbsslaw.com%2Fcases%2Fverisign-com-domain-name-registry-consumer-class-action"
+            },
+            {
+              "url": "https://domainnamewire.com/2026/09/04/antitrust-lawsuit-filed-against-verisign-and-icann-over-com-pricing/"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Verisign"
+            },
+            {
+              "url": "https://investor.verisign.com/news-releases/news-release-details/verisign-report-third-quarter-2026-financial-results"
+            },
+            {
+              "url": "https://investor.verisign.com/news-releases/news-release-details/verisign-reports-third-quarter-2026-results"
+            },
+            {
+              "url": "https://investor.verisign.com/static-files/50e1da54-ebd8-40ef-97f6-3f456b603f51#page=19"
+            },
+            {
+              "url": "https://investor.verisign.com/static-files/a9f059c1-0831-42cd-8fc1-3892d0d7e7fc#page=9"
+            },
+            {
+              "url": "https://investor.verisign.com/static-files/ab36bc81-cf0e-4245-b40e-845d5d769d39#page=4"
+            },
+            {
+              "url": "https://investor.verisign.com/static-files/bd5e421e-9b60-4570-b2ae-79b57ed7dfb1#page=4"
+            },
+            {
+              "url": "https://investor.verisign.com/static-files/e9ea7b0e-256f-4bdf-bd8c-bd8d85626b37#page=26"
+            },
+            {
+              "url": "https://itp.cdn.icann.org/en/files/ceo-reports-to-the-board/monthly-board-report-30-09-2026-en.pdf#page=15"
+            },
+            {
+              "url": "https://openclassactions.com/lawsuits/antitrust/verisign-icann-com-domain-price-antitrust-class-action-lawsuit.php"
+            },
+            {
+              "url": "https://quartr.com/events/verisign-inc-vrsn-q3-2026_3sXCDgVm"
+            },
+            {
+              "url": "https://www.classactionpulse.com/news/verisign-icann-com-domain-renewal-antitrust-class-action"
+            },
+            {
+              "url": "https://www.classactionpulse.com/settlements/verisign-icann-com-domain-antitrust-lawsuit"
+            },
+            {
+              "url": "https://www.law360.com/cases/6a9b0dd225d383453244dd6b"
+            },
+            {
+              "url": "https://www.mlex.com/mlex/antitrust/articles/2521981/verisign-icann-face-antitrust-claims-in-us-over-domain-registrations"
+            },
+            {
+              "url": "https://www.sec.gov/Archives/edgar/data/1014473/000101447326000039/vrsn-20260930.htm"
+            },
+            {
+              "url": "https://www.stocktitan.net/sec-filings/VRSN/10-q-verisign-inc-ca-quarterly-earnings-report-78194130ce77.html"
+            },
+            {
+              "url": "https://www.youtube.com/watch?v=0ScWarS4r6I"
+            }
+          ]
+        },
+        {
+          "agent": "Technical Context Agent",
+          "verdict": "APPROVE",
+          "confidence": 0.8,
+          "thesis": "Breakout_strength=2.5281 indicates a clear long breakout. Relative strength (rs_excess_pct=19.2559%) shows the symbol is materially outperforming peers. Market breadth (market_breadth_pct=65.6%) is constructive for a continuation. ATR (atr_14=7.6675) implies moderate intraday volatility. The stop_price (320.66) is below the entry (entry_usd=330.93), defining risk for a long. The target_price (377.1449999999999) is above the entry, providing an upside objective. Based solely on the supplied fields, the setup is consistent with a long breakout trade and is approved.",
+          "risks": [
+            "Breakouts can fail — price may reverse and hit the stop before reaching the target.",
+            "Intraday volatility (ATR=7.6675) could trigger the stop even if the breakout ultimately resumes.",
+            "Market breadth could deteriorate, reducing the probability of continuation to the target.",
+            "Target may not be reached within an intended time frame; partial or no gain is possible."
+          ],
+          "sources": []
+        },
+        {
+          "agent": "Thesis Agent",
+          "verdict": "APPROVE",
+          "confidence": 0.7,
+          "thesis": "Bull case: The quant packet shows a coherent long breakout setup — breakout_strength=2.5281, RS excess ≈ +19.3%, market_breadth_pct=65.6 (breadth_gate PASS). Authoritative parameters are directionally consistent (entry 330.93, stop 320.66, target 377.145) giving a defined risk and upside objective. Momentum and relative-strength metrics argue for a near-term continuation to the target if market breadth and volatility remain constructive.\n\nBear case: Material idiosyncratic and macro risks can derail the setup. The News and Event Agent reports a putative antitrust/class-action matter targeting core .com pricing that could materially impair revenue or introduce prolonged volatility; adverse legal developments or settlements would likely trigger sustained downside. Market/regime risks (rising ",
+          "risks": [
+            "Material antitrust/class-action litigation or adverse regulatory ruling targeting core .com pricing and contracts",
+            "Macro risk: rising Treasury yields or a sudden risk-off surge that increases volatility and kills momentum",
+            "Breakout failure / price reversal that triggers the stop (intraday volatility / ATR may induce false breaks)",
+            "Low-volume / holiday-season liquidity that increases slippage and stop-hit probability",
+            "Tier B / idiosyncratic company risk — non-top-tier pick may carry higher single-name risk"
+          ],
+          "sources": []
+        },
+        {
+          "agent": "Claude CRO",
+          "verdict": "REJECT",
+          "confidence": 0.62,
+          "thesis": "Verified event risk argues against this entry. A putative antitrust class action was filed on 2026-09-04 against Verisign and ICANN over .com pricing and the registry agreement. The company's 10-Q acknowledges it and says it cannot estimate a range of possible losses. The remedies sought, including a price rollback and competitive bidding for the .com registry, go to the core revenue stream. The News and Event Agent's REJECT is confirmed. The Thesis Agent's APPROVE is internally inconsistent, because its own bear case cites this same litigation. The Scanner, Technical and Market Regime agents only checked packet coherence and market conditions, and none addressed legal or insider-selling risk. The CEO and General Counsel also sold stock in late November and early December near the 52-week ",
+          "risks": [
+            "Antitrust class action over .com pricing with unquantifiable potential loss",
+            "Possible injunctive remedies such as a price rollback or competitive bidding for the .com registry",
+            "Insider selling by the CEO and General Counsel near the 52-week high, with 10b5-1 status unconfirmed",
+            "Entry is extended near the 52-week high, with an overbought RSI flag and a mixed analyst view (JPMorgan Neutral, $355 target)",
+            "Evidence gap: no check on the .com Registry Agreement status or on pending pricing decisions"
+          ],
+          "sources": [
+            {
+              "url": "https://au.investing.com/news/stock-market-news/verisign-ceo-d-james-bidzos-sells-107m-in-company-stock-93CH-4808892"
+            },
+            {
+              "url": "https://au.investing.com/news/stock-market-news/verisign-executive-sells-161250-in-company-stock-93CH-4809388"
+            },
+            {
+              "url": "https://ca.investing.com/news/stock-market-news/verisign-executive-sells-161250-in-company-stock-93CH-4992208"
+            },
+            {
+              "url": "https://cardislawgroup.com/arizona-com-domain-antitrust-lawsuit/"
+            },
+            {
+              "url": "https://daily.dev/posts/verisign-com-domain-name-registry-consumer-class-action-0jslfzs6f"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/.web"
+            },
+            {
+              "url": "https://in.investing.com/news/stock-market-news/verisign-executive-sells-161250-in-company-stock-93CH-5736817"
+            },
+            {
+              "url": "https://news.lavx.hu/article/class-action-targets-verisign-icann-over-alleged-com-monopoly-pricing"
+            },
+            {
+              "url": "https://ng.investing.com/news/stock-market-news/verisign-executive-sells-161250-in-company-stock-93CH-2840049"
+            },
+            {
+              "url": "https://ph.investing.com/news/stock-market-news/verisign-executive-sells-161250-in-company-stock-93CH-2732369"
+            },
+            {
+              "url": "https://stocktwits.com/symbol/VRSN/news"
+            },
+            {
+              "url": "https://uk.investing.com/news/stock-market-news/verisign-executive-sells-161250-in-company-stock-93CH-5015301"
+            },
+            {
+              "url": "https://www.hbsslaw.com/cases/verisign-com-domain-name-registry-consumer-class-action"
+            },
+            {
+              "url": "https://www.hbsslaw.com/press/verisign-com-domain-name-registry-consumer-class-action/hagens-berman-files-antitrust-class-action-lawsuit-against-verisign-and-icann-alleging-billions-of-dollars-in-illicit-gains-from-website-domain-owners"
+            },
+            {
+              "url": "https://www.marketbeat.com/instant-alerts/insider-verisign-nasdaq-vrsn-ceo-d-james-bidzos-sells-3300-shares-of-stock-2026-12-02/"
+            },
+            {
+              "url": "https://www.pymnts.com/cpi-posts/verisign-icann-face-antitrust-lawsuit-over-com-domain-pricing/"
+            },
+            {
+              "url": "https://www.sec.gov/Archives/edgar/data/0000909494/000091205701539097/a2063179z10-q.txt"
+            },
+            {
+              "url": "https://www.sec.gov/Archives/edgar/data/0001014473/000101447326000039/vrsn-20260930.htm"
+            }
+          ]
+        }
+      ]
     }
   }
 }
