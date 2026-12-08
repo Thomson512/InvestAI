@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-05T02:55:12Z",
+  "generated_at": "2026-12-08T07:07:46Z",
   "universe_hash": "7ad575355432378826473b256fd72f995bb9a9b959176be86fa2d1aa1cf63ef5",
-  "source_dataset_sha256": "176d79ea3adf3256acd06e62a2b5e8900bb38db9fed8cd1eb452628aeed73533",
+  "source_dataset_sha256": "8ce7afef0fde5775633c4c2c6b23d2e3b83635759fb8ee3cc46945c49ffa62f3",
   "param_hash": "673ad8b9e4541815f6d8141f4b89136ba864d5cb82aa2ad4b7c43650484a79c7",
   "sizing": {
     "max_risk_per_trade_czk": 500,
@@ -16,22 +16,22 @@
     "min_days": 90,
     "min_trades": 100,
     "days": 364,
-    "trades": 64,
+    "trades": 63,
     "promotion_authorized": false
   },
-  "first_session": "2025-12-05",
-  "last_session": "2026-12-04",
+  "first_session": "2025-12-08",
+  "last_session": "2026-12-07",
   "scenarios": {
     "baseline": {
-      "completed_trades": 64,
-      "winners": 17,
+      "completed_trades": 63,
+      "winners": 16,
       "losers": 47,
-      "win_rate_pct": 26.56,
-      "realized_pnl": 4319.24,
-      "marked_pnl": 6611.03,
-      "max_drawdown_pct": 10.71,
-      "expectancy": 0.1892,
-      "profit_factor": 1.1936,
+      "win_rate_pct": 25.4,
+      "realized_pnl": 2270.78,
+      "marked_pnl": 4234.8,
+      "max_drawdown_pct": 11.63,
+      "expectancy": 0.1155,
+      "profit_factor": 1.1007,
       "open_positions": 8,
       "trades": [
         {
@@ -124,7 +124,7 @@
           "exit_session": "2026-01-28",
           "entry_price": 177.2386,
           "exit_price": 265.3977,
-          "stop_price": 162.9366,
+          "stop_price": 162.9365,
           "target_price": 265.5305,
           "shares": 1,
           "exit_reason": "TARGET",
@@ -167,7 +167,7 @@
           "entry_price": 280.24,
           "exit_price": 262.5336,
           "stop_price": 262.6649,
-          "target_price": 352.068,
+          "target_price": 352.0681,
           "shares": 1,
           "exit_reason": "STOP",
           "r_multiple": -1.3207,
@@ -351,44 +351,44 @@
         },
         {
           "symbol": "IVZ",
-          "entry_session": "2025-12-08",
-          "exit_session": "2026-03-05",
-          "entry_price": 25.3627,
-          "exit_price": 23.9552,
-          "stop_price": 23.9672,
-          "target_price": 32.1777,
+          "entry_session": "2025-12-10",
+          "exit_session": "2026-03-03",
+          "entry_price": 25.7329,
+          "exit_price": 24.2243,
+          "stop_price": 24.2364,
+          "target_price": 32.5062,
           "shares": 17,
           "exit_reason": "STOP",
-          "r_multiple": -1.3201,
-          "realized_pnl_czk": -604.45,
-          "fx_entry": 18.042825,
-          "fx_exit": 17.673817,
+          "r_multiple": -1.3794,
+          "realized_pnl_czk": -636.11,
+          "fx_entry": 18.040721,
+          "fx_exit": 17.674806,
           "costs": {
             "commission_czk": 0.0,
-            "slippage_czk": -26.25,
-            "fx_fee_czk": 22.47,
-            "fx_drift_czk": -150.27
+            "slippage_czk": 1.45,
+            "fx_fee_czk": 22.76,
+            "fx_drift_czk": -150.69
           }
         },
         {
           "symbol": "ADI",
           "entry_session": "2026-02-19",
           "exit_session": "2026-03-05",
-          "entry_price": 342.7213,
-          "exit_price": 323.952,
-          "stop_price": 324.1141,
-          "target_price": 429.5264,
+          "entry_price": 341.6507,
+          "exit_price": 322.9296,
+          "stop_price": 323.0911,
+          "target_price": 428.1901,
           "shares": 1,
           "exit_reason": "STOP",
-          "r_multiple": -1.0541,
-          "realized_pnl_czk": -357.54,
+          "r_multiple": -1.0545,
+          "realized_pnl_czk": -356.61,
           "fx_entry": 17.697541,
           "fx_exit": 17.673817,
           "costs": {
             "commission_czk": 0.0,
-            "slippage_czk": -7.02,
-            "fx_fee_czk": 17.69,
-            "fx_drift_czk": -7.69
+            "slippage_czk": -6.87,
+            "fx_fee_czk": 17.63,
+            "fx_drift_czk": -7.66
           }
         },
         {
@@ -455,6 +455,27 @@
           }
         },
         {
+          "symbol": "TGT",
+          "entry_session": "2026-03-04",
+          "exit_session": "2026-03-19",
+          "entry_price": 122.3812,
+          "exit_price": 110.7899,
+          "stop_price": 110.8453,
+          "target_price": 149.591,
+          "shares": 3,
+          "exit_reason": "STOP",
+          "r_multiple": -1.7384,
+          "realized_pnl_czk": -649.36,
+          "fx_entry": 17.674363,
+          "fx_exit": 17.625535,
+          "costs": {
+            "commission_czk": 0.0,
+            "slippage_czk": 241.07,
+            "fx_fee_czk": 18.52,
+            "fx_drift_czk": -16.23
+          }
+        },
+        {
           "symbol": "APA",
           "entry_session": "2026-03-02",
           "exit_session": "2026-03-24",
@@ -518,6 +539,27 @@
           }
         },
         {
+          "symbol": "PFE",
+          "entry_session": "2026-04-01",
+          "exit_session": "2026-04-07",
+          "entry_price": 26.9735,
+          "exit_price": 25.5394,
+          "stop_price": 25.5522,
+          "target_price": 32.1399,
+          "shares": 17,
+          "exit_reason": "STOP",
+          "r_multiple": -1.2961,
+          "realized_pnl_czk": -462.62,
+          "fx_entry": 17.529005,
+          "fx_exit": 17.501755,
+          "costs": {
+            "commission_czk": 0.0,
+            "slippage_czk": 70.4,
+            "fx_fee_czk": 23.45,
+            "fx_drift_czk": -11.83
+          }
+        },
+        {
           "symbol": "HAL",
           "entry_session": "2026-03-26",
           "exit_session": "2026-04-08",
@@ -540,23 +582,23 @@
         },
         {
           "symbol": "FFIV",
-          "entry_session": "2026-04-07",
-          "exit_session": "2026-04-10",
-          "entry_price": 307.3336,
-          "exit_price": 289.5985,
-          "stop_price": 289.7434,
-          "target_price": 388.5047,
+          "entry_session": "2026-04-08",
+          "exit_session": "2026-04-09",
+          "entry_price": 314.6673,
+          "exit_price": 291.4423,
+          "stop_price": 291.5881,
+          "target_price": 388.2883,
           "shares": 1,
           "exit_reason": "STOP",
-          "r_multiple": -1.0438,
-          "realized_pnl_czk": -328.02,
-          "fx_entry": 17.501755,
-          "fx_exit": 17.494989,
+          "r_multiple": -1.3748,
+          "realized_pnl_czk": -422.98,
+          "fx_entry": 17.499038,
+          "fx_exit": 17.496796,
           "costs": {
             "commission_czk": 0.0,
-            "slippage_czk": -3.88,
-            "fx_fee_czk": 15.67,
-            "fx_drift_czk": -1.96
+            "slippage_czk": 98.75,
+            "fx_fee_czk": 15.91,
+            "fx_drift_czk": -0.65
           }
         },
         {
@@ -644,6 +686,27 @@
           }
         },
         {
+          "symbol": "ROST",
+          "entry_session": "2026-04-02",
+          "exit_session": "2026-05-13",
+          "entry_price": 217.6888,
+          "exit_price": 209.2107,
+          "stop_price": 209.3154,
+          "target_price": 260.3806,
+          "shares": 2,
+          "exit_reason": "STOP",
+          "r_multiple": -1.195,
+          "realized_pnl_czk": -388.83,
+          "fx_entry": 17.523168,
+          "fx_exit": 17.357377,
+          "costs": {
+            "commission_czk": 0.0,
+            "slippage_czk": -28.3,
+            "fx_fee_czk": 22.34,
+            "fx_drift_czk": -69.37
+          }
+        },
+        {
           "symbol": "INTC",
           "entry_session": "2026-05-11",
           "exit_session": "2026-05-15",
@@ -683,27 +746,6 @@
             "slippage_czk": 55.81,
             "fx_fee_czk": 16.28,
             "fx_drift_czk": -167.16
-          }
-        },
-        {
-          "symbol": "CSCO",
-          "entry_session": "2026-06-05",
-          "exit_session": "2026-06-05",
-          "entry_price": 127.7538,
-          "exit_price": 120.9712,
-          "stop_price": 121.0317,
-          "target_price": 165.0772,
-          "shares": 3,
-          "exit_reason": "STOP",
-          "r_multiple": -0.8935,
-          "realized_pnl_czk": -371.37,
-          "fx_entry": 17.299226,
-          "fx_exit": 17.299226,
-          "costs": {
-            "commission_czk": 0.0,
-            "slippage_czk": -63.61,
-            "fx_fee_czk": 19.36,
-            "fx_drift_czk": 0.0
           }
         },
         {
@@ -833,45 +875,45 @@
           }
         },
         {
-          "symbol": "VLO",
-          "entry_session": "2026-03-06",
-          "exit_session": "2026-07-13",
-          "entry_price": 225.0024,
-          "exit_price": 287.0233,
-          "stop_price": 211.4662,
-          "target_price": 287.1669,
-          "shares": 2,
-          "exit_reason": "TARGET",
-          "r_multiple": 3.7993,
-          "realized_pnl_czk": 1848.35,
-          "fx_entry": 17.673094,
-          "fx_exit": 17.120563,
+          "symbol": "CSCO",
+          "entry_session": "2026-05-15",
+          "exit_session": "2026-07-16",
+          "entry_price": 113.8169,
+          "exit_price": 107.7759,
+          "stop_price": 107.8298,
+          "target_price": 145.4508,
+          "shares": 4,
+          "exit_reason": "STOP",
+          "r_multiple": -1.1367,
+          "realized_pnl_czk": -539.42,
+          "fx_entry": 17.344412,
+          "fx_exit": 17.118487,
           "costs": {
             "commission_czk": 0.0,
-            "slippage_czk": -3.13,
-            "fx_fee_czk": 26.67,
-            "fx_drift_czk": -317.18
+            "slippage_czk": -55.5,
+            "fx_fee_czk": 22.91,
+            "fx_drift_czk": -97.4
           }
         },
         {
           "symbol": "ADI",
           "entry_session": "2026-04-21",
           "exit_session": "2026-07-29",
-          "entry_price": 380.9404,
-          "exit_price": 358.864,
-          "stop_price": 359.0435,
-          "target_price": 467.8692,
+          "entry_price": 379.7498,
+          "exit_price": 357.7345,
+          "stop_price": 357.9135,
+          "target_price": 466.4093,
           "shares": 1,
           "exit_reason": "STOP",
-          "r_multiple": -1.6021,
-          "realized_pnl_czk": -554.31,
+          "r_multiple": -1.6024,
+          "realized_pnl_czk": -552.71,
           "fx_entry": 17.485895,
           "fx_exit": 17.070398,
           "costs": {
             "commission_czk": 0.0,
-            "slippage_czk": 39.97,
-            "fx_fee_czk": 19.18,
-            "fx_drift_czk": -149.11
+            "slippage_czk": 39.95,
+            "fx_fee_czk": 19.12,
+            "fx_drift_czk": -148.64
           }
         },
         {
@@ -960,23 +1002,23 @@
         },
         {
           "symbol": "MPC",
-          "entry_session": "2026-07-14",
-          "exit_session": "2026-08-31",
-          "entry_price": 297.6287,
-          "exit_price": 372.547,
-          "stop_price": 277.9337,
-          "target_price": 372.7334,
+          "entry_session": "2026-07-17",
+          "exit_session": "2026-09-01",
+          "entry_price": 309.3446,
+          "exit_price": 380.7986,
+          "stop_price": 287.3924,
+          "target_price": 380.9891,
           "shares": 1,
           "exit_reason": "TARGET",
-          "r_multiple": 4.05,
-          "realized_pnl_czk": 1195.11,
-          "fx_entry": 17.119999,
-          "fx_exit": 16.93106,
+          "r_multiple": 3.8924,
+          "realized_pnl_czk": 1133.85,
+          "fx_entry": 17.1174,
+          "fx_exit": 16.929268,
           "costs": {
             "commission_czk": 0.0,
-            "slippage_czk": 45.25,
-            "fx_fee_czk": 17.1,
-            "fx_drift_czk": -70.39
+            "slippage_czk": 87.69,
+            "fx_fee_czk": 17.61,
+            "fx_drift_czk": -71.64
           }
         },
         {
@@ -1046,21 +1088,21 @@
           "symbol": "AIZ",
           "entry_session": "2026-07-02",
           "exit_session": "2026-09-24",
-          "entry_price": 272.9164,
-          "exit_price": 264.4005,
-          "stop_price": 264.5328,
-          "target_price": 313.7975,
+          "entry_price": 272.086,
+          "exit_price": 263.6008,
+          "stop_price": 263.7327,
+          "target_price": 312.8329,
           "shares": 1,
           "exit_reason": "STOP",
           "r_multiple": -1.6409,
-          "realized_pnl_czk": -251.92,
+          "realized_pnl_czk": -251.08,
           "fx_entry": 17.139687,
           "fx_exit": 16.790638,
           "costs": {
             "commission_czk": 0.0,
-            "slippage_czk": -7.61,
-            "fx_fee_czk": 13.68,
-            "fx_drift_czk": -92.29
+            "slippage_czk": -7.62,
+            "fx_fee_czk": 13.63,
+            "fx_drift_czk": -92.01
           }
         },
         {
@@ -1106,48 +1148,6 @@
           }
         },
         {
-          "symbol": "MPC",
-          "entry_session": "2026-09-01",
-          "exit_session": "2026-10-08",
-          "entry_price": 379.0194,
-          "exit_price": 461.1682,
-          "stop_price": 352.5247,
-          "target_price": 461.3989,
-          "shares": 1,
-          "exit_reason": "TARGET",
-          "r_multiple": 3.8422,
-          "realized_pnl_czk": 1287.61,
-          "fx_entry": 16.929268,
-          "fx_exit": 16.751674,
-          "costs": {
-            "commission_czk": 0.0,
-            "slippage_czk": 117.28,
-            "fx_fee_czk": 21.21,
-            "fx_drift_czk": -81.9
-          }
-        },
-        {
-          "symbol": "NVDA",
-          "entry_session": "2026-10-06",
-          "exit_session": "2026-10-12",
-          "entry_price": 241.7708,
-          "exit_price": 226.7609,
-          "stop_price": 226.8743,
-          "target_price": 291.3656,
-          "shares": 2,
-          "exit_reason": "STOP",
-          "r_multiple": -1.345,
-          "realized_pnl_czk": -528.45,
-          "fx_entry": 16.753098,
-          "fx_exit": 16.748743,
-          "costs": {
-            "commission_czk": 0.0,
-            "slippage_czk": 110.04,
-            "fx_fee_czk": 23.55,
-            "fx_drift_czk": -1.98
-          }
-        },
-        {
           "symbol": "BEN",
           "entry_session": "2026-06-18",
           "exit_session": "2026-10-13",
@@ -1166,6 +1166,27 @@
             "slippage_czk": 145.17,
             "fx_fee_czk": 22.93,
             "fx_drift_czk": -210.96
+          }
+        },
+        {
+          "symbol": "MPC",
+          "entry_session": "2026-09-02",
+          "exit_session": "2026-10-13",
+          "entry_price": 382.0809,
+          "exit_price": 470.3002,
+          "stop_price": 361.9343,
+          "target_price": 470.5355,
+          "shares": 1,
+          "exit_reason": "TARGET",
+          "r_multiple": 4.1508,
+          "realized_pnl_czk": 1387.36,
+          "fx_entry": 16.927066,
+          "fx_exit": 16.747579,
+          "costs": {
+            "commission_czk": 0.0,
+            "slippage_czk": 10.73,
+            "fx_fee_czk": 21.52,
+            "fx_drift_czk": -84.41
           }
         },
         {
@@ -1211,48 +1232,6 @@
           }
         },
         {
-          "symbol": "MPC",
-          "entry_session": "2026-10-09",
-          "exit_session": "2026-10-28",
-          "entry_price": 459.8598,
-          "exit_price": 432.4086,
-          "stop_price": 432.6249,
-          "target_price": 596.3329,
-          "shares": 1,
-          "exit_reason": "STOP",
-          "r_multiple": -1.0298,
-          "realized_pnl_czk": -513.45,
-          "fx_entry": 16.751061,
-          "fx_exit": 16.678822,
-          "costs": {
-            "commission_czk": 0.0,
-            "slippage_czk": -38.78,
-            "fx_fee_czk": 22.37,
-            "fx_drift_czk": -31.24
-          }
-        },
-        {
-          "symbol": "WAT",
-          "entry_session": "2026-10-29",
-          "exit_session": "2026-11-02",
-          "entry_price": 478.4591,
-          "exit_price": 452.1887,
-          "stop_price": 452.4149,
-          "target_price": 587.193,
-          "shares": 1,
-          "exit_reason": "STOP",
-          "r_multiple": -1.1631,
-          "realized_pnl_czk": -475.16,
-          "fx_entry": 16.671209,
-          "fx_exit": 16.640351,
-          "costs": {
-            "commission_czk": 0.0,
-            "slippage_czk": 29.42,
-            "fx_fee_czk": 23.25,
-            "fx_drift_czk": -13.95
-          }
-        },
-        {
           "symbol": "APA",
           "entry_session": "2026-10-14",
           "exit_session": "2026-11-04",
@@ -1275,23 +1254,23 @@
         },
         {
           "symbol": "COP",
-          "entry_session": "2026-10-15",
+          "entry_session": "2026-10-19",
           "exit_session": "2026-11-04",
-          "entry_price": 141.4207,
-          "exit_price": 135.3053,
-          "stop_price": 135.373,
-          "target_price": 168.5216,
+          "entry_price": 144.7723,
+          "exit_price": 139.3205,
+          "stop_price": 139.3902,
+          "target_price": 173.2692,
           "shares": 3,
           "exit_reason": "STOP",
-          "r_multiple": -1.2423,
-          "realized_pnl_czk": -376.12,
-          "fx_entry": 16.744287,
+          "r_multiple": -1.0985,
+          "realized_pnl_czk": -339.67,
+          "fx_entry": 16.732573,
           "fx_exit": 16.625677,
           "costs": {
             "commission_czk": 0.0,
-            "slippage_czk": 4.41,
-            "fx_fee_czk": 20.78,
-            "fx_drift_czk": -48.15
+            "slippage_czk": -35.56,
+            "fx_fee_czk": 21.32,
+            "fx_drift_czk": -44.68
           }
         },
         {
@@ -1381,15 +1360,15 @@
       ]
     },
     "conservative": {
-      "completed_trades": 64,
-      "winners": 17,
+      "completed_trades": 63,
+      "winners": 16,
       "losers": 47,
-      "win_rate_pct": 26.56,
-      "realized_pnl": 3914.72,
-      "marked_pnl": 6182.86,
-      "max_drawdown_pct": 11.01,
-      "expectancy": 0.1718,
-      "profit_factor": 1.1732,
+      "win_rate_pct": 25.4,
+      "realized_pnl": 1875.01,
+      "marked_pnl": 3815.54,
+      "max_drawdown_pct": 11.9,
+      "expectancy": 0.098,
+      "profit_factor": 1.0821,
       "open_positions": 8,
       "trades": [
         {
@@ -1482,7 +1461,7 @@
           "exit_session": "2026-01-28",
           "entry_price": 177.3271,
           "exit_price": 265.265,
-          "stop_price": 162.9366,
+          "stop_price": 162.9365,
           "target_price": 265.5305,
           "shares": 1,
           "exit_reason": "TARGET",
@@ -1525,7 +1504,7 @@
           "entry_price": 280.3801,
           "exit_price": 262.4022,
           "stop_price": 262.6649,
-          "target_price": 352.068,
+          "target_price": 352.0681,
           "shares": 1,
           "exit_reason": "STOP",
           "r_multiple": -1.3374,
@@ -1709,44 +1688,44 @@
         },
         {
           "symbol": "IVZ",
-          "entry_session": "2025-12-08",
-          "exit_session": "2026-03-05",
-          "entry_price": 25.3753,
-          "exit_price": 23.9432,
-          "stop_price": 23.9672,
-          "target_price": 32.1777,
+          "entry_session": "2025-12-10",
+          "exit_session": "2026-03-03",
+          "entry_price": 25.7457,
+          "exit_price": 24.2122,
+          "stop_price": 24.2364,
+          "target_price": 32.5062,
           "shares": 17,
           "exit_reason": "STOP",
-          "r_multiple": -1.3364,
-          "realized_pnl_czk": -611.94,
-          "fx_entry": 18.042825,
-          "fx_exit": 17.673817,
+          "r_multiple": -1.3959,
+          "realized_pnl_czk": -643.7,
+          "fx_entry": 18.040721,
+          "fx_exit": 17.674806,
           "costs": {
             "commission_czk": 0.0,
-            "slippage_czk": -18.76,
-            "fx_fee_czk": 22.47,
-            "fx_drift_czk": -150.2
+            "slippage_czk": 9.04,
+            "fx_fee_czk": 22.76,
+            "fx_drift_czk": -150.61
           }
         },
         {
           "symbol": "ADI",
           "entry_session": "2026-02-19",
           "exit_session": "2026-03-05",
-          "entry_price": 342.8925,
-          "exit_price": 323.79,
-          "stop_price": 324.1141,
-          "target_price": 429.5264,
+          "entry_price": 341.8215,
+          "exit_price": 322.768,
+          "stop_price": 323.0911,
+          "target_price": 428.1901,
           "shares": 1,
           "exit_reason": "STOP",
-          "r_multiple": -1.0715,
-          "realized_pnl_czk": -363.44,
+          "r_multiple": -1.0719,
+          "realized_pnl_czk": -362.49,
           "fx_entry": 17.697541,
           "fx_exit": 17.673817,
           "costs": {
             "commission_czk": 0.0,
-            "slippage_czk": -1.13,
-            "fx_fee_czk": 17.69,
-            "fx_drift_czk": -7.68
+            "slippage_czk": -0.99,
+            "fx_fee_czk": 17.63,
+            "fx_drift_czk": -7.66
           }
         },
         {
@@ -1813,6 +1792,27 @@
           }
         },
         {
+          "symbol": "TGT",
+          "entry_session": "2026-03-04",
+          "exit_session": "2026-03-19",
+          "entry_price": 122.4423,
+          "exit_price": 110.7345,
+          "stop_price": 110.8453,
+          "target_price": 149.591,
+          "shares": 3,
+          "exit_reason": "STOP",
+          "r_multiple": -1.7549,
+          "realized_pnl_czk": -655.53,
+          "fx_entry": 17.674363,
+          "fx_exit": 17.625535,
+          "costs": {
+            "commission_czk": 0.0,
+            "slippage_czk": 247.24,
+            "fx_fee_czk": 18.52,
+            "fx_drift_czk": -16.22
+          }
+        },
+        {
           "symbol": "APA",
           "entry_session": "2026-03-02",
           "exit_session": "2026-03-24",
@@ -1876,6 +1876,27 @@
           }
         },
         {
+          "symbol": "PFE",
+          "entry_session": "2026-04-01",
+          "exit_session": "2026-04-07",
+          "entry_price": 26.987,
+          "exit_price": 25.5266,
+          "stop_price": 25.5522,
+          "target_price": 32.1399,
+          "shares": 17,
+          "exit_reason": "STOP",
+          "r_multiple": -1.318,
+          "realized_pnl_czk": -470.44,
+          "fx_entry": 17.529005,
+          "fx_exit": 17.501755,
+          "costs": {
+            "commission_czk": 0.0,
+            "slippage_czk": 78.21,
+            "fx_fee_czk": 23.46,
+            "fx_drift_czk": -11.83
+          }
+        },
+        {
           "symbol": "HAL",
           "entry_session": "2026-03-26",
           "exit_session": "2026-04-08",
@@ -1898,23 +1919,23 @@
         },
         {
           "symbol": "FFIV",
-          "entry_session": "2026-04-07",
-          "exit_session": "2026-04-10",
-          "entry_price": 307.4872,
-          "exit_price": 289.4537,
-          "stop_price": 289.7434,
-          "target_price": 388.5047,
+          "entry_session": "2026-04-08",
+          "exit_session": "2026-04-09",
+          "entry_price": 314.8245,
+          "exit_price": 291.2965,
+          "stop_price": 291.5881,
+          "target_price": 388.2883,
           "shares": 1,
           "exit_reason": "STOP",
-          "r_multiple": -1.0604,
-          "realized_pnl_czk": -333.25,
-          "fx_entry": 17.501755,
-          "fx_exit": 17.494989,
+          "r_multiple": -1.392,
+          "realized_pnl_czk": -428.28,
+          "fx_entry": 17.499038,
+          "fx_exit": 17.496796,
           "costs": {
             "commission_czk": 0.0,
-            "slippage_czk": 1.34,
-            "fx_fee_czk": 15.67,
-            "fx_drift_czk": -1.96
+            "slippage_czk": 104.05,
+            "fx_fee_czk": 15.91,
+            "fx_drift_czk": -0.65
           }
         },
         {
@@ -2002,6 +2023,27 @@
           }
         },
         {
+          "symbol": "ROST",
+          "entry_session": "2026-04-02",
+          "exit_session": "2026-05-13",
+          "entry_price": 217.7976,
+          "exit_price": 209.1061,
+          "stop_price": 209.3154,
+          "target_price": 260.3806,
+          "shares": 2,
+          "exit_reason": "STOP",
+          "r_multiple": -1.2179,
+          "realized_pnl_czk": -396.28,
+          "fx_entry": 17.523168,
+          "fx_exit": 17.357377,
+          "costs": {
+            "commission_czk": 0.0,
+            "slippage_czk": -20.86,
+            "fx_fee_czk": 22.34,
+            "fx_drift_czk": -69.34
+          }
+        },
+        {
           "symbol": "INTC",
           "entry_session": "2026-05-11",
           "exit_session": "2026-05-15",
@@ -2041,27 +2083,6 @@
             "slippage_czk": 61.24,
             "fx_fee_czk": 16.28,
             "fx_drift_czk": -167.08
-          }
-        },
-        {
-          "symbol": "CSCO",
-          "entry_session": "2026-06-05",
-          "exit_session": "2026-06-05",
-          "entry_price": 127.8177,
-          "exit_price": 120.9107,
-          "stop_price": 121.0317,
-          "target_price": 165.0772,
-          "shares": 3,
-          "exit_reason": "STOP",
-          "r_multiple": -0.9091,
-          "realized_pnl_czk": -377.82,
-          "fx_entry": 17.299226,
-          "fx_exit": 17.299226,
-          "costs": {
-            "commission_czk": 0.0,
-            "slippage_czk": -57.15,
-            "fx_fee_czk": 19.36,
-            "fx_drift_czk": 0.0
           }
         },
         {
@@ -2191,45 +2212,45 @@
           }
         },
         {
-          "symbol": "VLO",
-          "entry_session": "2026-03-06",
-          "exit_session": "2026-07-13",
-          "entry_price": 225.1149,
-          "exit_price": 286.8797,
-          "stop_price": 211.4662,
-          "target_price": 287.1669,
-          "shares": 2,
-          "exit_reason": "TARGET",
-          "r_multiple": 3.781,
-          "realized_pnl_czk": 1839.46,
-          "fx_entry": 17.673094,
-          "fx_exit": 17.120563,
+          "symbol": "CSCO",
+          "entry_session": "2026-05-15",
+          "exit_session": "2026-07-16",
+          "entry_price": 113.8738,
+          "exit_price": 107.722,
+          "stop_price": 107.8298,
+          "target_price": 145.4508,
+          "shares": 4,
+          "exit_reason": "STOP",
+          "r_multiple": -1.1528,
+          "realized_pnl_czk": -547.06,
+          "fx_entry": 17.344412,
+          "fx_exit": 17.118487,
           "costs": {
             "commission_czk": 0.0,
-            "slippage_czk": 5.76,
-            "fx_fee_czk": 26.67,
-            "fx_drift_czk": -317.02
+            "slippage_czk": -47.86,
+            "fx_fee_czk": 22.91,
+            "fx_drift_czk": -97.35
           }
         },
         {
           "symbol": "ADI",
           "entry_session": "2026-04-21",
           "exit_session": "2026-07-29",
-          "entry_price": 381.1307,
-          "exit_price": 358.6845,
-          "stop_price": 359.0435,
-          "target_price": 467.8692,
+          "entry_price": 379.9396,
+          "exit_price": 357.5556,
+          "stop_price": 357.9135,
+          "target_price": 466.4093,
           "shares": 1,
           "exit_reason": "STOP",
-          "r_multiple": -1.6206,
-          "realized_pnl_czk": -560.71,
+          "r_multiple": -1.6208,
+          "realized_pnl_czk": -559.09,
           "fx_entry": 17.485895,
           "fx_exit": 17.070398,
           "costs": {
             "commission_czk": 0.0,
-            "slippage_czk": 46.36,
-            "fx_fee_czk": 19.18,
-            "fx_drift_czk": -149.03
+            "slippage_czk": 46.32,
+            "fx_fee_czk": 19.12,
+            "fx_drift_czk": -148.56
           }
         },
         {
@@ -2318,23 +2339,23 @@
         },
         {
           "symbol": "MPC",
-          "entry_session": "2026-07-14",
-          "exit_session": "2026-08-31",
-          "entry_price": 297.7775,
-          "exit_price": 372.3607,
-          "stop_price": 277.9337,
-          "target_price": 372.7334,
+          "entry_session": "2026-07-17",
+          "exit_session": "2026-09-01",
+          "entry_price": 309.4992,
+          "exit_price": 380.6081,
+          "stop_price": 287.3924,
+          "target_price": 380.9891,
           "shares": 1,
           "exit_reason": "TARGET",
-          "r_multiple": 4.0307,
-          "realized_pnl_czk": 1189.41,
-          "fx_entry": 17.119999,
-          "fx_exit": 16.93106,
+          "r_multiple": 3.8723,
+          "realized_pnl_czk": 1127.98,
+          "fx_entry": 17.1174,
+          "fx_exit": 16.929268,
           "costs": {
             "commission_czk": 0.0,
-            "slippage_czk": 50.95,
-            "fx_fee_czk": 17.1,
-            "fx_drift_czk": -70.35
+            "slippage_czk": 93.56,
+            "fx_fee_czk": 17.61,
+            "fx_drift_czk": -71.6
           }
         },
         {
@@ -2404,21 +2425,21 @@
           "symbol": "AIZ",
           "entry_session": "2026-07-02",
           "exit_session": "2026-09-24",
-          "entry_price": 273.0528,
-          "exit_price": 264.2683,
-          "stop_price": 264.5328,
-          "target_price": 313.7975,
+          "entry_price": 272.2219,
+          "exit_price": 263.469,
+          "stop_price": 263.7327,
+          "target_price": 312.8329,
           "shares": 1,
           "exit_reason": "STOP",
           "r_multiple": -1.6706,
-          "realized_pnl_czk": -256.48,
+          "realized_pnl_czk": -255.62,
           "fx_entry": 17.139687,
           "fx_exit": 16.790638,
           "costs": {
             "commission_czk": 0.0,
-            "slippage_czk": -3.05,
-            "fx_fee_czk": 13.68,
-            "fx_drift_czk": -92.24
+            "slippage_czk": -3.08,
+            "fx_fee_czk": 13.63,
+            "fx_drift_czk": -91.96
           }
         },
         {
@@ -2464,48 +2485,6 @@
           }
         },
         {
-          "symbol": "MPC",
-          "entry_session": "2026-09-01",
-          "exit_session": "2026-10-08",
-          "entry_price": 379.2088,
-          "exit_price": 460.9375,
-          "stop_price": 352.5247,
-          "target_price": 461.3989,
-          "shares": 1,
-          "exit_reason": "TARGET",
-          "r_multiple": 3.8211,
-          "realized_pnl_czk": 1280.54,
-          "fx_entry": 16.929268,
-          "fx_exit": 16.751674,
-          "costs": {
-            "commission_czk": 0.0,
-            "slippage_czk": 124.35,
-            "fx_fee_czk": 21.21,
-            "fx_drift_czk": -81.86
-          }
-        },
-        {
-          "symbol": "NVDA",
-          "entry_session": "2026-10-06",
-          "exit_session": "2026-10-12",
-          "entry_price": 241.8916,
-          "exit_price": 226.6474,
-          "stop_price": 226.8743,
-          "target_price": 291.3656,
-          "shares": 2,
-          "exit_reason": "STOP",
-          "r_multiple": -1.365,
-          "realized_pnl_czk": -536.3,
-          "fx_entry": 16.753098,
-          "fx_exit": 16.748743,
-          "costs": {
-            "commission_czk": 0.0,
-            "slippage_czk": 117.89,
-            "fx_fee_czk": 23.55,
-            "fx_drift_czk": -1.97
-          }
-        },
-        {
           "symbol": "BEN",
           "entry_session": "2026-06-18",
           "exit_session": "2026-10-13",
@@ -2524,6 +2503,27 @@
             "slippage_czk": 152.81,
             "fx_fee_czk": 22.93,
             "fx_drift_czk": -210.85
+          }
+        },
+        {
+          "symbol": "MPC",
+          "entry_session": "2026-09-02",
+          "exit_session": "2026-10-13",
+          "entry_price": 382.2719,
+          "exit_price": 470.065,
+          "stop_price": 361.9343,
+          "target_price": 470.5355,
+          "shares": 1,
+          "exit_reason": "TARGET",
+          "r_multiple": 4.1294,
+          "realized_pnl_czk": 1380.19,
+          "fx_entry": 16.927066,
+          "fx_exit": 16.747579,
+          "costs": {
+            "commission_czk": 0.0,
+            "slippage_czk": 17.9,
+            "fx_fee_czk": 21.51,
+            "fx_drift_czk": -84.37
           }
         },
         {
@@ -2569,48 +2569,6 @@
           }
         },
         {
-          "symbol": "MPC",
-          "entry_session": "2026-10-09",
-          "exit_session": "2026-10-28",
-          "entry_price": 460.0896,
-          "exit_price": 432.1923,
-          "stop_price": 432.6249,
-          "target_price": 596.3329,
-          "shares": 1,
-          "exit_reason": "STOP",
-          "r_multiple": -1.0447,
-          "realized_pnl_czk": -520.9,
-          "fx_entry": 16.751061,
-          "fx_exit": 16.678822,
-          "costs": {
-            "commission_czk": 0.0,
-            "slippage_czk": -31.32,
-            "fx_fee_czk": 22.37,
-            "fx_drift_czk": -31.22
-          }
-        },
-        {
-          "symbol": "WAT",
-          "entry_session": "2026-10-29",
-          "exit_session": "2026-11-02",
-          "entry_price": 478.6982,
-          "exit_price": 451.9625,
-          "stop_price": 452.4149,
-          "target_price": 587.193,
-          "shares": 1,
-          "exit_reason": "STOP",
-          "r_multiple": -1.1821,
-          "realized_pnl_czk": -482.92,
-          "fx_entry": 16.671209,
-          "fx_exit": 16.640351,
-          "costs": {
-            "commission_czk": 0.0,
-            "slippage_czk": 37.17,
-            "fx_fee_czk": 23.25,
-            "fx_drift_czk": -13.95
-          }
-        },
-        {
           "symbol": "APA",
           "entry_session": "2026-10-14",
           "exit_session": "2026-11-04",
@@ -2633,23 +2591,23 @@
         },
         {
           "symbol": "COP",
-          "entry_session": "2026-10-15",
+          "entry_session": "2026-10-19",
           "exit_session": "2026-11-04",
-          "entry_price": 141.4913,
-          "exit_price": 135.2376,
-          "stop_price": 135.373,
-          "target_price": 168.5216,
+          "entry_price": 144.8447,
+          "exit_price": 139.2508,
+          "stop_price": 139.3902,
+          "target_price": 173.2692,
           "shares": 3,
           "exit_reason": "STOP",
-          "r_multiple": -1.2652,
-          "realized_pnl_czk": -383.04,
-          "fx_entry": 16.744287,
+          "r_multiple": -1.1215,
+          "realized_pnl_czk": -346.78,
+          "fx_entry": 16.732573,
           "fx_exit": 16.625677,
           "costs": {
             "commission_czk": 0.0,
-            "slippage_czk": 11.34,
-            "fx_fee_czk": 20.78,
-            "fx_drift_czk": -48.12
+            "slippage_czk": -28.45,
+            "fx_fee_czk": 21.32,
+            "fx_drift_czk": -44.66
           }
         },
         {
@@ -2739,15 +2697,15 @@
       ]
     },
     "severe": {
-      "completed_trades": 64,
-      "winners": 17,
+      "completed_trades": 63,
+      "winners": 16,
       "losers": 47,
-      "win_rate_pct": 26.56,
-      "realized_pnl": 3105.65,
-      "marked_pnl": 5326.54,
-      "max_drawdown_pct": 11.61,
-      "expectancy": 0.1371,
-      "profit_factor": 1.134,
+      "win_rate_pct": 25.4,
+      "realized_pnl": 1083.42,
+      "marked_pnl": 2977.02,
+      "max_drawdown_pct": 12.44,
+      "expectancy": 0.063,
+      "profit_factor": 1.0463,
       "open_positions": 8,
       "trades": [
         {
@@ -2840,11 +2798,11 @@
           "exit_session": "2026-01-28",
           "entry_price": 177.5043,
           "exit_price": 264.9994,
-          "stop_price": 162.9366,
+          "stop_price": 162.9365,
           "target_price": 265.5305,
           "shares": 1,
           "exit_reason": "TARGET",
-          "r_multiple": 4.5008,
+          "r_multiple": 4.5007,
           "realized_pnl_czk": 1514.46,
           "fx_entry": 18.039131,
           "fx_exit": 17.842993,
@@ -2883,7 +2841,7 @@
           "entry_price": 280.6602,
           "exit_price": 262.1396,
           "stop_price": 262.6649,
-          "target_price": 352.068,
+          "target_price": 352.0681,
           "shares": 1,
           "exit_reason": "STOP",
           "r_multiple": -1.3706,
@@ -3067,44 +3025,44 @@
         },
         {
           "symbol": "IVZ",
-          "entry_session": "2025-12-08",
-          "exit_session": "2026-03-05",
-          "entry_price": 25.4007,
-          "exit_price": 23.9193,
-          "stop_price": 23.9672,
-          "target_price": 32.1777,
+          "entry_session": "2025-12-10",
+          "exit_session": "2026-03-03",
+          "entry_price": 25.7714,
+          "exit_price": 24.1879,
+          "stop_price": 24.2364,
+          "target_price": 32.5062,
           "shares": 17,
           "exit_reason": "STOP",
-          "r_multiple": -1.3692,
-          "realized_pnl_czk": -626.91,
-          "fx_entry": 18.042825,
-          "fx_exit": 17.673817,
+          "r_multiple": -1.4288,
+          "realized_pnl_czk": -658.87,
+          "fx_entry": 18.040721,
+          "fx_exit": 17.674806,
           "costs": {
             "commission_czk": 0.0,
-            "slippage_czk": -3.79,
-            "fx_fee_czk": 22.47,
-            "fx_drift_czk": -150.05
+            "slippage_czk": 24.21,
+            "fx_fee_czk": 22.76,
+            "fx_drift_czk": -150.46
           }
         },
         {
           "symbol": "ADI",
           "entry_session": "2026-02-19",
           "exit_session": "2026-03-05",
-          "entry_price": 343.2351,
-          "exit_price": 323.4659,
-          "stop_price": 324.1141,
-          "target_price": 429.5264,
+          "entry_price": 342.163,
+          "exit_price": 322.4449,
+          "stop_price": 323.0911,
+          "target_price": 428.1901,
           "shares": 1,
           "exit_reason": "STOP",
-          "r_multiple": -1.1062,
-          "realized_pnl_czk": -375.23,
+          "r_multiple": -1.1066,
+          "realized_pnl_czk": -374.24,
           "fx_entry": 17.697541,
           "fx_exit": 17.673817,
           "costs": {
             "commission_czk": 0.0,
-            "slippage_czk": 10.66,
-            "fx_fee_czk": 17.69,
-            "fx_drift_czk": -7.67
+            "slippage_czk": 10.76,
+            "fx_fee_czk": 17.63,
+            "fx_drift_czk": -7.65
           }
         },
         {
@@ -3171,6 +3129,27 @@
           }
         },
         {
+          "symbol": "TGT",
+          "entry_session": "2026-03-04",
+          "exit_session": "2026-03-19",
+          "entry_price": 122.5646,
+          "exit_price": 110.6236,
+          "stop_price": 110.8453,
+          "target_price": 149.591,
+          "shares": 3,
+          "exit_reason": "STOP",
+          "r_multiple": -1.788,
+          "realized_pnl_czk": -667.88,
+          "fx_entry": 17.674363,
+          "fx_exit": 17.625535,
+          "costs": {
+            "commission_czk": 0.0,
+            "slippage_czk": 259.59,
+            "fx_fee_czk": 18.52,
+            "fx_drift_czk": -16.2
+          }
+        },
+        {
           "symbol": "APA",
           "entry_session": "2026-03-02",
           "exit_session": "2026-03-24",
@@ -3234,6 +3213,27 @@
           }
         },
         {
+          "symbol": "PFE",
+          "entry_session": "2026-04-01",
+          "exit_session": "2026-04-07",
+          "entry_price": 27.0139,
+          "exit_price": 25.5011,
+          "stop_price": 25.5522,
+          "target_price": 32.1399,
+          "shares": 17,
+          "exit_reason": "STOP",
+          "r_multiple": -1.3618,
+          "realized_pnl_czk": -486.08,
+          "fx_entry": 17.529005,
+          "fx_exit": 17.501755,
+          "costs": {
+            "commission_czk": 0.0,
+            "slippage_czk": 93.85,
+            "fx_fee_czk": 23.46,
+            "fx_drift_czk": -11.81
+          }
+        },
+        {
           "symbol": "HAL",
           "entry_session": "2026-03-26",
           "exit_session": "2026-04-08",
@@ -3256,23 +3256,23 @@
         },
         {
           "symbol": "FFIV",
-          "entry_session": "2026-04-07",
-          "exit_session": "2026-04-10",
-          "entry_price": 307.7944,
-          "exit_price": 289.1639,
-          "stop_price": 289.7434,
-          "target_price": 388.5047,
+          "entry_session": "2026-04-08",
+          "exit_session": "2026-04-09",
+          "entry_price": 315.139,
+          "exit_price": 291.0049,
+          "stop_price": 291.5881,
+          "target_price": 388.2883,
           "shares": 1,
           "exit_reason": "STOP",
-          "r_multiple": -1.0936,
-          "realized_pnl_czk": -343.69,
-          "fx_entry": 17.501755,
-          "fx_exit": 17.494989,
+          "r_multiple": -1.4265,
+          "realized_pnl_czk": -438.89,
+          "fx_entry": 17.499038,
+          "fx_exit": 17.496796,
           "costs": {
             "commission_czk": 0.0,
-            "slippage_czk": 11.79,
-            "fx_fee_czk": 15.67,
-            "fx_drift_czk": -1.96
+            "slippage_czk": 114.66,
+            "fx_fee_czk": 15.91,
+            "fx_drift_czk": -0.65
           }
         },
         {
@@ -3360,6 +3360,27 @@
           }
         },
         {
+          "symbol": "ROST",
+          "entry_session": "2026-04-02",
+          "exit_session": "2026-05-13",
+          "entry_price": 218.0152,
+          "exit_price": 208.8968,
+          "stop_price": 209.3154,
+          "target_price": 260.3806,
+          "shares": 2,
+          "exit_reason": "STOP",
+          "r_multiple": -1.2636,
+          "realized_pnl_czk": -411.17,
+          "fx_entry": 17.523168,
+          "fx_exit": 17.357377,
+          "costs": {
+            "commission_czk": 0.0,
+            "slippage_czk": -5.96,
+            "fx_fee_czk": 22.34,
+            "fx_drift_czk": -69.27
+          }
+        },
+        {
           "symbol": "INTC",
           "entry_session": "2026-05-11",
           "exit_session": "2026-05-15",
@@ -3399,27 +3420,6 @@
             "slippage_czk": 72.09,
             "fx_fee_czk": 16.28,
             "fx_drift_czk": -166.91
-          }
-        },
-        {
-          "symbol": "CSCO",
-          "entry_session": "2026-06-05",
-          "exit_session": "2026-06-05",
-          "entry_price": 127.9454,
-          "exit_price": 120.7896,
-          "stop_price": 121.0317,
-          "target_price": 165.0772,
-          "shares": 3,
-          "exit_reason": "STOP",
-          "r_multiple": -0.9401,
-          "realized_pnl_czk": -390.73,
-          "fx_entry": 17.299226,
-          "fx_exit": 17.299226,
-          "costs": {
-            "commission_czk": 0.0,
-            "slippage_czk": -44.25,
-            "fx_fee_czk": 19.36,
-            "fx_drift_czk": 0.0
           }
         },
         {
@@ -3549,45 +3549,45 @@
           }
         },
         {
-          "symbol": "VLO",
-          "entry_session": "2026-03-06",
-          "exit_session": "2026-07-13",
-          "entry_price": 225.3398,
-          "exit_price": 286.5926,
-          "stop_price": 211.4662,
-          "target_price": 287.1669,
-          "shares": 2,
-          "exit_reason": "TARGET",
-          "r_multiple": 3.7445,
-          "realized_pnl_czk": 1821.68,
-          "fx_entry": 17.673094,
-          "fx_exit": 17.120563,
+          "symbol": "CSCO",
+          "entry_session": "2026-05-15",
+          "exit_session": "2026-07-16",
+          "entry_price": 113.9875,
+          "exit_price": 107.6141,
+          "stop_price": 107.8298,
+          "target_price": 145.4508,
+          "shares": 4,
+          "exit_reason": "STOP",
+          "r_multiple": -1.185,
+          "realized_pnl_czk": -562.34,
+          "fx_entry": 17.344412,
+          "fx_exit": 17.118487,
           "costs": {
             "commission_czk": 0.0,
-            "slippage_czk": 23.55,
-            "fx_fee_czk": 26.67,
-            "fx_drift_czk": -316.7
+            "slippage_czk": -32.58,
+            "fx_fee_czk": 22.92,
+            "fx_drift_czk": -97.25
           }
         },
         {
           "symbol": "ADI",
           "entry_session": "2026-04-21",
           "exit_session": "2026-07-29",
-          "entry_price": 381.5115,
-          "exit_price": 358.3254,
-          "stop_price": 359.0435,
-          "target_price": 467.8692,
+          "entry_price": 380.3191,
+          "exit_price": 357.1977,
+          "stop_price": 357.9135,
+          "target_price": 466.4093,
           "shares": 1,
           "exit_reason": "STOP",
-          "r_multiple": -1.6576,
-          "realized_pnl_czk": -573.49,
+          "r_multiple": -1.6578,
+          "realized_pnl_czk": -571.84,
           "fx_entry": 17.485895,
           "fx_exit": 17.070398,
           "costs": {
             "commission_czk": 0.0,
-            "slippage_czk": 59.15,
-            "fx_fee_czk": 19.18,
-            "fx_drift_czk": -148.88
+            "slippage_czk": 59.07,
+            "fx_fee_czk": 19.12,
+            "fx_drift_czk": -148.41
           }
         },
         {
@@ -3676,23 +3676,23 @@
         },
         {
           "symbol": "MPC",
-          "entry_session": "2026-07-14",
-          "exit_session": "2026-08-31",
-          "entry_price": 298.075,
-          "exit_price": 371.9879,
-          "stop_price": 277.9337,
-          "target_price": 372.7334,
+          "entry_session": "2026-07-17",
+          "exit_session": "2026-09-01",
+          "entry_price": 309.8084,
+          "exit_price": 380.2271,
+          "stop_price": 287.3924,
+          "target_price": 380.9891,
           "shares": 1,
           "exit_reason": "TARGET",
-          "r_multiple": 3.9921,
-          "realized_pnl_czk": 1178.01,
-          "fx_entry": 17.119999,
-          "fx_exit": 16.93106,
+          "r_multiple": 3.832,
+          "realized_pnl_czk": 1116.24,
+          "fx_entry": 17.1174,
+          "fx_exit": 16.929268,
           "costs": {
             "commission_czk": 0.0,
-            "slippage_czk": 62.35,
-            "fx_fee_czk": 17.1,
-            "fx_drift_czk": -70.28
+            "slippage_czk": 105.31,
+            "fx_fee_czk": 17.61,
+            "fx_drift_czk": -71.53
           }
         },
         {
@@ -3762,21 +3762,21 @@
           "symbol": "AIZ",
           "entry_session": "2026-07-02",
           "exit_session": "2026-09-24",
-          "entry_price": 273.3256,
-          "exit_price": 264.0037,
-          "stop_price": 264.5328,
-          "target_price": 313.7975,
+          "entry_price": 272.4939,
+          "exit_price": 263.2052,
+          "stop_price": 263.7327,
+          "target_price": 312.8329,
           "shares": 1,
           "exit_reason": "STOP",
           "r_multiple": -1.73,
-          "realized_pnl_czk": -265.6,
+          "realized_pnl_czk": -264.71,
           "fx_entry": 17.139687,
           "fx_exit": 16.790638,
           "costs": {
             "commission_czk": 0.0,
-            "slippage_czk": 6.06,
-            "fx_fee_czk": 13.68,
-            "fx_drift_czk": -92.15
+            "slippage_czk": 6.01,
+            "fx_fee_czk": 13.63,
+            "fx_drift_czk": -91.87
           }
         },
         {
@@ -3822,48 +3822,6 @@
           }
         },
         {
-          "symbol": "MPC",
-          "entry_session": "2026-09-01",
-          "exit_session": "2026-10-08",
-          "entry_price": 379.5877,
-          "exit_price": 460.4761,
-          "stop_price": 352.5247,
-          "target_price": 461.3989,
-          "shares": 1,
-          "exit_reason": "TARGET",
-          "r_multiple": 3.7789,
-          "realized_pnl_czk": 1266.39,
-          "fx_entry": 16.929268,
-          "fx_exit": 16.751674,
-          "costs": {
-            "commission_czk": 0.0,
-            "slippage_czk": 138.49,
-            "fx_fee_czk": 21.21,
-            "fx_drift_czk": -81.78
-          }
-        },
-        {
-          "symbol": "NVDA",
-          "entry_session": "2026-10-06",
-          "exit_session": "2026-10-12",
-          "entry_price": 242.1333,
-          "exit_price": 226.4206,
-          "stop_price": 226.8743,
-          "target_price": 291.3656,
-          "shares": 2,
-          "exit_reason": "STOP",
-          "r_multiple": -1.405,
-          "realized_pnl_czk": -551.99,
-          "fx_entry": 16.753098,
-          "fx_exit": 16.748743,
-          "costs": {
-            "commission_czk": 0.0,
-            "slippage_czk": 133.59,
-            "fx_fee_czk": 23.55,
-            "fx_drift_czk": -1.97
-          }
-        },
-        {
           "symbol": "BEN",
           "entry_session": "2026-06-18",
           "exit_session": "2026-10-13",
@@ -3882,6 +3840,27 @@
             "slippage_czk": 168.09,
             "fx_fee_czk": 22.93,
             "fx_drift_czk": -210.64
+          }
+        },
+        {
+          "symbol": "MPC",
+          "entry_session": "2026-09-02",
+          "exit_session": "2026-10-13",
+          "entry_price": 382.6538,
+          "exit_price": 469.5944,
+          "stop_price": 361.9343,
+          "target_price": 470.5355,
+          "shares": 1,
+          "exit_reason": "TARGET",
+          "r_multiple": 4.0865,
+          "realized_pnl_czk": 1365.85,
+          "fx_entry": 16.927066,
+          "fx_exit": 16.747579,
+          "costs": {
+            "commission_czk": 0.0,
+            "slippage_czk": 32.24,
+            "fx_fee_czk": 21.51,
+            "fx_drift_czk": -84.29
           }
         },
         {
@@ -3927,48 +3906,6 @@
           }
         },
         {
-          "symbol": "MPC",
-          "entry_session": "2026-10-09",
-          "exit_session": "2026-10-28",
-          "entry_price": 460.5493,
-          "exit_price": 431.7597,
-          "stop_price": 432.6249,
-          "target_price": 596.3329,
-          "shares": 1,
-          "exit_reason": "STOP",
-          "r_multiple": -1.0747,
-          "realized_pnl_czk": -535.82,
-          "fx_entry": 16.751061,
-          "fx_exit": 16.678822,
-          "costs": {
-            "commission_czk": 0.0,
-            "slippage_czk": -16.4,
-            "fx_fee_czk": 22.37,
-            "fx_drift_czk": -31.19
-          }
-        },
-        {
-          "symbol": "WAT",
-          "entry_session": "2026-10-29",
-          "exit_session": "2026-11-02",
-          "entry_price": 479.1764,
-          "exit_price": 451.5101,
-          "stop_price": 452.4149,
-          "target_price": 587.193,
-          "shares": 1,
-          "exit_reason": "STOP",
-          "r_multiple": -1.22,
-          "realized_pnl_czk": -498.42,
-          "fx_entry": 16.671209,
-          "fx_exit": 16.640351,
-          "costs": {
-            "commission_czk": 0.0,
-            "slippage_czk": 52.67,
-            "fx_fee_czk": 23.25,
-            "fx_drift_czk": -13.93
-          }
-        },
-        {
           "symbol": "APA",
           "entry_session": "2026-10-14",
           "exit_session": "2026-11-04",
@@ -3991,23 +3928,23 @@
         },
         {
           "symbol": "COP",
-          "entry_session": "2026-10-15",
+          "entry_session": "2026-10-19",
           "exit_session": "2026-11-04",
-          "entry_price": 141.6327,
-          "exit_price": 135.1023,
-          "stop_price": 135.373,
-          "target_price": 168.5216,
+          "entry_price": 144.9894,
+          "exit_price": 139.1114,
+          "stop_price": 139.3902,
+          "target_price": 173.2692,
           "shares": 3,
           "exit_reason": "STOP",
-          "r_multiple": -1.311,
-          "realized_pnl_czk": -396.9,
-          "fx_entry": 16.744287,
+          "r_multiple": -1.1675,
+          "realized_pnl_czk": -361.0,
+          "fx_entry": 16.732573,
           "fx_exit": 16.625677,
           "costs": {
             "commission_czk": 0.0,
-            "slippage_czk": 25.19,
-            "fx_fee_czk": 20.78,
-            "fx_drift_czk": -48.07
+            "slippage_czk": -14.24,
+            "fx_fee_czk": 21.32,
+            "fx_drift_czk": -44.61
           }
         },
         {
