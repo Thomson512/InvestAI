@@ -1,0 +1,370 @@
+{
+  "outcome": "ORDER_SUBMITTED:59350113633",
+  "session_date": "2026-12-10",
+  "generated_at": "2026-12-10T15:02:27Z",
+  "official": true,
+  "extra_summary": [],
+  "plan": {
+    "symbol": "ICE",
+    "quantity": 1.0,
+    "entry_usd": 182.61,
+    "stop_price": 177.2256,
+    "target_price": 206.83980000000014,
+    "fx_usdczk": 22.546,
+    "spread_bps": 17.539051795013517
+  },
+  "fence_key": "2026-12-10:ICE:673ad8b9e4541815f6d8141f4b89136ba864d5cb82aa2ad4b7c43650484a79c7",
+  "stop_order_id": "59350113696",
+  "param_hash": "673ad8b9e4541815f6d8141f4b89136ba864d5cb82aa2ad4b7c43650484a79c7",
+  "council": {
+    "verdict": "APPROVE",
+    "reason": "6/6 approved with Claude CRO and confidence >= 0.65",
+    "cached": false,
+    "findings": [
+      {
+        "agent": "Scanner Agent",
+        "verdict": "APPROVE",
+        "confidence": 0.84,
+        "thesis": "The packet is internally coherent: the authoritative fields place the stop below the entry and the target above the entry (entry_usd 182.61, stop_price 177.2256, target_price 206.83980000000014). Breadth gate passes, breakout_strength > 1 and rs_excess_pct is strongly positive, tier is A, and quantity is a single unit as stated. No fields conflict with one another and the authority note is respected.",
+        "risks": [
+          "Stop is relatively tight versus volatility (higher chance of noise-driven stop-outs).",
+          "Spread (17.54 bps) could meaningfully increase execution cost/slippage on a small move.",
+          "Quantity = 1 may indicate rounding or sizing that doesn’t reflect intended capital allocation.",
+          "Packet as-of date should be verified for staleness before live execution (as-of_session 2026-12-09).",
+          "Model score is moderate; external events (news/earnings) could alter trade viability before entry."
+        ],
+        "sources": []
+      },
+      {
+        "agent": "Market Regime Agent",
+        "verdict": "APPROVE",
+        "confidence": 0.75,
+        "thesis": "Quant packet shows a technically constructive breakout setup for ICE (breadth_gate PASS, market_breadth_pct 60.8, breakout_strength 1.2876, RS excess +22.7). Market internals around the 2026-12-09 session were neutral-to-mildly supportive: major indices were mixed-to-flat after the Fed rate update, the VIX sat at a moderate level (~20–22) and roughly 55–60% of S&P 500 names traded above their 50-day — a regime that will generally allow stock-specific momentum breakouts to work. Given the stock’s strong relative strength, breadth pass, and the market’s non-hostile posture, the backdrop supports attempting the momentum breakout (respecting the authoritative entry, stop and size).",
+        "risks": [
+          "Fed signaled further hikes — hawkish policy or rising real yields could rapidly pressure growth/momentum names and flip the backdrop hostile.",
+          "VIX and realized volatility remain elevated vs. prior year; elevated vol can produce false breakouts and whipsaws.",
+          "Sector/stock-specific news or regulatory actions affecting exchanges or market infrastructure (ICE/NYSE) could invalidate the breakout unexpectedly.",
+          "Market breadth is supportive but not extended — a quick breadth deterioration would remove the regime tailwind.",
+          "Liquidity and the recent move to extended/overnight trading may increase off-hours volatility and gap risk."
+        ],
+        "sources": [
+          {
+            "url": "https://2ndocean.com/en/breadth/"
+          },
+          {
+            "url": "https://apnews.com/article/0fa99c8ae5e6fcb3600b8ed7f3c9cc72"
+          },
+          {
+            "url": "https://apnews.com/article/2a6a615c765132b891b83eb692974919"
+          },
+          {
+            "url": "https://apnews.com/article/462bbf048c25bf89daa57e629a7ef3ca"
+          },
+          {
+            "url": "https://apnews.com/article/4d11f1f603f376e65ce56a45adeed408"
+          },
+          {
+            "url": "https://apnews.com/article/e14dabab1d0cca96a6e87156ead44110"
+          },
+          {
+            "url": "https://ca.investing.com/equities/intercontintlex-historical-data"
+          },
+          {
+            "url": "https://chartexchange.com/symbol/nyse-ice/"
+          },
+          {
+            "url": "https://chartexchange.com/symbol/nyse-ice/historical"
+          },
+          {
+            "url": "https://chartinmotion.com/markets/us-breadth/"
+          },
+          {
+            "url": "https://finance.yahoo.com/quote/%5EVIX/history/"
+          },
+          {
+            "url": "https://finance.yahoo.com/quote/ICE/"
+          },
+          {
+            "url": "https://finance.yahoo.com/quote/ICE/history/"
+          },
+          {
+            "url": "https://flashfinanceusa.com/market-breadth/"
+          },
+          {
+            "url": "https://moneyweek.com/investments/us-stock-markets/good-time-buy-us-stocks"
+          },
+          {
+            "url": "https://portfolio-terminal.com/markets/stock-market-close"
+          },
+          {
+            "url": "https://s2.q4cdn.com/154085107/files/content_files/3Q26-Earnings-Press-Release_Final.pdf#page=1"
+          },
+          {
+            "url": "https://stockanalysis.com/stocks/ice/"
+          },
+          {
+            "url": "https://stockanalysis.com/stocks/ice/history/"
+          },
+          {
+            "url": "https://stocknear.com/stocks/ICE/history"
+          },
+          {
+            "url": "https://tailwindmacro.com/stock-charts/sp500-stocks-above-50-day-moving-average"
+          },
+          {
+            "url": "https://twelvedata.com/markets/166903/stock/nyse/ice/historical-data"
+          },
+          {
+            "url": "https://use-ny-p1-a2-rs.kineticpanel.net/symbol/nyse-ice/"
+          },
+          {
+            "url": "https://wallstreetdigest.com/stocks/ice/"
+          },
+          {
+            "url": "https://www.axios.com/2026/12/04/overnight-trading-stocks-sec"
+          },
+          {
+            "url": "https://www.axios.com/newsletters/axios-closer-d12022aa-50a2-421b-aee4-1c2924fbf943"
+          },
+          {
+            "url": "https://www.axios.com/newsletters/axios-pro-rata-8259697b-a43a-4870-986d-b38d3fa0b26e"
+          },
+          {
+            "url": "https://www.cboe.com/data/quotes/vix/metrics/"
+          },
+          {
+            "url": "https://www.cboe.com/tradable-products/vix/"
+          },
+          {
+            "url": "https://www.fidelity.com/news/article/us-markets/202612091638RTRSNEWSCOMBINED_L6N47K1C6_1"
+          },
+          {
+            "url": "https://www.investing.com/equities/intercontintlex-historical-data"
+          },
+          {
+            "url": "https://www.kiplinger.com/investing/23-5-trading-what-to-know"
+          },
+          {
+            "url": "https://www.kiplinger.com/investing/stocks/nvidia-tesla-drag-the-nasdaq-down-360-points-stock-market-today"
+          },
+          {
+            "url": "https://www.stl.news/stock-market-closing-report-december-9-2026/"
+          },
+          {
+            "url": "https://www.tallacoptions.com/Indices/VIX"
+          },
+          {
+            "url": "https://www.theatlantic.com/newsletters/2026/12/stock-market-trading-hours-night/689730/?utm_source=openai"
+          },
+          {
+            "url": "https://www.theatlantic.com/podcasts/2026/12/david-frum-show-erik-brynjolfsson-ai-jobs-shock/689718/?utm_source=openai"
+          },
+          {
+            "url": "https://www.thedailybeast.com/trump-humiliated-as-fed-ignores-plea-to-drop-interest-rate"
+          },
+          {
+            "url": "https://ycharts.com/indicators/vix_volatility_index"
+          }
+        ]
+      },
+      {
+        "agent": "News and Event Agent",
+        "verdict": "APPROVE",
+        "confidence": 0.75,
+        "thesis": "Web search found Intercontinental Exchange (ICE) reported third-quarter 2026 results and disclosed a material announced acquisition of MarketAxess (agreement announced July 29, 2026). U.S. HSR waiting-period clearance/early termination was granted (effective October 21, 2026) and the companies indicated an expected close in early 2027 subject to remaining stockholder and other regulatory approvals. No verified earnings surprises, trading halts, enforcement actions, or litigation developments were found that would clearly argue against initiating a new long position in ICE as of the search.",
+        "risks": [
+          "Pending closing of the MarketAxess acquisition — requires remaining stockholder approvals and other regulatory clearances (deal uncertainty can create near-term share-price volatility).",
+          "Acquisition financing and increased leverage or related covenant/mandatory redemption features on certain notes could affect capital structure and downside risk if the deal does not close as planned.",
+          "Regulatory/antitrust review outside the U.S. (other jurisdictions) or additional regulatory actions could still arise and delay or alter the transaction terms.",
+          "Historical regulatory matters (e.g., prior Regulation SCI matter and settlement) indicate ongoing regulatory scrutiny risk for ICE and its exchanges.",
+          "Unforeseen litigation or material adverse developments related to the merger, operations, or market conditions between now and expected close could change the recommendation."
+        ],
+        "sources": [
+          {
+            "url": "https://apnews.com/article/0c915a08f80750566fd90d8086f9e270"
+          },
+          {
+            "url": "https://apnews.com/article/7b0090863e8f372427ee8d029b6900ef"
+          },
+          {
+            "url": "https://apnews.com/article/fd0171f31cdd28816f6e6e3ef7855abe"
+          },
+          {
+            "url": "https://app.edgar.tools/companies/ICE/disclosures/commitments-contingencies"
+          },
+          {
+            "url": "https://bankingrecap.com/deals"
+          },
+          {
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001571949/b60764be-dc2f-4bad-9918-c76cf574c4f8.pdf#page=2"
+          },
+          {
+            "url": "https://dealroom.net/blog/upcoming-m-a"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Intercontinental_Exchange"
+          },
+          {
+            "url": "https://files.brokercheck.finra.org/firm/firm_299634.pdf#page=28"
+          },
+          {
+            "url": "https://flashfinanceusa.com/news/filings/?cat=m%26a&impact=3&tone=positive"
+          },
+          {
+            "url": "https://ir.theice.com/HOME/DEFAULT.ASPX"
+          },
+          {
+            "url": "https://ir.theice.com/press/news-details/2026/Intercontinental-Exchange-Reports-Second-Quarter-2026/default.aspx"
+          },
+          {
+            "url": "https://ir.theice.com/press/news-details/2026/Intercontinental-Exchange-Reports-Third-Quarter-2026/default.aspx"
+          },
+          {
+            "url": "https://persuasionatlas.com/intercontinental-exchange-history/"
+          },
+          {
+            "url": "https://s2.q4cdn.com/154085107/files/content_files/3Q26-Earnings-Press-Release_Final.pdf#page=1"
+          },
+          {
+            "url": "https://s2.q4cdn.com/154085107/files/content_files/ICE-US-CORRECTED-TRANSCRIPT-Intercontinental-Exchange-IncICEUS-Q3-2026-Earnings-Call-29Oc-ET-AM-28-10-2026-2026-10-28-0.pdf#page=5"
+          },
+          {
+            "url": "https://s201.q4cdn.com/767283836/files/content_files/Q3_2026-Earnings-Release-FINAL.pdf#page=4"
+          },
+          {
+            "url": "https://ticktrader-t.fxopen.eu/news/mergersandacquisitions?type=margin"
+          },
+          {
+            "url": "https://ticktrader.fxopen.com/news/mergersandacquisitions?type=margin"
+          },
+          {
+            "url": "https://ticktrader.fxopen.eu/news/mergersandacquisitions/"
+          },
+          {
+            "url": "https://www.kiplinger.com/investing/23-5-trading-what-to-know"
+          },
+          {
+            "url": "https://www.sec.gov/Archives/edgar/data/1571949/000119312526324909/d116245d8k.htm"
+          },
+          {
+            "url": "https://www.sec.gov/Archives/edgar/data/1571949/000119312526324914/d116245ddefa14a.htm"
+          },
+          {
+            "url": "https://www.sec.gov/file/34-100206#page=1"
+          },
+          {
+            "url": "https://www.sec.gov/newsroom/press-releases/2024-63"
+          },
+          {
+            "url": "https://www.stocktitan.net/sec-filings/ICE/8-k.html"
+          },
+          {
+            "url": "https://www.theatlantic.com/newsletters/2026/12/stock-market-trading-hours-night/689730/?utm_source=openai"
+          },
+          {
+            "url": "https://www.thedailybeast.com/judges-expose-shocking-secret-orders-in-trumps-doj-amid-white-house-immigration-crackdown"
+          },
+          {
+            "url": "https://www.thedailybeast.com/trumps-dhs-accused-of-stonewalling-ice-jail-sex-assault-probe"
+          }
+        ]
+      },
+      {
+        "agent": "Technical Context Agent",
+        "verdict": "APPROVE",
+        "confidence": 0.86,
+        "thesis": "Breakout strength (1.2876) supports a long breakout. Relative strength is strong (RS excess 22.6675%), and breadth shows healthy participation (market_breadth_pct 60.8%, breadth_gate PASS). ATR (3.4272) indicates moderate volatility. The stop (177.2256) is below the entry (182.61) and the target (206.8398) is above the entry, so risk/reward alignment is consistent with a long breakout trade.",
+        "risks": [
+          "False breakout — price may reverse and trigger the stop before continuation.",
+          "Volatility/whipsaw risk given ATR 3.4272; intraday moves could hit the stop.",
+          "Breadth could deteriorate despite current pass, reducing odds of follow-through to the target.",
+          "Gap risk on open could cause execution away from the stop price."
+        ],
+        "sources": []
+      },
+      {
+        "agent": "Thesis Agent",
+        "verdict": "APPROVE",
+        "confidence": 0.8,
+        "thesis": "Bull case: The quant packet and specialist findings describe a technically constructive breakout setup. Breadth gate PASS, market_breadth_pct 60.8% and breakout_strength 1.2876 indicate market participation; RS excess +22.67% and tier A status show strong relative strength. The authoritative entry (182.61) sits below the authoritative target (206.8398) with an authoritative stop (177.2256) below entry, providing a clear risk/reward framework for a momentum breakout trade. Specialists note the market regime was neutral-to-mildly supportive around the session and found no immediate earnings or enforcement issues that would preclude initiating the long according to the packet.\n\nBear case: Elevated volatility, hawkish Fed signaling or rising real yields could flip market regime hostile and pro",
+        "risks": [
+          "False breakout/whipsaw risk given elevated volatility and ATR (3.4272) — stop may be hit by noise.",
+          "Macroeconomic/regime risk: hawkish Fed or rising yields could rapidly reverse momentum.",
+          "Deal and regulatory risk tied to the MarketAxess acquisition (remaining approvals, financing or litigation) could cause share-price volatility or downside.",
+          "Execution risk: spread ~17.54 bps may increase slippage; gap risk in extended/overnight trading.",
+          "Quant packet staleness: packet as-of_session 2026-12-09; market conditions could change before execution."
+        ],
+        "sources": []
+      },
+      {
+        "agent": "Claude CRO",
+        "verdict": "APPROVE",
+        "confidence": 0.67,
+        "thesis": "I found no verified reason to reject the ICE long. The approval margin over the 0.65 threshold is thin because some checks were not completed.\n\nVerified points:\n- MarketAxess deal: the News and Event Agent lists remaining MarketAxess stockholder approval as an open risk. That is out of date. MarketAxess stockholders approved the merger on October 29, 2026, and the DOJ/FTC granted HSR early termination on October 21, 2026. Close is expected in Q1 2027. Other regulatory approvals and customary closing conditions are still outstanding.\n- Financing: the deal is all cash at about $6.0B, with a backup 364-day bridge facility of up to $6.2B. That is small against ICE's size, so I treat it as a moderate, known risk.\n- Earnings: Q3 2026 EPS of $2.02 beat the $1.97 estimate, and revenue of $2.76B be",
+        "risks": [
+          "Remaining non-HSR regulatory approvals and closing conditions for the MarketAxess deal (close expected Q1 2027); a snag could cause a gap",
+          "Fed-hike claim in the Market Regime Agent's risk list is unverified and inconsistent with its own thesis",
+          "Undated ICE headlines (down 3.96%, share price pressure, surging implied volatility) could not be tied to the breakout session",
+          "Checks on recent ICE news, the Fed outcome and remaining deal approvals were not completed",
+          "17.5 bps spread and a stop at about 1.6x ATR leave room for noise-driven stop-outs"
+        ],
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Intercontinental_Exchange"
+          },
+          {
+            "url": "https://finance.yahoo.com/markets/stocks/articles/intercontinental-exchange-ice-stock-gets-052520158.html"
+          },
+          {
+            "url": "https://finance.yahoo.com/quote/ICE/news/?ltr=1"
+          },
+          {
+            "url": "https://ir.theice.com/press/news-details/2026/Intercontinental-Exchange-to-Acquire-MarketAxess-Creating-a-Premier-Fixed-Income-Marketplace/default.aspx"
+          },
+          {
+            "url": "https://kalkinemedia.com/us/news/announcements/marketaxess-and-ice-resubmit-hsr-merger-filings-to-extend-doj-review-period"
+          },
+          {
+            "url": "https://kalkinemedia.com/us/news/announcements/marketaxess-shareholders-approve-merger-agreement-with-intercontinental-exchange"
+          },
+          {
+            "url": "https://newmoonspecialsituations.substack.com/p/marketaxess-mktx-a-219-gap-to-ices"
+          },
+          {
+            "url": "https://robinhood.com/us/en/stocks/ICE"
+          },
+          {
+            "url": "https://www.google.com/finance/beta/quote/ICE:NYSE"
+          },
+          {
+            "url": "https://www.google.com/finance/quote/ICE:NYSE"
+          },
+          {
+            "url": "https://www.sec.gov/Archives/edgar/data/0001571949/000119312526324909/d116245dex991.htm"
+          },
+          {
+            "url": "https://www.sec.gov/Archives/edgar/data/0001571949/000119312526324914/d116245ddefa14a.htm"
+          },
+          {
+            "url": "https://www.sec.gov/Archives/edgar/data/0001571949/000157194926000011/ice-20260630.htm"
+          },
+          {
+            "url": "https://www.sec.gov/Archives/edgar/data/0001571949/000157194926000015/ice-20260930.htm"
+          },
+          {
+            "url": "https://www.theglobeandmail.com/investing/markets/stocks/MKTX/pressreleases/4697755/marketaxess-sets-october-vote-on-167-per-share-takeover-by-ice/"
+          },
+          {
+            "url": "https://www.tipranks.com/news/topic/ice"
+          },
+          {
+            "url": "https://www.tradingview.com/symbols/FWB-IC2"
+          },
+          {
+            "url": "https://www.tradingview.com/symbols/NYSE-ICE/"
+          }
+        ]
+      }
+    ]
+  }
+}
