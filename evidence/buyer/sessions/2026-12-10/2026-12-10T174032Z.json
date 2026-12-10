@@ -1,0 +1,342 @@
+{
+  "outcome": "COUNCIL_REJECT:CMG",
+  "session_date": "2026-12-10",
+  "generated_at": "2026-12-10T17:40:32Z",
+  "official": true,
+  "extra_summary": [
+    "council: At least one specialist rejected the proposal"
+  ],
+  "plan": {
+    "symbol": "CMG",
+    "quantity": 9.0,
+    "entry_usd": 39.08,
+    "stop_price": 38.4632,
+    "target_price": 41.85559999999999,
+    "fx_usdczk": 22.546,
+    "spread_bps": 2.5591810620596314
+  },
+  "council": {
+    "verdict": "REJECT",
+    "reason": "At least one specialist rejected the proposal",
+    "cached": true,
+    "findings": [
+      {
+        "agent": "Scanner Agent",
+        "verdict": "APPROVE",
+        "confidence": 0.82,
+        "thesis": "The packet is internally coherent: required authoritative fields (entry_usd 40.02, stop_price 38.4632, target_price 47.02560000000001, quantity 8.0) are present and mutually consistent (stop is below entry, target is above entry). Supporting metrics (atr_14 1.1634, breakout_strength 2.8233, rs_excess_pct 17.08, breadth_gate PASS, spread_bps 10) are provided and do not conflict with the stated orders or tier. No missing mandatory fields were detected.",
+        "risks": [
+          "Market gap/open risk could bypass the stop (standard gap risk).",
+          "Single-ticker exposure; position concentration risk given quantity = 8.0.",
+          "Event risk (earnings/news) for CMG could drive high intraday volatility and slippage.",
+          "Stop placement may still result in partial fills or slippage in fast markets despite low quoted spread."
+        ],
+        "sources": []
+      },
+      {
+        "agent": "Market Regime Agent",
+        "verdict": "APPROVE",
+        "confidence": 0.72,
+        "thesis": "Market internals on the as-of date are constructive for a momentum breakout. Advance/decline breadth readings were positive (breadth_gate PASS; market_breadth_pct 60.8) and small-cap/Russell outperformance on the session indicates risk appetite. Volatility was moderate (VIX ~20–22) and the major indexes erased much of the Fed-driven intraday decline to close flat-to-up, a supportive backdrop for a high-strength breakout in CMG given the supplied breakout_strength and strong relative-strength reading.",
+        "risks": [
+          "Fed tightening and upcoming macro prints (CPI/DM) can quickly reverse breadth and spike volatility, producing rapid fade or gap-down risk.",
+          "Sector/company-specific news (Chipotle same-store sales, margin/food-cost headlines, or unexpected company announcements) could invalidate the breakout independent of market breadth.",
+          "Moderate VIX and recent intraday whipsaw around the Fed decision imply higher intraday noise and potential stop-running; watch execution/ slippage risk around the stop_price.",
+          "Extended-hours/overnight liquidity changes (new trading session hours) increase gap risk into the open; larger-than-expected after-hours moves could breach the stop before regular-hours liquidity returns."
+        ],
+        "sources": [
+          {
+            "url": "https://apnews.com/article/0f800dc2e57cda07fa98c65b73d61bdb"
+          },
+          {
+            "url": "https://apnews.com/article/0fa99c8ae5e6fcb3600b8ed7f3c9cc72"
+          },
+          {
+            "url": "https://apnews.com/article/2a6a615c765132b891b83eb692974919"
+          },
+          {
+            "url": "https://apnews.com/article/3bc4ddd96bd53fd0f3b81dafae86ad06"
+          },
+          {
+            "url": "https://apnews.com/article/462bbf048c25bf89daa57e629a7ef3ca"
+          },
+          {
+            "url": "https://apnews.com/article/d6b55f296c12d0c2611bacf28426635b"
+          },
+          {
+            "url": "https://chartexchange.com/symbol/index-spx/historical/"
+          },
+          {
+            "url": "https://crystalballmarkets.com/markets/vix/history"
+          },
+          {
+            "url": "https://econvitals.org/data/briefings/weekly-economic-briefing-2026-12-04.pdf#page=3"
+          },
+          {
+            "url": "https://finance.yahoo.com/quote/%5EVIX/history/?frequency=1d"
+          },
+          {
+            "url": "https://golong.si/market/"
+          },
+          {
+            "url": "https://moneyweek.com/investments/hidden-ai-risk-in-your-investment-portfolio"
+          },
+          {
+            "url": "https://moneyweek.com/investments/us-stock-markets/good-time-buy-us-stocks"
+          },
+          {
+            "url": "https://nz.finance.yahoo.com/quote/%5EVIX/history/"
+          },
+          {
+            "url": "https://portfolio-terminal.com/markets/stock-market-close/december-9-2026"
+          },
+          {
+            "url": "https://portfolio-terminal.com/markets/vix"
+          },
+          {
+            "url": "https://stockheatmap.com/market-breadth"
+          },
+          {
+            "url": "https://tallacoptions.com/Indices/VIX"
+          },
+          {
+            "url": "https://tradealmanac.com/en/markets/us/indices/vix"
+          },
+          {
+            "url": "https://us.stage2stocks.com/market-timing/advance-decline-line"
+          },
+          {
+            "url": "https://www.axios.com/2026/12/04/overnight-trading-stocks-sec"
+          },
+          {
+            "url": "https://www.axios.com/newsletters/axios-closer-d12022aa-50a2-421b-aee4-1c2924fbf943"
+          },
+          {
+            "url": "https://www.axios.com/newsletters/axios-pro-rata-8259697b-a43a-4870-986d-b38d3fa0b26e"
+          },
+          {
+            "url": "https://www.bnz.co.nz/assets/markets/research/BNZ-Markets-Today-09-December-2026.pdf?e61ef1c31daf400540f425eb6fc4511124b4bed6=#page=2"
+          },
+          {
+            "url": "https://www.insiderfinance.io/market-breadth"
+          },
+          {
+            "url": "https://www.insiderfinance.io/vix"
+          },
+          {
+            "url": "https://www.investech.com/daily-data/"
+          },
+          {
+            "url": "https://www.kiplinger.com/investing/23-5-trading-what-to-know"
+          },
+          {
+            "url": "https://www.kiplinger.com/investing/economy/this-weeks-economic-calendar"
+          },
+          {
+            "url": "https://www.metatradingclub.com/close-recap-dec-9-2026-fed-rate-hike-stocks-erase-drop/"
+          },
+          {
+            "url": "https://www.reddit.com/r/DayTradeFutures/comments/1ygn3ba/premarket_prep_wed_dec_9_es_06_nq_10_ym_05_rty_04/"
+          },
+          {
+            "url": "https://www.reddit.com/r/DayTradeFutures/comments/1yhfpyw/premarket_prep_thu_dec_10_es_06_nq_10_ym_08_rty/"
+          },
+          {
+            "url": "https://www.reddit.com/r/u_The_Glass_Book/comments/1ygxc4k/road_to_5m_week_of_nov_30dec_4_flat_week_delta_at/"
+          },
+          {
+            "url": "https://www.spxset.com/folio/us-market-close-report-2026-12-09"
+          },
+          {
+            "url": "https://www.stl.news/stock-market-closing-report-december-9-2026/"
+          },
+          {
+            "url": "https://www.theatlantic.com/newsletters/2026/12/stock-market-trading-hours-night/689730/?utm_source=openai"
+          },
+          {
+            "url": "https://www.theatlantic.com/podcasts/2026/12/david-frum-show-erik-brynjolfsson-ai-jobs-shock/689718/?utm_source=openai"
+          },
+          {
+            "url": "https://www.thedailybeast.com/trump-humiliated-as-november-home-sales-hit-troubling-16-year-low"
+          },
+          {
+            "url": "https://www.thestockcheck.com/index/SPX"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=Em04hNXx_0k"
+          },
+          {
+            "url": "https://ycharts.com/indicators/vix_volatility_index"
+          }
+        ]
+      },
+      {
+        "agent": "News and Event Agent",
+        "verdict": "REJECT",
+        "confidence": 0.8,
+        "thesis": "Web search identified a verified multistate Salmonella outbreak in 2026 linked to jalapeño peppers that has resulted in multiple individual lawsuits and at least one proposed class/state settlement; these food-safety litigation and outbreak developments are ongoing and represent a material, company-specific risk for Chipotle (CMG). While Chipotle filed Q3 2026 results (Oct 28, 2026) showing modest comparable-store growth and repurchases, the outbreak litigation and associated regulatory/ reputational exposure introduce near-term downside risk that argues against initiating a new long position at this time.",
+        "risks": [
+          "Ongoing multistate Salmonella outbreak (2026) tied to jalapeños with confirmed outbreak-associated cases and hospitalizations.",
+          "Multiple individual lawsuits filed (first suits announced Aug 2026) and at least one proposed settlement in state court (reported Oct 2026), creating potential for material civil liability and settlement costs.",
+          "Potential regulatory scrutiny, fines or enforcement actions stemming from the outbreak and food-safety controls.",
+          "Reputational damage that can depress traffic and same-store sales while litigation and investigations continue.",
+          "Increased insurance and legal costs, reserve requirements, and possible impacts to supplier relationships and supply chain (contamination source attribution)."
+        ],
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Chipotle_Mexican_Grill"
+          },
+          {
+            "url": "https://finance.yahoo.com/quote/CMG/analysis/"
+          },
+          {
+            "url": "https://img1.wsimg.com/blobby/go/3d01314b-0cec-4f82-b31f-cdea300c1f98/downloads/837b033b-617d-4979-b3e1-c3a665f9cfc3/UBS_US%20Restaurants%202026%20Top%20Picks.010526.pdf?ver=1776974608140#page=11"
+          },
+          {
+            "url": "https://oag.ca.gov/system/files/prop65/notices/2026-01627.pdf#page=2"
+          },
+          {
+            "url": "https://sectracker.app/en/CMG"
+          },
+          {
+            "url": "https://settlementinsight.com/chipotle-lawsuit"
+          },
+          {
+            "url": "https://stage.zacks.com/stock/quote/CMG/detailed-earning-estimates?icid=SITE_SECTION-SUB_SECTION-quote_nav_tracking-zcom-left_subnav_quote_navbar-detailed_earning_estimates"
+          },
+          {
+            "url": "https://test.public.fidelityresearch.com/NationalFinancialNet/Api/ViewReport?date=46149.7675&displayText=Weekly+Staff+Report&doctag=WSR_100_20260511&feedID=1463&source=Argus&versionTag=46944WSR#page=29"
+          },
+          {
+            "url": "https://www.cbsnews.com/minnesota/news/chipotle-salmonella-lawsuit-minnesota-jalapeno-outbreak/?ftag=CNM-00-10aab4i&intcid=CNR-02-0623"
+          },
+          {
+            "url": "https://www.foodpoisonjournal.com/food-poisoning-information/first-lawsuit-over-the-jalapeno-salmonella-outbreak-names-the-importer-an-illinois-woman-spent-three-days-in-the-hospital-after-two-meals-at-a-springfield-chipotle/"
+          },
+          {
+            "url": "https://www.govinfo.gov/content/pkg/USCOURTS-mnd-0_23-cv-01127/pdf/USCOURTS-mnd-0_23-cv-01127-3.pdf#page=29"
+          },
+          {
+            "url": "https://www.khq.com/online_features/press_releases/first-lawsuit-filed-against-chipotle-in-salmonella-outbreak-linked-to-tainted-jalape-os-sixteen-year/article_4d03ebc2-a841-55c6-aeeb-88a3c47fc39f.html"
+          },
+          {
+            "url": "https://www.liptonfinancialservices.com/wp-content/uploads/Chipotle-Mexican-Grill-Inc.-CMG-Q3-2026-Earnings-Call-Transcript-_-Seeking-Alpha.pdf#page=9"
+          },
+          {
+            "url": "https://www.morningstar.com/news/pr-newswire/20260805cg20225/first-lawsuit-filed-against-chipotle-mexican-grill-in-multistate-salmonella-outbreak"
+          },
+          {
+            "url": "https://www.nasdaq.com/market-activity/stocks/cmg"
+          },
+          {
+            "url": "https://www.schmidtandclark.com/chipotle-food-poisoning-lawsuit"
+          },
+          {
+            "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809026000103/cmg-20261028xex991.htm"
+          },
+          {
+            "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809026000104/cmg-20260930.htm"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=G2bD8ngdAgI"
+          }
+        ]
+      },
+      {
+        "agent": "Technical Context Agent",
+        "verdict": "APPROVE",
+        "confidence": 0.82,
+        "thesis": "Long setup confirmed by a strong breakout (breakout_strength=2.8233), strong relative strength (rs_excess_pct=17.08%), and healthy market breadth (market_breadth_pct=60.8 / breadth_gate=PASS). ATR is 1.1634, stop is set below entry (stop_price=38.4632) and target is above entry (target_price=47.0256), so the supplied fields are consistent with a long breakout setup.",
+        "risks": [
+          "Breakout could fail and trigger the stop due to intraday volatility or a gap down.",
+          "Target may not be reached before a reversal or sector-wide weakness; partial fills or slippage can reduce realized gains.",
+          "Stop placement may be too tight relative to unexpected news/events; execution risk (spreads, liquidity) can increase realized costs."
+        ],
+        "sources": []
+      },
+      {
+        "agent": "Thesis Agent",
+        "verdict": "APPROVE",
+        "confidence": 0.78,
+        "thesis": "Bull case: Technical and breadth signals support a momentum long. The packet shows a confirmed breakout with high breakout_strength (2.8233), strong relative outperformance (rs_excess_pct 17.08%), and constructive market internals on the as-of date (breadth_gate PASS; market_breadth_pct 60.8). The setup is internally consistent with an entry at 40.02, stop at 38.4632 and target at 47.0256 (quantity 8), and moderate ATR (1.1634) that implies manageable intraday chop. Scanner and Technical Context specialists both approve the setup, arguing the risk/reward and order construction are coherent for a momentum trade. \n\nBear case: Material, company-specific downside and regime risks could invalidate the breakout. The News and Event specialist documents an ongoing multistate Salmonella outbreak an",
+        "risks": [
+          "Market gap/open risk could bypass the stop (standard gap risk).",
+          "Single-ticker exposure; position concentration risk given quantity = 8.0.",
+          "Event risk: ongoing multistate Salmonella outbreak and related litigation/regulatory/reputational risk that can depress traffic and same-store sales.",
+          "Fed tightening and upcoming macro prints can reverse breadth and spike volatility (stop-running / rapid fade risk).",
+          "Execution risk — stop placement may still result in partial fills or slippage in fast markets despite quoted spread."
+        ],
+        "sources": []
+      },
+      {
+        "agent": "Claude CRO",
+        "verdict": "APPROVE",
+        "confidence": 0.66,
+        "thesis": "Marginal approval. The News and Event REJECT rests on an \"ongoing\" Salmonella outbreak. The web research found that the CDC's final update (Oct 2, 2026) declared the outbreak over. Chipotle and Qdoba stopped serving the affected jalapeños, and the CDC said neither was a current ongoing risk to consumers. What remains is residual lawsuit and reputation exposure, for example a Minnesota suit. I could not verify a settlement, a liability size or any regulatory action, so these are not verified reasons to reject. The quant, technical, breadth and scanner specialists agree on the setup. Breadth gate is PASS, relative strength is strong, and the spread is tight. The Q3 results show revenue up about 10% and comparable sales up 2.1%. I found no verified near-term earnings event or other hard negat",
+        "risks": [
+          "News-spike chasing: CMG jumped about 6% on Dec 9 after JPMorgan and Bernstein research. It sits well above its October lows and near the 52-week high of about $41.42. A pullback is plausible.",
+          "Analyst targets (JPMorgan $42, Mizuho $43) are below the packet target of 47.03. This is context only and I did not change the target.",
+          "Profit pressure: adjusted EPS fell 7% and restaurant-level margins narrowed. Q3 transactions rose only 0.8%, below the roughly 1% management said it needs to offset margin pressure from new stores.",
+          "Supplier dispute: Foster filed for bankruptcy citing a disputed supply agreement. An $83M exposure is cited, and I did not check for further exposure.",
+          "Residual litigation and reputation risk from the jalapeño Salmonella outbreak (at least 345 ill, 36 hospitalized). I could not confirm settlement status or liability size."
+        ],
+        "sources": [
+          {
+            "url": "https://blockonomi.com/chipotle-cmg-stock-gets-a-higher-jpmorgan-target-as-customers-return/"
+          },
+          {
+            "url": "https://dc.fortune.com/2015/11/01/chipotle-e-coli-outbreak"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/2008_United_States_salmonellosis_outbreak"
+          },
+          {
+            "url": "https://finance.yahoo.com/markets/article/chipotle-stock-rallies-as-wall-street-sees-upside-in-sauces-chili-crisp-152958799.html"
+          },
+          {
+            "url": "https://finance.yahoo.com/quote/CMG/news/"
+          },
+          {
+            "url": "https://foodpoisoningbulletin.com/2026-jalapeno-salmonella-outbreak/"
+          },
+          {
+            "url": "https://fortune.com/2015/12/21/chipotle-has-a-new-e-coli-outbreak"
+          },
+          {
+            "url": "https://longbridge.com/en/news/308240178"
+          },
+          {
+            "url": "https://robinhood.com/us/en/stocks/CMG/"
+          },
+          {
+            "url": "https://seekingalpha.com/news/4680902-chipotle-mexican-grill-adds-6-on-bullish-analyst-notes?feed_item_type=news"
+          },
+          {
+            "url": "https://time.com/article/2026/08/06/salmonella-outbreak-linked-to-jalapeno-peppers-from-chipotle-and-qdoba/"
+          },
+          {
+            "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64008909/chipotle-stock-jumps-whats-going-on-2"
+          },
+          {
+            "url": "https://www.cdc.gov/media/releases/2026/2026-cdc-warns-of-salmonella-outbreak-linked-to-jalapenos.html"
+          },
+          {
+            "url": "https://www.cdc.gov/salmonella/outbreaks/javiana-08-26/investigation.html"
+          },
+          {
+            "url": "https://www.fortune.com/2015/12/04/chipotle-e-coli-outbreak-expands"
+          },
+          {
+            "url": "https://www.gurufocus.com/news/9248455/chipotle-cmg-stock-jumps-6-on-upbeat-jpmorgan-and-bernstein-research"
+          },
+          {
+            "url": "https://www.gurufocus.com/news/9249827/chipotle-stock-soars-as-jp-morgan-and-mizuho-hike-price-targets"
+          },
+          {
+            "url": "https://www.nbcnews.com/health/health-news/chipotle-removes-jalapenos-possible-link-salmonella-outbreak-rcna590826"
+          }
+        ]
+      }
+    ]
+  }
+}
