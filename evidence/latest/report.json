@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-09T05:44:47Z",
+  "generated_at": "2026-12-10T09:36:20Z",
   "universe_hash": "7ad575355432378826473b256fd72f995bb9a9b959176be86fa2d1aa1cf63ef5",
-  "source_dataset_sha256": "99f310373c9df3d8de4458ddf58944b37026642789e1a6eb06537381ce3a9171",
+  "source_dataset_sha256": "ec318cff515d12f7d80872dda184263ab9015919facf44b8776401cb45332baf",
   "param_hash": "673ad8b9e4541815f6d8141f4b89136ba864d5cb82aa2ad4b7c43650484a79c7",
   "sizing": {
     "max_risk_per_trade_czk": 500,
@@ -16,22 +16,22 @@
     "min_days": 90,
     "min_trades": 100,
     "days": 364,
-    "trades": 63,
+    "trades": 64,
     "promotion_authorized": false
   },
-  "first_session": "2025-12-09",
-  "last_session": "2026-12-08",
+  "first_session": "2025-12-10",
+  "last_session": "2026-12-09",
   "scenarios": {
     "baseline": {
-      "completed_trades": 63,
+      "completed_trades": 64,
       "winners": 16,
-      "losers": 47,
-      "win_rate_pct": 25.4,
-      "realized_pnl": 2273.23,
-      "marked_pnl": 4211.75,
-      "max_drawdown_pct": 11.63,
-      "expectancy": 0.1155,
-      "profit_factor": 1.1008,
+      "losers": 48,
+      "win_rate_pct": 25.0,
+      "realized_pnl": 2300.14,
+      "marked_pnl": 3925.98,
+      "max_drawdown_pct": 11.62,
+      "expectancy": 0.099,
+      "profit_factor": 1.1026,
       "open_positions": 8,
       "trades": [
         {
@@ -56,24 +56,24 @@
           }
         },
         {
-          "symbol": "JNJ",
-          "entry_session": "2025-12-16",
+          "symbol": "FDX",
+          "entry_session": "2025-12-19",
           "exit_session": "2025-12-19",
-          "entry_price": 209.9449,
-          "exit_price": 203.0022,
-          "stop_price": 203.1038,
-          "target_price": 239.9881,
-          "shares": 2,
+          "entry_price": 215.8479,
+          "exit_price": 215.6321,
+          "stop_price": 220.7115,
+          "target_price": 264.1534,
+          "shares": 1,
           "exit_reason": "STOP",
-          "r_multiple": -1.1536,
-          "realized_pnl_czk": -278.89,
-          "fx_entry": 18.023973,
+          "r_multiple": -0.1093,
+          "realized_pnl_czk": -15.54,
+          "fx_entry": 18.008456,
           "fx_exit": 18.008456,
           "costs": {
             "commission_czk": 0.0,
-            "slippage_czk": 8.52,
-            "fx_fee_czk": 22.32,
-            "fx_drift_czk": -6.3
+            "slippage_czk": -227.88,
+            "fx_fee_czk": 11.66,
+            "fx_drift_czk": 0.0
           }
         },
         {
@@ -98,24 +98,24 @@
           }
         },
         {
-          "symbol": "NEM",
-          "entry_session": "2025-12-10",
-          "exit_session": "2026-01-23",
-          "entry_price": 92.7864,
-          "exit_price": 122.2275,
-          "stop_price": 86.8948,
-          "target_price": 122.2886,
-          "shares": 4,
-          "exit_reason": "TARGET",
-          "r_multiple": 4.3305,
-          "realized_pnl_czk": 2011.0,
-          "fx_entry": 18.040721,
-          "fx_exit": 17.85578,
+          "symbol": "EXPE",
+          "entry_session": "2025-12-16",
+          "exit_session": "2026-01-21",
+          "entry_price": 280.9104,
+          "exit_price": 264.5317,
+          "stop_price": 264.664,
+          "target_price": 355.832,
+          "shares": 1,
+          "exit_reason": "STOP",
+          "r_multiple": -1.1842,
+          "realized_pnl_czk": -353.81,
+          "fx_entry": 18.023973,
+          "fx_exit": 17.85796,
           "costs": {
             "commission_czk": 0.0,
-            "slippage_czk": -34.86,
-            "fx_fee_czk": 23.14,
-            "fx_drift_czk": -90.42
+            "slippage_czk": -3.58,
+            "fx_fee_czk": 14.68,
+            "fx_drift_czk": -43.92
           }
         },
         {
@@ -140,6 +140,27 @@
           }
         },
         {
+          "symbol": "NEM",
+          "entry_session": "2025-12-12",
+          "exit_session": "2026-01-28",
+          "entry_price": 100.9605,
+          "exit_price": 129.3176,
+          "stop_price": 91.6373,
+          "target_price": 129.3823,
+          "shares": 4,
+          "exit_reason": "TARGET",
+          "r_multiple": 3.8792,
+          "realized_pnl_czk": 1920.74,
+          "fx_entry": 18.037109,
+          "fx_exit": 17.842993,
+          "costs": {
+            "commission_czk": 0.0,
+            "slippage_czk": 182.14,
+            "fx_fee_czk": 24.77,
+            "fx_drift_czk": -100.41
+          }
+        },
+        {
           "symbol": "FCX",
           "entry_session": "2025-12-24",
           "exit_session": "2026-01-29",
@@ -158,48 +179,6 @@
             "slippage_czk": 15.78,
             "fx_fee_czk": 25.77,
             "fx_drift_czk": -73.85
-          }
-        },
-        {
-          "symbol": "EXPE",
-          "entry_session": "2025-12-12",
-          "exit_session": "2026-01-30",
-          "entry_price": 280.24,
-          "exit_price": 262.5336,
-          "stop_price": 262.6649,
-          "target_price": 352.0681,
-          "shares": 1,
-          "exit_reason": "STOP",
-          "r_multiple": -1.3207,
-          "realized_pnl_czk": -387.24,
-          "fx_entry": 18.037109,
-          "fx_exit": 17.834249,
-          "costs": {
-            "commission_czk": 0.0,
-            "slippage_czk": 26.15,
-            "fx_fee_czk": 14.61,
-            "fx_drift_czk": -53.26
-          }
-        },
-        {
-          "symbol": "NEM",
-          "entry_session": "2026-01-27",
-          "exit_session": "2026-01-30",
-          "entry_price": 123.6218,
-          "exit_price": 116.8216,
-          "stop_price": 117.4748,
-          "target_price": 157.7085,
-          "shares": 3,
-          "exit_reason": "STOP",
-          "r_multiple": -0.9899,
-          "realized_pnl_czk": -387.7,
-          "fx_entry": 17.846551,
-          "fx_exit": 17.834249,
-          "costs": {
-            "commission_czk": 0.0,
-            "slippage_czk": -59.42,
-            "fx_fee_czk": 19.3,
-            "fx_drift_czk": -4.31
           }
         },
         {
@@ -245,6 +224,27 @@
           }
         },
         {
+          "symbol": "AKAM",
+          "entry_session": "2026-01-27",
+          "exit_session": "2026-02-03",
+          "entry_price": 101.8409,
+          "exit_price": 93.0503,
+          "stop_price": 93.0968,
+          "target_price": 123.8042,
+          "shares": 4,
+          "exit_reason": "STOP",
+          "r_multiple": -1.6604,
+          "realized_pnl_czk": -661.77,
+          "fx_entry": 17.846551,
+          "fx_exit": 17.810582,
+          "costs": {
+            "commission_czk": 0.0,
+            "slippage_czk": 228.96,
+            "fx_fee_czk": 20.85,
+            "fx_drift_czk": -13.39
+          }
+        },
+        {
           "symbol": "LUV",
           "entry_session": "2025-12-15",
           "exit_session": "2026-02-04",
@@ -284,6 +284,27 @@
             "slippage_czk": 50.98,
             "fx_fee_czk": 26.38,
             "fx_drift_czk": -120.81
+          }
+        },
+        {
+          "symbol": "AIZ",
+          "entry_session": "2025-12-18",
+          "exit_session": "2026-02-11",
+          "entry_price": 234.217,
+          "exit_price": 227.0064,
+          "stop_price": 227.4018,
+          "target_price": 263.2521,
+          "shares": 1,
+          "exit_reason": "STOP",
+          "r_multiple": -1.7243,
+          "realized_pnl_czk": -202.46,
+          "fx_entry": 18.014155,
+          "fx_exit": 17.748969,
+          "costs": {
+            "commission_czk": 0.0,
+            "slippage_czk": 7.37,
+            "fx_fee_czk": 12.37,
+            "fx_drift_czk": -60.2
           }
         },
         {
@@ -350,27 +371,6 @@
           }
         },
         {
-          "symbol": "IVZ",
-          "entry_session": "2025-12-10",
-          "exit_session": "2026-03-03",
-          "entry_price": 25.7329,
-          "exit_price": 24.2243,
-          "stop_price": 24.2364,
-          "target_price": 32.5062,
-          "shares": 17,
-          "exit_reason": "STOP",
-          "r_multiple": -1.3794,
-          "realized_pnl_czk": -636.11,
-          "fx_entry": 18.040721,
-          "fx_exit": 17.674806,
-          "costs": {
-            "commission_czk": 0.0,
-            "slippage_czk": 1.45,
-            "fx_fee_czk": 22.76,
-            "fx_drift_czk": -150.69
-          }
-        },
-        {
           "symbol": "ADI",
           "entry_session": "2026-02-19",
           "exit_session": "2026-03-05",
@@ -389,6 +389,27 @@
             "slippage_czk": -6.87,
             "fx_fee_czk": 17.63,
             "fx_drift_czk": -7.66
+          }
+        },
+        {
+          "symbol": "GLW",
+          "entry_session": "2026-02-12",
+          "exit_session": "2026-03-09",
+          "entry_price": 132.3962,
+          "exit_price": 119.9275,
+          "stop_price": 119.9875,
+          "target_price": 185.7814,
+          "shares": 2,
+          "exit_reason": "STOP",
+          "r_multiple": -1.1146,
+          "realized_pnl_czk": -473.12,
+          "fx_entry": 17.741272,
+          "fx_exit": 17.66918,
+          "costs": {
+            "commission_czk": 0.0,
+            "slippage_czk": 17.95,
+            "fx_fee_czk": 13.4,
+            "fx_drift_czk": -17.29
           }
         },
         {
@@ -455,24 +476,24 @@
           }
         },
         {
-          "symbol": "TGT",
-          "entry_session": "2026-03-04",
-          "exit_session": "2026-03-19",
-          "entry_price": 122.3812,
-          "exit_price": 110.7899,
-          "stop_price": 110.8453,
-          "target_price": 149.591,
-          "shares": 3,
+          "symbol": "ADM",
+          "entry_session": "2026-03-12",
+          "exit_session": "2026-03-20",
+          "entry_price": 70.085,
+          "exit_price": 65.5838,
+          "stop_price": 65.6166,
+          "target_price": 86.5352,
+          "shares": 6,
           "exit_reason": "STOP",
-          "r_multiple": -1.7384,
-          "realized_pnl_czk": -649.36,
-          "fx_entry": 17.674363,
-          "fx_exit": 17.625535,
+          "r_multiple": -1.2789,
+          "realized_pnl_czk": -515.43,
+          "fx_entry": 17.661498,
+          "fx_exit": 17.618544,
           "costs": {
             "commission_czk": 0.0,
-            "slippage_czk": 241.07,
-            "fx_fee_czk": 18.52,
-            "fx_drift_czk": -16.23
+            "slippage_czk": 73.94,
+            "fx_fee_czk": 21.54,
+            "fx_drift_czk": -16.9
           }
         },
         {
@@ -774,8 +795,8 @@
           "entry_session": "2026-03-06",
           "exit_session": "2026-06-15",
           "entry_price": 111.2756,
-          "exit_price": 100.9521,
-          "stop_price": 101.0026,
+          "exit_price": 100.9522,
+          "stop_price": 101.0027,
           "target_price": 146.0881,
           "shares": 3,
           "exit_reason": "STOP",
@@ -1360,15 +1381,15 @@
       ]
     },
     "conservative": {
-      "completed_trades": 63,
+      "completed_trades": 64,
       "winners": 16,
-      "losers": 47,
-      "win_rate_pct": 25.4,
-      "realized_pnl": 1877.52,
-      "marked_pnl": 3792.55,
+      "losers": 48,
+      "win_rate_pct": 25.0,
+      "realized_pnl": 1904.91,
+      "marked_pnl": 3507.25,
       "max_drawdown_pct": 11.89,
-      "expectancy": 0.098,
-      "profit_factor": 1.0822,
+      "expectancy": 0.0813,
+      "profit_factor": 1.0839,
       "open_positions": 8,
       "trades": [
         {
@@ -1393,24 +1414,24 @@
           }
         },
         {
-          "symbol": "JNJ",
-          "entry_session": "2025-12-16",
+          "symbol": "FDX",
+          "entry_session": "2025-12-19",
           "exit_session": "2025-12-19",
-          "entry_price": 210.0498,
-          "exit_price": 202.9007,
-          "stop_price": 203.1038,
-          "target_price": 239.9881,
-          "shares": 2,
+          "entry_price": 215.9557,
+          "exit_price": 215.5243,
+          "stop_price": 220.7115,
+          "target_price": 264.1534,
+          "shares": 1,
           "exit_reason": "STOP",
-          "r_multiple": -1.1844,
-          "realized_pnl_czk": -286.33,
-          "fx_entry": 18.023973,
+          "r_multiple": -0.1366,
+          "realized_pnl_czk": -19.43,
+          "fx_entry": 18.008456,
           "fx_exit": 18.008456,
           "costs": {
             "commission_czk": 0.0,
-            "slippage_czk": 15.96,
-            "fx_fee_czk": 22.32,
-            "fx_drift_czk": -6.3
+            "slippage_czk": -224.0,
+            "fx_fee_czk": 11.66,
+            "fx_drift_czk": 0.0
           }
         },
         {
@@ -1435,24 +1456,24 @@
           }
         },
         {
-          "symbol": "NEM",
-          "entry_session": "2025-12-10",
-          "exit_session": "2026-01-23",
-          "entry_price": 92.8327,
-          "exit_price": 122.1663,
-          "stop_price": 86.8948,
-          "target_price": 122.2886,
-          "shares": 4,
-          "exit_reason": "TARGET",
-          "r_multiple": 4.3139,
-          "realized_pnl_czk": 2003.28,
-          "fx_entry": 18.040721,
-          "fx_exit": 17.85578,
+          "symbol": "EXPE",
+          "entry_session": "2025-12-16",
+          "exit_session": "2026-01-21",
+          "entry_price": 281.0508,
+          "exit_price": 264.3993,
+          "stop_price": 264.664,
+          "target_price": 355.832,
+          "shares": 1,
+          "exit_reason": "STOP",
+          "r_multiple": -1.2006,
+          "realized_pnl_czk": -358.7,
+          "fx_entry": 18.023973,
+          "fx_exit": 17.85796,
           "costs": {
             "commission_czk": 0.0,
-            "slippage_czk": -27.15,
-            "fx_fee_czk": 23.14,
-            "fx_drift_czk": -90.37
+            "slippage_czk": 1.32,
+            "fx_fee_czk": 14.68,
+            "fx_drift_czk": -43.89
           }
         },
         {
@@ -1477,6 +1498,27 @@
           }
         },
         {
+          "symbol": "NEM",
+          "entry_session": "2025-12-12",
+          "exit_session": "2026-01-28",
+          "entry_price": 101.0109,
+          "exit_price": 129.2529,
+          "stop_price": 91.6373,
+          "target_price": 129.3823,
+          "shares": 4,
+          "exit_reason": "TARGET",
+          "r_multiple": 3.8626,
+          "realized_pnl_czk": 1912.49,
+          "fx_entry": 18.037109,
+          "fx_exit": 17.842993,
+          "costs": {
+            "commission_czk": 0.0,
+            "slippage_czk": 190.39,
+            "fx_fee_czk": 24.77,
+            "fx_drift_czk": -100.36
+          }
+        },
+        {
           "symbol": "FCX",
           "entry_session": "2025-12-24",
           "exit_session": "2026-01-29",
@@ -1495,48 +1537,6 @@
             "slippage_czk": 24.37,
             "fx_fee_czk": 25.77,
             "fx_drift_czk": -73.81
-          }
-        },
-        {
-          "symbol": "EXPE",
-          "entry_session": "2025-12-12",
-          "exit_session": "2026-01-30",
-          "entry_price": 280.3801,
-          "exit_price": 262.4022,
-          "stop_price": 262.6649,
-          "target_price": 352.0681,
-          "shares": 1,
-          "exit_reason": "STOP",
-          "r_multiple": -1.3374,
-          "realized_pnl_czk": -392.11,
-          "fx_entry": 18.037109,
-          "fx_exit": 17.834249,
-          "costs": {
-            "commission_czk": 0.0,
-            "slippage_czk": 31.02,
-            "fx_fee_czk": 14.61,
-            "fx_drift_czk": -53.23
-          }
-        },
-        {
-          "symbol": "NEM",
-          "entry_session": "2026-01-27",
-          "exit_session": "2026-01-30",
-          "entry_price": 123.6836,
-          "exit_price": 116.7631,
-          "stop_price": 117.4748,
-          "target_price": 157.7085,
-          "shares": 3,
-          "exit_reason": "STOP",
-          "r_multiple": -1.0063,
-          "realized_pnl_czk": -394.13,
-          "fx_entry": 17.846551,
-          "fx_exit": 17.834249,
-          "costs": {
-            "commission_czk": 0.0,
-            "slippage_czk": -52.99,
-            "fx_fee_czk": 19.3,
-            "fx_drift_czk": -4.31
           }
         },
         {
@@ -1582,6 +1582,27 @@
           }
         },
         {
+          "symbol": "AKAM",
+          "entry_session": "2026-01-27",
+          "exit_session": "2026-02-03",
+          "entry_price": 101.8918,
+          "exit_price": 93.0037,
+          "stop_price": 93.0968,
+          "target_price": 123.8042,
+          "shares": 4,
+          "exit_reason": "STOP",
+          "r_multiple": -1.6778,
+          "realized_pnl_czk": -668.72,
+          "fx_entry": 17.846551,
+          "fx_exit": 17.810582,
+          "costs": {
+            "commission_czk": 0.0,
+            "slippage_czk": 235.91,
+            "fx_fee_czk": 20.85,
+            "fx_drift_czk": -13.38
+          }
+        },
+        {
           "symbol": "LUV",
           "entry_session": "2025-12-15",
           "exit_session": "2026-02-04",
@@ -1621,6 +1642,27 @@
             "slippage_czk": 59.77,
             "fx_fee_czk": 26.38,
             "fx_drift_czk": -120.75
+          }
+        },
+        {
+          "symbol": "AIZ",
+          "entry_session": "2025-12-18",
+          "exit_session": "2026-02-11",
+          "entry_price": 234.3341,
+          "exit_price": 226.8929,
+          "stop_price": 227.4018,
+          "target_price": 263.2521,
+          "shares": 1,
+          "exit_reason": "STOP",
+          "r_multiple": -1.7594,
+          "realized_pnl_czk": -206.59,
+          "fx_entry": 18.014155,
+          "fx_exit": 17.748969,
+          "costs": {
+            "commission_czk": 0.0,
+            "slippage_czk": 11.49,
+            "fx_fee_czk": 12.37,
+            "fx_drift_czk": -60.17
           }
         },
         {
@@ -1687,27 +1729,6 @@
           }
         },
         {
-          "symbol": "IVZ",
-          "entry_session": "2025-12-10",
-          "exit_session": "2026-03-03",
-          "entry_price": 25.7457,
-          "exit_price": 24.2122,
-          "stop_price": 24.2364,
-          "target_price": 32.5062,
-          "shares": 17,
-          "exit_reason": "STOP",
-          "r_multiple": -1.3959,
-          "realized_pnl_czk": -643.7,
-          "fx_entry": 18.040721,
-          "fx_exit": 17.674806,
-          "costs": {
-            "commission_czk": 0.0,
-            "slippage_czk": 9.04,
-            "fx_fee_czk": 22.76,
-            "fx_drift_czk": -150.61
-          }
-        },
-        {
           "symbol": "ADI",
           "entry_session": "2026-02-19",
           "exit_session": "2026-03-05",
@@ -1726,6 +1747,27 @@
             "slippage_czk": -0.99,
             "fx_fee_czk": 17.63,
             "fx_drift_czk": -7.66
+          }
+        },
+        {
+          "symbol": "GLW",
+          "entry_session": "2026-02-12",
+          "exit_session": "2026-03-09",
+          "entry_price": 132.4623,
+          "exit_price": 119.8675,
+          "stop_price": 119.9875,
+          "target_price": 185.7814,
+          "shares": 2,
+          "exit_reason": "STOP",
+          "r_multiple": -1.1252,
+          "realized_pnl_czk": -477.58,
+          "fx_entry": 17.741272,
+          "fx_exit": 17.66918,
+          "costs": {
+            "commission_czk": 0.0,
+            "slippage_czk": 22.42,
+            "fx_fee_czk": 13.4,
+            "fx_drift_czk": -17.28
           }
         },
         {
@@ -1792,24 +1834,24 @@
           }
         },
         {
-          "symbol": "TGT",
-          "entry_session": "2026-03-04",
-          "exit_session": "2026-03-19",
-          "entry_price": 122.4423,
-          "exit_price": 110.7345,
-          "stop_price": 110.8453,
-          "target_price": 149.591,
-          "shares": 3,
+          "symbol": "ADM",
+          "entry_session": "2026-03-12",
+          "exit_session": "2026-03-20",
+          "entry_price": 70.12,
+          "exit_price": 65.551,
+          "stop_price": 65.6166,
+          "target_price": 86.5352,
+          "shares": 6,
           "exit_reason": "STOP",
-          "r_multiple": -1.7549,
-          "realized_pnl_czk": -655.53,
-          "fx_entry": 17.674363,
-          "fx_exit": 17.625535,
+          "r_multiple": -1.2967,
+          "realized_pnl_czk": -522.61,
+          "fx_entry": 17.661498,
+          "fx_exit": 17.618544,
           "costs": {
             "commission_czk": 0.0,
-            "slippage_czk": 247.24,
-            "fx_fee_czk": 18.52,
-            "fx_drift_czk": -16.22
+            "slippage_czk": 81.12,
+            "fx_fee_czk": 21.54,
+            "fx_drift_czk": -16.89
           }
         },
         {
@@ -2111,13 +2153,13 @@
           "entry_session": "2026-03-06",
           "exit_session": "2026-06-15",
           "entry_price": 111.3312,
-          "exit_price": 100.9016,
-          "stop_price": 101.0026,
+          "exit_price": 100.9017,
+          "stop_price": 101.0027,
           "target_price": 146.0881,
           "shares": 3,
           "exit_reason": "STOP",
           "r_multiple": -1.6016,
-          "realized_pnl_czk": -696.09,
+          "realized_pnl_czk": -696.08,
           "fx_entry": 17.673094,
           "fx_exit": 17.255443,
           "costs": {
@@ -2697,15 +2739,15 @@
       ]
     },
     "severe": {
-      "completed_trades": 63,
+      "completed_trades": 64,
       "winners": 16,
-      "losers": 47,
-      "win_rate_pct": 25.4,
-      "realized_pnl": 1086.06,
-      "marked_pnl": 2954.15,
-      "max_drawdown_pct": 12.44,
-      "expectancy": 0.063,
-      "profit_factor": 1.0464,
+      "losers": 48,
+      "win_rate_pct": 25.0,
+      "realized_pnl": 1114.34,
+      "marked_pnl": 2669.8,
+      "max_drawdown_pct": 12.43,
+      "expectancy": 0.0461,
+      "profit_factor": 1.0478,
       "open_positions": 8,
       "trades": [
         {
@@ -2730,24 +2772,24 @@
           }
         },
         {
-          "symbol": "JNJ",
-          "entry_session": "2025-12-16",
+          "symbol": "FDX",
+          "entry_session": "2025-12-19",
           "exit_session": "2025-12-19",
-          "entry_price": 210.2597,
-          "exit_price": 202.6976,
-          "stop_price": 203.1038,
-          "target_price": 239.9881,
-          "shares": 2,
+          "entry_price": 216.1715,
+          "exit_price": 215.3085,
+          "stop_price": 220.7115,
+          "target_price": 264.1534,
+          "shares": 1,
           "exit_reason": "STOP",
-          "r_multiple": -1.246,
-          "realized_pnl_czk": -301.21,
-          "fx_entry": 18.023973,
+          "r_multiple": -0.1912,
+          "realized_pnl_czk": -27.2,
+          "fx_entry": 18.008456,
           "fx_exit": 18.008456,
           "costs": {
             "commission_czk": 0.0,
-            "slippage_czk": 30.84,
-            "fx_fee_czk": 22.32,
-            "fx_drift_czk": -6.29
+            "slippage_czk": -216.23,
+            "fx_fee_czk": 11.66,
+            "fx_drift_czk": 0.0
           }
         },
         {
@@ -2772,24 +2814,24 @@
           }
         },
         {
-          "symbol": "NEM",
-          "entry_session": "2025-12-10",
-          "exit_session": "2026-01-23",
-          "entry_price": 92.9255,
-          "exit_price": 122.044,
-          "stop_price": 86.8948,
-          "target_price": 122.2886,
-          "shares": 4,
-          "exit_reason": "TARGET",
-          "r_multiple": 4.2807,
-          "realized_pnl_czk": 1987.86,
-          "fx_entry": 18.040721,
-          "fx_exit": 17.85578,
+          "symbol": "EXPE",
+          "entry_session": "2025-12-16",
+          "exit_session": "2026-01-21",
+          "entry_price": 281.3315,
+          "exit_price": 264.1347,
+          "stop_price": 264.664,
+          "target_price": 355.832,
+          "shares": 1,
+          "exit_reason": "STOP",
+          "r_multiple": -1.2334,
+          "realized_pnl_czk": -368.49,
+          "fx_entry": 18.023973,
+          "fx_exit": 17.85796,
           "costs": {
             "commission_czk": 0.0,
-            "slippage_czk": -11.72,
-            "fx_fee_czk": 23.13,
-            "fx_drift_czk": -90.28
+            "slippage_czk": 11.1,
+            "fx_fee_czk": 14.68,
+            "fx_drift_czk": -43.85
           }
         },
         {
@@ -2814,6 +2856,27 @@
           }
         },
         {
+          "symbol": "NEM",
+          "entry_session": "2025-12-12",
+          "exit_session": "2026-01-28",
+          "entry_price": 101.1118,
+          "exit_price": 129.1235,
+          "stop_price": 91.6373,
+          "target_price": 129.3823,
+          "shares": 4,
+          "exit_reason": "TARGET",
+          "r_multiple": 3.8292,
+          "realized_pnl_czk": 1895.98,
+          "fx_entry": 18.037109,
+          "fx_exit": 17.842993,
+          "costs": {
+            "commission_czk": 0.0,
+            "slippage_czk": 206.91,
+            "fx_fee_czk": 24.77,
+            "fx_drift_czk": -100.26
+          }
+        },
+        {
           "symbol": "FCX",
           "entry_session": "2025-12-24",
           "exit_session": "2026-01-29",
@@ -2832,48 +2895,6 @@
             "slippage_czk": 41.55,
             "fx_fee_czk": 25.76,
             "fx_drift_czk": -73.74
-          }
-        },
-        {
-          "symbol": "EXPE",
-          "entry_session": "2025-12-12",
-          "exit_session": "2026-01-30",
-          "entry_price": 280.6602,
-          "exit_price": 262.1396,
-          "stop_price": 262.6649,
-          "target_price": 352.0681,
-          "shares": 1,
-          "exit_reason": "STOP",
-          "r_multiple": -1.3706,
-          "realized_pnl_czk": -401.84,
-          "fx_entry": 18.037109,
-          "fx_exit": 17.834249,
-          "costs": {
-            "commission_czk": 0.0,
-            "slippage_czk": 40.76,
-            "fx_fee_czk": 14.61,
-            "fx_drift_czk": -53.18
-          }
-        },
-        {
-          "symbol": "NEM",
-          "entry_session": "2026-01-27",
-          "exit_session": "2026-01-30",
-          "entry_price": 123.8071,
-          "exit_price": 116.6462,
-          "stop_price": 117.4748,
-          "target_price": 157.7085,
-          "shares": 3,
-          "exit_reason": "STOP",
-          "r_multiple": -1.0392,
-          "realized_pnl_czk": -407.0,
-          "fx_entry": 17.846551,
-          "fx_exit": 17.834249,
-          "costs": {
-            "commission_czk": 0.0,
-            "slippage_czk": -40.12,
-            "fx_fee_czk": 19.3,
-            "fx_drift_czk": -4.31
           }
         },
         {
@@ -2919,6 +2940,27 @@
           }
         },
         {
+          "symbol": "AKAM",
+          "entry_session": "2026-01-27",
+          "exit_session": "2026-02-03",
+          "entry_price": 101.9936,
+          "exit_price": 92.9106,
+          "stop_price": 93.0968,
+          "target_price": 123.8042,
+          "shares": 4,
+          "exit_reason": "STOP",
+          "r_multiple": -1.7127,
+          "realized_pnl_czk": -682.62,
+          "fx_entry": 17.846551,
+          "fx_exit": 17.810582,
+          "costs": {
+            "commission_czk": 0.0,
+            "slippage_czk": 249.81,
+            "fx_fee_czk": 20.85,
+            "fx_drift_czk": -13.37
+          }
+        },
+        {
           "symbol": "LUV",
           "entry_session": "2025-12-15",
           "exit_session": "2026-02-04",
@@ -2958,6 +3000,27 @@
             "slippage_czk": 77.36,
             "fx_fee_czk": 26.38,
             "fx_drift_czk": -120.63
+          }
+        },
+        {
+          "symbol": "AIZ",
+          "entry_session": "2025-12-18",
+          "exit_session": "2026-02-11",
+          "entry_price": 234.5682,
+          "exit_price": 226.6658,
+          "stop_price": 227.4018,
+          "target_price": 263.2521,
+          "shares": 1,
+          "exit_reason": "STOP",
+          "r_multiple": -1.8296,
+          "realized_pnl_czk": -214.84,
+          "fx_entry": 18.014155,
+          "fx_exit": 17.748969,
+          "costs": {
+            "commission_czk": 0.0,
+            "slippage_czk": 19.74,
+            "fx_fee_czk": 12.37,
+            "fx_drift_czk": -60.11
           }
         },
         {
@@ -3024,27 +3087,6 @@
           }
         },
         {
-          "symbol": "IVZ",
-          "entry_session": "2025-12-10",
-          "exit_session": "2026-03-03",
-          "entry_price": 25.7714,
-          "exit_price": 24.1879,
-          "stop_price": 24.2364,
-          "target_price": 32.5062,
-          "shares": 17,
-          "exit_reason": "STOP",
-          "r_multiple": -1.4288,
-          "realized_pnl_czk": -658.87,
-          "fx_entry": 18.040721,
-          "fx_exit": 17.674806,
-          "costs": {
-            "commission_czk": 0.0,
-            "slippage_czk": 24.21,
-            "fx_fee_czk": 22.76,
-            "fx_drift_czk": -150.46
-          }
-        },
-        {
           "symbol": "ADI",
           "entry_session": "2026-02-19",
           "exit_session": "2026-03-05",
@@ -3063,6 +3105,27 @@
             "slippage_czk": 10.76,
             "fx_fee_czk": 17.63,
             "fx_drift_czk": -7.65
+          }
+        },
+        {
+          "symbol": "GLW",
+          "entry_session": "2026-02-12",
+          "exit_session": "2026-03-09",
+          "entry_price": 132.5947,
+          "exit_price": 119.7475,
+          "stop_price": 119.9875,
+          "target_price": 185.7814,
+          "shares": 2,
+          "exit_reason": "STOP",
+          "r_multiple": -1.1462,
+          "realized_pnl_czk": -486.52,
+          "fx_entry": 17.741272,
+          "fx_exit": 17.66918,
+          "costs": {
+            "commission_czk": 0.0,
+            "slippage_czk": 31.35,
+            "fx_fee_czk": 13.4,
+            "fx_drift_czk": -17.27
           }
         },
         {
@@ -3129,24 +3192,24 @@
           }
         },
         {
-          "symbol": "TGT",
-          "entry_session": "2026-03-04",
-          "exit_session": "2026-03-19",
-          "entry_price": 122.5646,
-          "exit_price": 110.6236,
-          "stop_price": 110.8453,
-          "target_price": 149.591,
-          "shares": 3,
+          "symbol": "ADM",
+          "entry_session": "2026-03-12",
+          "exit_session": "2026-03-20",
+          "entry_price": 70.1901,
+          "exit_price": 65.4854,
+          "stop_price": 65.6166,
+          "target_price": 86.5352,
+          "shares": 6,
           "exit_reason": "STOP",
-          "r_multiple": -1.788,
-          "realized_pnl_czk": -667.88,
-          "fx_entry": 17.674363,
-          "fx_exit": 17.625535,
+          "r_multiple": -1.3323,
+          "realized_pnl_czk": -536.97,
+          "fx_entry": 17.661498,
+          "fx_exit": 17.618544,
           "costs": {
             "commission_czk": 0.0,
-            "slippage_czk": 259.59,
-            "fx_fee_czk": 18.52,
-            "fx_drift_czk": -16.2
+            "slippage_czk": 95.48,
+            "fx_fee_czk": 21.54,
+            "fx_drift_czk": -16.88
           }
         },
         {
@@ -3448,8 +3511,8 @@
           "entry_session": "2026-03-06",
           "exit_session": "2026-06-15",
           "entry_price": 111.4424,
-          "exit_price": 100.8006,
-          "stop_price": 101.0026,
+          "exit_price": 100.8007,
+          "stop_price": 101.0027,
           "target_price": 146.0881,
           "shares": 3,
           "exit_reason": "STOP",
