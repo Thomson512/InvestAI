@@ -1,6 +1,6 @@
 {
-  "outcome": "DRIFT broker_only=- evidence_only=ADP,APA,BBY,CME,COP,CVX,DHR,DRI,EXPD,GILD,HAS,HPQ,JNJ,MDT,MO,MOS,NTAP,NVDA,ORLY,PSX,T,TGT,TXN,WMT,XOM",
-  "generated_at": "2026-12-14T20:42:22Z",
+  "outcome": "DRIFT broker_only=- evidence_only=ADP,APA,BBY,CME,COP,CVX,DHR,DRI,EXPD,GILD,HAS,HPQ,ICE,JNJ,MDT,MO,MOS,NTAP,NVDA,ORLY,PSX,T,TGT,TXN,WM,WMT,XOM",
+  "generated_at": "2026-12-14T20:52:22Z",
   "pnl_written": true,
   "extra_summary": [],
   "session_date": "2026-12-14",
@@ -10,11 +10,9 @@
   "reconcile": {
     "matched": [
       "A",
-      "ICE",
       "NDAQ",
       "OMC",
-      "PG",
-      "WM"
+      "PG"
     ],
     "broker_only": [],
     "evidence_only": [
@@ -30,6 +28,7 @@
       "GILD",
       "HAS",
       "HPQ",
+      "ICE",
       "JNJ",
       "MDT",
       "MO",
@@ -41,6 +40,7 @@
       "T",
       "TGT",
       "TXN",
+      "WM",
       "WMT",
       "XOM"
     ]
@@ -48,11 +48,11 @@
   "daily_pnl": {
     "trade_date": "2026-12-14",
     "opening_equity": 117563.91,
-    "current_equity": 117092.55,
+    "current_equity": 117045.5,
     "peak_equity": 117563.91
   },
   "heartbeat": {
     "loop_name": "exit-orchestrator",
-    "last_seen": "2026-12-14T20:42:18Z"
+    "last_seen": "2026-12-14T20:52:17Z"
   }
 }
