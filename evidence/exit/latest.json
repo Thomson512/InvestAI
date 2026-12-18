@@ -1,57 +1,8 @@
 {
-  "outcome": "DRIFT broker_only=- evidence_only=A,ADP,APA,BBY,CME,COP,CVX,DHR,DRI,EXPD,GILD,HAS,HPQ,ICE,JNJ,MDT,MO,MOS,NDAQ,NTAP,NVDA,OMC,ORLY,PG,PSX,T,TGT,TXN,WM,WMT,XOM",
-  "generated_at": "2026-12-17T20:52:25Z",
-  "pnl_written": true,
+  "outcome": "NO-OP MARKET_CLOSED",
+  "generated_at": "2026-12-18T13:01:30Z",
+  "pnl_written": false,
   "extra_summary": [],
-  "session_date": "2026-12-17",
-  "close_allowed": true,
-  "close_reason": "OK",
-  "unprotected": [],
-  "reconcile": {
-    "matched": [],
-    "broker_only": [],
-    "evidence_only": [
-      "A",
-      "ADP",
-      "APA",
-      "BBY",
-      "CME",
-      "COP",
-      "CVX",
-      "DHR",
-      "DRI",
-      "EXPD",
-      "GILD",
-      "HAS",
-      "HPQ",
-      "ICE",
-      "JNJ",
-      "MDT",
-      "MO",
-      "MOS",
-      "NDAQ",
-      "NTAP",
-      "NVDA",
-      "OMC",
-      "ORLY",
-      "PG",
-      "PSX",
-      "T",
-      "TGT",
-      "TXN",
-      "WM",
-      "WMT",
-      "XOM"
-    ]
-  },
-  "daily_pnl": {
-    "trade_date": "2026-12-17",
-    "opening_equity": 116428.19,
-    "current_equity": 116428.19,
-    "peak_equity": 116428.19
-  },
-  "heartbeat": {
-    "loop_name": "exit-orchestrator",
-    "last_seen": "2026-12-17T20:52:23Z"
-  }
+  "session_date": "2026-12-18",
+  "reason": "outside_hours"
 }
