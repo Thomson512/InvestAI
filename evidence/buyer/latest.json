@@ -1,7 +1,19 @@
 {
-  "outcome": "SPREAD_REJECTED:NUE",
+  "outcome": "COUNCIL_UNAVAILABLE:NUE",
   "session_date": "2026-12-29",
-  "generated_at": "2026-12-29T17:40:53Z",
+  "generated_at": "2026-12-29T17:50:35Z",
   "official": true,
-  "extra_summary": []
+  "extra_summary": [
+    "council: HTTP 404 api.openai.com: The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations"
+  ],
+  "plan": {
+    "symbol": "NUE",
+    "quantity": 1.0,
+    "entry_usd": 281.86,
+    "stop_price": 263.1695,
+    "target_price": 365.9672499999999,
+    "fx_usdczk": 23.019,
+    "spread_bps": 9.228694139778899
+  },
+  "council_error": "HTTP 404 api.openai.com: The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations"
 }
