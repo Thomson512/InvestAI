@@ -1,7 +1,19 @@
 {
-  "outcome": "GLOBAL_BLOCKER:NO_PNL_RECORD_TODAY",
+  "outcome": "COUNCIL_UNAVAILABLE:ABT",
   "session_date": "2026-12-31",
-  "generated_at": "2026-12-31T14:30:33Z",
+  "generated_at": "2026-12-31T14:40:32Z",
   "official": true,
-  "extra_summary": []
+  "extra_summary": [
+    "council: HTTP 404 api.openai.com: The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations"
+  ],
+  "plan": {
+    "symbol": "ABT",
+    "quantity": 3.0,
+    "entry_usd": 110.65,
+    "stop_price": 106.5339,
+    "target_price": 129.17245000000003,
+    "fx_usdczk": 23.159,
+    "spread_bps": 7.232619112197135
+  },
+  "council_error": "HTTP 404 api.openai.com: The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations"
 }
